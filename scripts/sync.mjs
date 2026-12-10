@@ -584,7 +584,7 @@ function main() {
   else console.log("index.json unchanged");
 
   writeMarketplace(index, sources);
-  const readmeChanged = renderReadme(REPO_ROOT);
+  const { changed: readmeChanged } = renderReadme(REPO_ROOT);
 
   // commit message (only when something actually changed) — kept at the repo
   // root because .sync-tmp is removed at the end of a successful run
