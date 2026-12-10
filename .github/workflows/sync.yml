@@ -54,9 +54,35 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          set -uo pipefail
           TAG="sync-$(date -u +%Y%m%d)"
-          gh release create "$TAG" .release-staging/* \
-            --repo "$GITHUB_REPOSITORY" \
-            --title "$TAG" \
-            --notes "Automated skill sync — one \`.tar.gz\` per skill (skill dir + closure) plus SHA256SUMS." \
-            || gh release upload "$TAG" .release-staging/* --repo "$GITHUB_REPOSITORY" --clobber
+          # create the release empty first, then upload in chunks — GitHub's
+          # secondary rate limit rejects 240 rapid-fire asset uploads
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || \
+            gh release create "$TAG" \
+              --repo "$GITHUB_REPOSITORY" \
+              --title "$TAG" \
+              --notes "Automated skill sync — one \`.tar.gz\` per skill (skill dir + closure) plus SHA256SUMS." \
+            || exit 1
+          upload_chunk() {
+            local attempt
+            for attempt in 1 2 3 4 5; do
+              if gh release upload "$TAG" "$@" --repo "$GITHUB_REPOSITORY" --clobber; then return 0; fi
+              echo "upload attempt $attempt failed — backing off $((attempt * 15))s"
+              sleep $((attempt * 15))
+            done
+            return 1
+          }
+          chunk=()
+          for f in .release-staging/*; do
+            chunk+=("$f")
+            if [ ${#chunk[@]} -ge 8 ]; then
+              upload_chunk "${chunk[@]}" || exit 1
+              chunk=()
+              sleep 4
+            fi
+          done
+          if [ ${#chunk[@]} -gt 0 ]; then
+            upload_chunk "${chunk[@]}" || exit 1
+          fi
+          echo "✓ release $TAG updated"
