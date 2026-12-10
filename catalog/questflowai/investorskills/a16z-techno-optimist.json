@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/a16z-techno-optimist",
+  "name": "a16z-techno-optimist",
+  "path": "skills/questflowai/investorskills/a16z-techno-optimist",
+  "digest": "sha256:744069e741450d9c6f9fcdd35e4ef3c00297bb9e42bd27abd27d64cdec4f2f80",
+  "bytes": 8250,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "557aa4fbaa0de3ec9148f6fed17d51dd2f8904f985c2531e38aa5f6602c1a152",
+      "bytes": 2046
+    },
+    {
+      "path": "invest.md",
+      "sha256": "7388709e04cfbd68fd0edfba1ae53661346a4b91fdeae2f4be1f1b9817cf71c8",
+      "bytes": 6204
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

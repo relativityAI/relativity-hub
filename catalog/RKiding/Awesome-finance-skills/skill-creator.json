@@ -1,0 +1,58 @@
+{
+  "id": "RKiding/Awesome-finance-skills/skill-creator",
+  "name": "skill-creator",
+  "path": "skills/RKiding/Awesome-finance-skills/skill-creator",
+  "digest": "sha256:76c6804323ace570cd57e549ba5734b8e12708ad4cdc46bafb209d44ed1958f8",
+  "bytes": 50040,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "4afbad1d930d98a0610f09bbf810f8a49de7b3187a7050d7974c3b600ae83c90",
+      "bytes": 18356
+    },
+    {
+      "path": "license.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358
+    },
+    {
+      "path": "scripts/init_skill.py",
+      "sha256": "bcd6b802c400a9e89319844c6c3d965855c8b0555e982eb72cd4accb7ee67e3e",
+      "bytes": 13753
+    },
+    {
+      "path": "scripts/package_skill.py",
+      "sha256": "b4dbaba3700848f149419e500dd2ccecf7d98b75c84d648f1a699fe4fb2f4628",
+      "bytes": 3280
+    },
+    {
+      "path": "scripts/quick_validate.py",
+      "sha256": "6cc9dc3199c935916cf6f73fcbbbb0e3bb1b58c8f5109fefa499978908164f51",
+      "bytes": 3293
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": [
+    "FORMS.md",
+    "REFERENCE.md",
+    "EXAMPLES.md",
+    "DOCX-JS.md",
+    "REDLINING.md",
+    "OOXML.md",
+    "scripts/rotate_pdf.py",
+    "references/",
+    "references/finance.md",
+    "references/mnda.md",
+    "references/policies.md",
+    "references/api_docs.md",
+    "assets/",
+    "assets/logo.png",
+    "assets/slides.pptx",
+    "assets/frontend-template/",
+    "assets/font.ttf",
+    "assets/hello-world/",
+    "references/schema.md",
+    "init_skill.py",
+    "my-skill.skill"
+  ]
+}

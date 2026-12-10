@@ -1,0 +1,34 @@
+{
+  "id": "xbtlin/ai-berkshire/bottleneck-hunter",
+  "name": "bottleneck-hunter",
+  "path": "skills/xbtlin/ai-berkshire/bottleneck-hunter",
+  "digest": "sha256:574ef09b17e1e71e17a78206a3cd8e8c15f6793ca5a51a762ce4baebddd0ea52",
+  "bytes": 20013,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "84435e4848562bd693cd41beff73a00a9adf8809ff3d316ca5687c314c583c02",
+      "bytes": 20013
+    }
+  ],
+  "closure": [
+    "tools"
+  ],
+  "upstreamUnresolved": [
+    "skills/bottleneck-hunter.md",
+    "AGENTS.md",
+    "skills/financial-data.md",
+    "reports/bottleneck-map/",
+    "master-map.md",
+    "watchlist.md",
+    "YYYY-MM-DD/",
+    "deep-dive/",
+    "reports/bottleneck-map/YYYY-MM-DD/",
+    "HH-MM-标的代码1-标的代码2.md",
+    "09-00-FORM-IBDN.md",
+    "HH-MM-信号扫描.md",
+    "14-00-信号扫描.md",
+    "reports/bottleneck-map/master-map.md",
+    "reports/bottleneck-map/watchlist.md"
+  ]
+}

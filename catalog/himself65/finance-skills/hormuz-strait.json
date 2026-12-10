@@ -1,0 +1,31 @@
+{
+  "id": "himself65/finance-skills/hormuz-strait",
+  "name": "hormuz-strait",
+  "path": "skills/himself65/finance-skills/data-providers/skills/hormuz-strait",
+  "digest": "sha256:1afd8ffc0f323fa0160b1b5dcfad0c91f097ff8f81b31c3a10337b8ceb60d6d8",
+  "bytes": 15107,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "06869de5a96b2483648f9ae0d126d39551e2c42e4c2dd0a42917acd31cb862f6",
+      "bytes": 2186
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "1f179c1a95a7793d73b028c3724c51ed7843503c7742901bfb0bfe44f6109a89",
+      "bytes": 6194
+    },
+    {
+      "path": "references/api_schema.md",
+      "sha256": "6b931a00052af7307b1db0d46154a8547ba2c566d6f6d3e34782f595d2050522",
+      "bytes": 6727
+    }
+  ],
+  "closure": [
+    "opencli-plugins/tradingview",
+    "opencli-plugins/hyperliquid"
+  ],
+  "upstreamUnresolved": [
+    "insurance.level"
+  ]
+}

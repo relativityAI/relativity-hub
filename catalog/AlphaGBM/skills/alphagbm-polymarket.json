@@ -1,0 +1,21 @@
+{
+  "id": "AlphaGBM/skills/alphagbm-polymarket",
+  "name": "alphagbm-polymarket",
+  "path": "skills/AlphaGBM/skills/digital-assets/alphagbm-polymarket",
+  "digest": "sha256:c5dedd272dda4e80cc7453e4aff3f5d63d9787e6bbd9b2159ee7572fbfcdef2e",
+  "bytes": 9278,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "b392470776715d4ccd5192b6145e9a8ff8a93cb942c086e4297ab741ffe80d72",
+      "bytes": 5734
+    },
+    {
+      "path": "references/legacy.md",
+      "sha256": "003b62c7adee980fd2ea84dd5754deeb404f68984db57eee48740bbf4c6327c2",
+      "bytes": 3544
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

@@ -1,0 +1,173 @@
+{
+  "id": "tradermonty/claude-trading-skills/uptrend-analyzer",
+  "name": "uptrend-analyzer",
+  "path": "skills/tradermonty/claude-trading-skills/uptrend-analyzer",
+  "digest": "sha256:d1ffa1bd16752c5c2f7b74a84c911a3124ef82da8ffab264820f234b28656b35",
+  "bytes": 231457,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "b04bc3b8218b021346a07e4f628d345f7e9cfb19900379e2c90e819534e9b831",
+      "bytes": 7282
+    },
+    {
+      "path": "references/uptrend_methodology.md",
+      "sha256": "561e4c02c9b5be2fd3b3687c7311d5b24b849a4902a8e87af56306a781cf2cc6",
+      "bytes": 13799
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "18b5cfdab437ba11fe037dff1efa4e25c2df2c991e2d07c3490b216ef8bb7b7c",
+      "bytes": 128
+    },
+    {
+      "path": "scripts/calculators/__init__.py",
+      "sha256": "3463f1d1a09d777d94b81c5f92af3bc26edac4b713d7c63caf50727d92f7fe37",
+      "bytes": 40
+    },
+    {
+      "path": "scripts/calculators/historical_context_calculator.py",
+      "sha256": "85e764f3ec3e0fd9ce2bfc3801d8003cbabeab6e4057320bb522436a96eba250",
+      "bytes": 6917
+    },
+    {
+      "path": "scripts/calculators/market_breadth_calculator.py",
+      "sha256": "5bdffaba3e2aba27a6742431ae4fb3fd34dd96b1c91d273a98b23fc321bc3516",
+      "bytes": 5033
+    },
+    {
+      "path": "scripts/calculators/momentum_calculator.py",
+      "sha256": "04b984417945ee07343cab1358d6a2f145864f62fb46c82a67a50e111aaab845",
+      "bytes": 7583
+    },
+    {
+      "path": "scripts/calculators/sector_participation_calculator.py",
+      "sha256": "f074076f3c6f256e7cd52cc1c2100de5ae5654f51b458a891470b0ac689331b8",
+      "bytes": 6639
+    },
+    {
+      "path": "scripts/calculators/sector_rotation_calculator.py",
+      "sha256": "504bfea7f2e5aae5d0480483e4a4eb0d9cdf5771a3a5240d5e60154fe7b581f5",
+      "bytes": 11046
+    },
+    {
+      "path": "scripts/data_fetcher.py",
+      "sha256": "1250ae615b8a8524e9401e7e14f8d2a0554cb1beb865de84dfa882cc0c5647ae",
+      "bytes": 10530
+    },
+    {
+      "path": "scripts/evaluation_coverage.py",
+      "sha256": "2a0b1bcefa5068d4343bc05a1108b36156a24743e80ee6eff7356582e6db9ac2",
+      "bytes": 2826
+    },
+    {
+      "path": "scripts/provenance_contract.py",
+      "sha256": "613c6c6bc5b61b488b9b7521099496dc577c42bd84b98e651188e350810f0c72",
+      "bytes": 7607
+    },
+    {
+      "path": "scripts/report_generator.py",
+      "sha256": "fdeb8e27ea74eee057beb7119356eb814b7abb42dd5253865dcfa5597f0caadf",
+      "bytes": 20465
+    },
+    {
+      "path": "scripts/scorer.py",
+      "sha256": "a9118accf011507eaeddf43330e41f2997222af06e8f1f39593db55322744cb7",
+      "bytes": 14632
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "a8a3cb0e17fcc451c312ba633f8050eba42e2f6235c746a690d8068965a23537",
+      "bytes": 304
+    },
+    {
+      "path": "scripts/tests/helpers.py",
+      "sha256": "b904d48c8ceadf34e69a0ab6ae5e7218be9354cd93465cd968ca4815f3bb88c0",
+      "bytes": 3029
+    },
+    {
+      "path": "scripts/tests/test_data_fetcher.py",
+      "sha256": "58298d91b244cfd80d8f25c741e7736e946d0ebf64bbca67e36a8c5656e91528",
+      "bytes": 7077
+    },
+    {
+      "path": "scripts/tests/test_data_fetcher_schema_drift.py",
+      "sha256": "bc277282b4fb4827f11c450e74d0619a474b7a66aea3918f9544da9992209d12",
+      "bytes": 9103
+    },
+    {
+      "path": "scripts/tests/test_historical_context_calculator.py",
+      "sha256": "25401c8d682fe1a51e8fe0454c96ba03be4f0002437462b1e240acdd7d289061",
+      "bytes": 5496
+    },
+    {
+      "path": "scripts/tests/test_main_provenance.py",
+      "sha256": "046fb5246a3cf1ac775b1ac943c1af55527b021daec1c73f42228d8f2279e203",
+      "bytes": 2129
+    },
+    {
+      "path": "scripts/tests/test_market_breadth_calculator.py",
+      "sha256": "a8e654040aa31d7e97a014d5d6edd7a1a08b619f037dee8799a8baa352a65eb1",
+      "bytes": 6355
+    },
+    {
+      "path": "scripts/tests/test_momentum_calculator.py",
+      "sha256": "6730e282e2552ddad621ffc12db405a74b6e4c01a492ccca4dc96c767babf208",
+      "bytes": 6503
+    },
+    {
+      "path": "scripts/tests/test_new_features.py",
+      "sha256": "62c1b03b58ad9a18a6e8881cee60321f2a8a553549745f0afe207f6a11093691",
+      "bytes": 19963
+    },
+    {
+      "path": "scripts/tests/test_provenance_contract.py",
+      "sha256": "1b1d941e6febfbd3f6f1956cd5cfd3abf5bb9e1b2dbca88981b69fe517de0ccd",
+      "bytes": 6077
+    },
+    {
+      "path": "scripts/tests/test_report_generator.py",
+      "sha256": "ac474eca1eff5918b4ea11acada70bda72915cb9db208cbf812ac6bd8f4487fd",
+      "bytes": 9291
+    },
+    {
+      "path": "scripts/tests/test_scorer.py",
+      "sha256": "a707e3d6cbd594b9886447b02142b77488d41c15ab52a61e3ac0076f2260fd34",
+      "bytes": 6450
+    },
+    {
+      "path": "scripts/tests/test_sector_participation_calculator.py",
+      "sha256": "e0fa2c5c8b9fb76855c572f9e4c6adc31c074f282f48e733f2dc62b75e348f16",
+      "bytes": 5254
+    },
+    {
+      "path": "scripts/tests/test_sector_rotation_calculator.py",
+      "sha256": "4f8d6bcf69c113079b1de2b0b1e458e82501326c5560311d4355db2a27f41f1a",
+      "bytes": 7373
+    },
+    {
+      "path": "scripts/tests/test_uptrend_analyzer.py",
+      "sha256": "a3e3ba0c8c483b1928c7c8e0042e985414dc90eee8094942231a9b2f93c67e37",
+      "bytes": 7164
+    },
+    {
+      "path": "scripts/tests/test_worksheet_coverage.py",
+      "sha256": "fd0287481839a5393e6f6657acf5a7a1abe4c62cdd7f776abe145b8504adac7f",
+      "bytes": 3236
+    },
+    {
+      "path": "scripts/uptrend_analyzer.py",
+      "sha256": "07b10b78bc3f7f97e9a08fab084a602294cee8463da90bed43f16ca03d78d590",
+      "bytes": 12126
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "uptrend_analysis_YYYY-MM-DD_HHMMSS.json",
+    "uptrend_analysis_YYYY-MM-DD_HHMMSS.md",
+    "uptrend_methodology.md",
+    "sector_summary.csv"
+  ]
+}

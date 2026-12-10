@@ -1,0 +1,29 @@
+{
+  "id": "himself65/finance-skills/linkedin-reader",
+  "name": "linkedin-reader",
+  "path": "skills/himself65/finance-skills/social-readers/skills/linkedin-reader",
+  "digest": "sha256:5bc076a302957c113b817889ec869b9c2a8829cf255d499e62848da3d8facf08",
+  "bytes": 16694,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "5a13fc6079aa2f682697afe73004bf22ebb06974c48f42a38c90348c68b8c35f",
+      "bytes": 2142
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "ce9bbf4a45df207427e1b669ad0095a5cdb53afb9eb5616bae623ea1bd0c8017",
+      "bytes": 6788
+    },
+    {
+      "path": "references/commands.md",
+      "sha256": "5d033760abe268f61e68ae35ba46be432fd46ec9e2659e4787beb380212333c3",
+      "bytes": 7764
+    }
+  ],
+  "closure": [
+    "opencli-plugins/tradingview",
+    "opencli-plugins/hyperliquid"
+  ],
+  "upstreamUnresolved": []
+}

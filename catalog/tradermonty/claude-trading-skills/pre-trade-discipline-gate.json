@@ -1,0 +1,135 @@
+{
+  "id": "tradermonty/claude-trading-skills/pre-trade-discipline-gate",
+  "name": "pre-trade-discipline-gate",
+  "path": "skills/tradermonty/claude-trading-skills/pre-trade-discipline-gate",
+  "digest": "sha256:ab6137ce3ab4be5d6cd92d2eccacf446bd79a9814ca2ac80b525d9e35119dfa4",
+  "bytes": 322114,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "94ad27f4c1e894eb0285b3eff0d88bf4cf4d90a5d1c6576eb666fc0fd1e29ccc",
+      "bytes": 14481
+    },
+    {
+      "path": "references/discipline_gate_framework.md",
+      "sha256": "d1fbcedafbb87363556a4823c3de1af57645b19bb9a13e670e04033f8037d113",
+      "bytes": 6615
+    },
+    {
+      "path": "references/rule_adherence.md",
+      "sha256": "6b32c2909c7932ebb202c5a079853f6d27102ec2a83d65b26f3cf73d237b3913",
+      "bytes": 8845
+    },
+    {
+      "path": "references/rule_experiment.md",
+      "sha256": "d04d5b19807c370e25040fa92f92b8a41ddd3aeb723d85364cef52e8e539d07c",
+      "bytes": 3548
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "71ec7989f88a466d6dd6217a88a055e968c81bd98d9a386ba69d04ddf256e78b",
+      "bytes": 123
+    },
+    {
+      "path": "scripts/approved_rules.py",
+      "sha256": "523bc3722e5059c25060a6cb683b99d6e581a36ab4756eaf820c0d8af243bb5d",
+      "bytes": 37940
+    },
+    {
+      "path": "scripts/check_pre_trade_discipline.py",
+      "sha256": "b2cd0f79a6558d0c2c8739627c0a48a1536baa3fc8eafe1a85f10e31b094c783",
+      "bytes": 36203
+    },
+    {
+      "path": "scripts/manage_approved_rules.py",
+      "sha256": "623641418eac398a798b533051e9c91e131368f6d7cf1f61b19fea08d16af125",
+      "bytes": 9359
+    },
+    {
+      "path": "scripts/review_rule_adherence.py",
+      "sha256": "d3dfe4987b9c6a6da913e1b665606855c22d0acd7ac617b14eddbff88d166941",
+      "bytes": 24176
+    },
+    {
+      "path": "scripts/review_rule_experiment.py",
+      "sha256": "40db6cdc9000d15c05fdce86fb3ea2bf12c958a797e8c9a04696355367a699c6",
+      "bytes": 8272
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "bf8f2fafdeb68639c307d22ada355774a14dae591f5620d3577c823cc024fbf5",
+      "bytes": 230
+    },
+    {
+      "path": "scripts/tests/fixtures/flag_absent_baseline.json",
+      "sha256": "3178ca8841739f2de4b1d417b54e31dc49dabf531501427c1cd5d1fb9efeb21d",
+      "bytes": 4283
+    },
+    {
+      "path": "scripts/tests/test_approved_rules.py",
+      "sha256": "e3b012a25fd9aad6431caf01cad7415994d528335181d98d2abba9f8966c851e",
+      "bytes": 37207
+    },
+    {
+      "path": "scripts/tests/test_approved_rules_round1.py",
+      "sha256": "1d1409c3ee2d563c9f17aca57786f9a946b1f42e42d08c49496471beb42d8466",
+      "bytes": 11502
+    },
+    {
+      "path": "scripts/tests/test_approved_rules_round2.py",
+      "sha256": "aa3c79db239a237546b71aa590ebabadbd7fd6c6618d5347a7dcb05c7dde5ad5",
+      "bytes": 8079
+    },
+    {
+      "path": "scripts/tests/test_approved_rules_round3.py",
+      "sha256": "cda963c1cb2637e994ab569af8f8795f85532257568c68b729de0aa08e917e7f",
+      "bytes": 3294
+    },
+    {
+      "path": "scripts/tests/test_check_pre_trade_discipline.py",
+      "sha256": "c4e6077dba8a99b373e63222335d9b07849557e38aab97451b81ade184d405e4",
+      "bytes": 28081
+    },
+    {
+      "path": "scripts/tests/test_gate_approved_rules.py",
+      "sha256": "3769a64fac07113957b68d78403faf08197a47dfa27b2c036cfb22ac04aebd4a",
+      "bytes": 21913
+    },
+    {
+      "path": "scripts/tests/test_gate_round1.py",
+      "sha256": "4f7be00dc66ffb038f645962d1bf26ce54a28e103cb377793e8caae7e79646c1",
+      "bytes": 1026
+    },
+    {
+      "path": "scripts/tests/test_gate_round2.py",
+      "sha256": "f4c11f3359023a8c04337085b6c3f286b3a57397cfc01ddbf7f3b83b11e2c312",
+      "bytes": 1628
+    },
+    {
+      "path": "scripts/tests/test_rule_adherence.py",
+      "sha256": "476b3645e3da07cdb7dd83177c25268c1c493245f54ce6a8ccc42ac3a86dbed4",
+      "bytes": 42744
+    },
+    {
+      "path": "scripts/tests/test_rule_experiment.py",
+      "sha256": "b8d9965be50f401b3ad069d292b1182814666203898bea8a563d3ea2a730cd9b",
+      "bytes": 7476
+    },
+    {
+      "path": "scripts/tests/test_supersession_dates.py",
+      "sha256": "3210821aa3ce3a86ba3f032655eb4a02d182cf4c86156b9bb535edf65fabffb8",
+      "bytes": 5089
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "state/theses/",
+    "state/rules/approved_rules.json",
+    "manage_approved_rules.py",
+    ".md",
+    "pre_trade_discipline_decision_YYYY-MM-DD_HHMMSS.json",
+    "state/journal/pre-trade-discipline/"
+  ]
+}

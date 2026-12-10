@@ -1,0 +1,21 @@
+{
+  "id": "xbtlin/ai-berkshire/earnings-team",
+  "name": "earnings-team",
+  "path": "skills/xbtlin/ai-berkshire/earnings-team",
+  "digest": "sha256:2db245b68d7e09897b9299121eaae0abcc821037b803d17deca2bafa27841422",
+  "bytes": 18036,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "959406ac222b752227dff2a9e78604d52bf5610e7f59227d036c7090ed964d87",
+      "bytes": 18036
+    }
+  ],
+  "closure": [
+    "tools"
+  ],
+  "upstreamUnresolved": [
+    "skills/earnings-team.md",
+    "AGENTS.md"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "tradermonty/claude-trading-skills/futures-position-sizer",
+  "name": "futures-position-sizer",
+  "path": "skills/tradermonty/claude-trading-skills/futures-position-sizer",
+  "digest": "sha256:063e2b737f1ec834fdc2077cd486a3be845c9c38776a753db48ab95e3fc6b735",
+  "bytes": 189436,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "4ffecedcbe629b6381c0521f6ef6cac020c8d63403dd3edc022b2324b9b6ad13",
+      "bytes": 10655
+    },
+    {
+      "path": "references/futures-contract-specs.md",
+      "sha256": "597a34fd45346de55796157b12648685b4d77a9b2c34994f11cbe293f89131e6",
+      "bytes": 11242
+    },
+    {
+      "path": "references/sizing-methodology.md",
+      "sha256": "c08775ba2f04e47e80d02c85a8999c4b357c6e56e75e716d51dfdbd72e6676b4",
+      "bytes": 13109
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "73634381ea0c101acafd6fe5bcea1a7a111af65b6c0cab4ad8a998476db095ec",
+      "bytes": 70
+    },
+    {
+      "path": "scripts/futures_position_sizer.py",
+      "sha256": "c250b1523012049c72d3b32fc425b53b54ed8a274d09b0146b11b087374925ea",
+      "bytes": 17504
+    },
+    {
+      "path": "scripts/futures_sizing.py",
+      "sha256": "b62c92fc541f2c13929010e6cd66e802e179c6bd36a0be651773aaa3532a56d6",
+      "bytes": 51220
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "c894252f919424e12d4f92dd016545edba9d6128a224e5f6c24912e2a9cd8132",
+      "bytes": 227
+    },
+    {
+      "path": "scripts/tests/test_futures_position_sizer.py",
+      "sha256": "ebc16b3508f59fc3dcfae3cf303504a4ae37060e3857d5ab7ea837e75e70022f",
+      "bytes": 42847
+    },
+    {
+      "path": "scripts/tests/test_futures_sizing.py",
+      "sha256": "a52e88bc3187978026ee588367d349f1a5e817ba1990f5bf9eda5c9da7d29efb",
+      "bytes": 42562
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "110.16",
+    "0.03125"
+  ]
+}

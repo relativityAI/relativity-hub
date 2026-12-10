@@ -1,0 +1,68 @@
+{
+  "id": "tradermonty/claude-trading-skills/dividend-growth-ranker",
+  "name": "dividend-growth-ranker",
+  "path": "skills/tradermonty/claude-trading-skills/dividend-growth-ranker",
+  "digest": "sha256:05804e2cbce12c8d04d760a27a426a853f3d0ad6f499b1db797f29bfca077793",
+  "bytes": 100976,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "d31fea1ed9c831d2a82ee72771d3a7dd1b65b61018c54e7ce035d7963a8ce03c",
+      "bytes": 8162
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "b6df30b6c9550baccfa41a41f8c19feb3ca4ab39d5bd24d45f1ade64d6b7ba85",
+      "bytes": 267
+    },
+    {
+      "path": "assets/example_snapshot.json",
+      "sha256": "eb380a902cd95e9b08dc0a4a583a39b5647aa885ca7ae58ec7d728ce1379dc1a",
+      "bytes": 14123
+    },
+    {
+      "path": "references/data-acquisition.md",
+      "sha256": "0fe0385736797dd8c9fdcec1bee9144e4433e82a3f4a7dfff41243bbf2c3e4a4",
+      "bytes": 6884
+    },
+    {
+      "path": "references/g1-methodology.md",
+      "sha256": "84ee63a696742a74b09084fcaaa2317fa2184830e7c32d933dd2f10e7f8cb2e6",
+      "bytes": 7136
+    },
+    {
+      "path": "references/input-schema.md",
+      "sha256": "f7fbab64528913147da971c493caa25a69e251fd05adcca3f958ee5e04ef895e",
+      "bytes": 8374
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "ae668dd0cea2724470a42fc130eff1d73977ed2a36c6dfddbb7a2faf83250537",
+      "bytes": 14
+    },
+    {
+      "path": "scripts/run_example.py",
+      "sha256": "e80ef2aa139cf9feb90fe9b8cf6000a697b04cb81f7caa8c8069085991f02554",
+      "bytes": 686
+    },
+    {
+      "path": "scripts/screen_dividend_growth.py",
+      "sha256": "2a791b7262cb8da0b1a4de2135a1eeb4bff8541d06a4e4150d54b3019b93ae9b",
+      "bytes": 28434
+    },
+    {
+      "path": "scripts/tests/test_screen_dividend_growth.py",
+      "sha256": "fc7b7ca5c9181e90c6ca945ef0405b8f74393477a42ed8b60c74b4c584008373",
+      "bytes": 26896
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "reports/",
+    "g1_dividend_growth_YYYY-MM-DD.json",
+    "g1_dividend_growth_YYYY-MM-DD.md",
+    "g1_dividend_growth_YYYY-MM-DD.csv"
+  ]
+}

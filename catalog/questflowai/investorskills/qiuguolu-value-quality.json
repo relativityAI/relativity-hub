@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/qiuguolu-value-quality",
+  "name": "qiuguolu-value-quality",
+  "path": "skills/questflowai/investorskills/qiuguolu-value-quality",
+  "digest": "sha256:f34b6678bd290bb5f666e72d5647994e491e59267eb77e272f74e9259b70afed",
+  "bytes": 7647,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "bb87bc7e53d2f54ba65f742e20f32e951d6884fec43bbcd05377ad628dd16a78",
+      "bytes": 1890
+    },
+    {
+      "path": "invest.md",
+      "sha256": "e4806970c3a8096ebec391375952cfb9f095a3073230886d432abce524534d6f",
+      "bytes": 5757
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/hohn-concentrated-quality",
+  "name": "hohn-concentrated-quality",
+  "path": "skills/questflowai/investorskills/hohn-concentrated-quality",
+  "digest": "sha256:85f322082eb007ec52e46a32c15c95d193c4c71560717244fedd7c789f57af76",
+  "bytes": 7771,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "ee6375a3e5b581ab57eac2f4d4aabd85c0ae68ae974acbb63b0250e1acda031b",
+      "bytes": 1960
+    },
+    {
+      "path": "invest.md",
+      "sha256": "d05888dadcde4d508ba320191289a3e1e62bdab8f431b22d6aa033726da37b2d",
+      "bytes": 5811
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

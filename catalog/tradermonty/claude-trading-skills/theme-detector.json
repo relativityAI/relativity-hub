@@ -1,0 +1,317 @@
+{
+  "id": "tradermonty/claude-trading-skills/theme-detector",
+  "name": "theme-detector",
+  "path": "skills/tradermonty/claude-trading-skills/theme-detector",
+  "digest": "sha256:c8cbfc8ae55dc77e8773bbd1cdcf41d01c62ff2389d8d344bcf2ad13dfc6cb96",
+  "bytes": 692043,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "b83938dc37bb4b5b4ed4b73e5c1a4fb7bf1ee5d13c9c0ed80cabdd01f0f8a0c0",
+      "bytes": 24364
+    },
+    {
+      "path": "assets/report_template.md",
+      "sha256": "8a6a27d65b0e13d38f2d345a659d72fe3666f98adf1d5ceeca167124c7d70d8e",
+      "bytes": 4559
+    },
+    {
+      "path": "references/cross_sector_themes.md",
+      "sha256": "f5a321155b04f5cd36aaea07b8323e618a513af0d8722afce4ccdc7b9ae235fc",
+      "bytes": 11323
+    },
+    {
+      "path": "references/finviz_industry_codes.md",
+      "sha256": "326d0ad2269b3e7248d8523c02a4cab4b9d98328a76e670229d6259848769e46",
+      "bytes": 17861
+    },
+    {
+      "path": "references/thematic_etf_catalog.md",
+      "sha256": "684d4dd498e20a841f99795c7a6a4b687b8d2e2fbbb19f027ccaaf86091c9d96",
+      "bytes": 12245
+    },
+    {
+      "path": "references/theme_detection_methodology.md",
+      "sha256": "f22e7cd8b07b949c273b114a7048020cbb0f1248b43d89dedc6e2061469680d3",
+      "bytes": 15370
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "f1100af5fa4b115b150c71508a1e80b5df2734ece1fd5ff465c0d49c4d3f937a",
+      "bytes": 551
+    },
+    {
+      "path": "scripts/_market_calendar.py",
+      "sha256": "766c86dc5bbb56b8a9a7467e39aa8cc45e26e1364ba25a8d65e4053ee8813274",
+      "bytes": 15728
+    },
+    {
+      "path": "scripts/calculators/__init__.py",
+      "sha256": "ae1c08e424933b1d75dae28f273eb3fd30bf153c0193357b77152f3369c822d2",
+      "bytes": 37
+    },
+    {
+      "path": "scripts/calculators/heat_calculator.py",
+      "sha256": "dbe12ded15968804504d5b59982de288ce939b35803cb3793910d72d5feb6045",
+      "bytes": 6070
+    },
+    {
+      "path": "scripts/calculators/industry_ranker.py",
+      "sha256": "dc42026c876f278056856fa12d64d8f762abf54ec1c5bb15f1e99be17b10a68f",
+      "bytes": 2874
+    },
+    {
+      "path": "scripts/calculators/lifecycle_calculator.py",
+      "sha256": "8d750d7971bb392bc33294f3da5f994922e45e7e5513752df729dbd666f7e065",
+      "bytes": 6388
+    },
+    {
+      "path": "scripts/calculators/theme_classifier.py",
+      "sha256": "ab016d85afd9ceafcb2f7555fcc93f6abc0136f7962632b20530b5a6270c775a",
+      "bytes": 12532
+    },
+    {
+      "path": "scripts/calculators/theme_discoverer.py",
+      "sha256": "8d49d02bb38519dba52e14a222caf0a5c7937d5d2811bceb1c8a3a05855cf36d",
+      "bytes": 9618
+    },
+    {
+      "path": "scripts/config_loader.py",
+      "sha256": "4ef23c8911bf27bb71ab84dbb2e0fcba897099640e3fc9844b7bb20999b7219f",
+      "bytes": 4733
+    },
+    {
+      "path": "scripts/default_theme_config.py",
+      "sha256": "23b5ff7d376b2e6139c5640477d95d61e2904451abff8813c5a57746800e439a",
+      "bytes": 10636
+    },
+    {
+      "path": "scripts/etf_scanner.py",
+      "sha256": "4f3b6b60665a43ac557a5eb6064f4d2428045d3d91a67b8a1055a29f0d38e97c",
+      "bytes": 30584
+    },
+    {
+      "path": "scripts/finviz_performance_client.py",
+      "sha256": "1c74055a577aae3c50e3adf8fb4b57062b6067f71816eeb33c6bc4fc61917dd9",
+      "bytes": 10689
+    },
+    {
+      "path": "scripts/fmp_adapter.py",
+      "sha256": "ae5b3a2fbdb2c4fbfef9def7d5bfaabc569c7e6a65653f1981e8f6e46c638a32",
+      "bytes": 1535
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "b19f24259944f13bba94b6f3a25544e1b8156d564b1d3d086da389d26c15d7ef",
+      "bytes": 20259
+    },
+    {
+      "path": "scripts/leadership.py",
+      "sha256": "22055264ab55d0cd781eb805c6eda4fae86b9eb74aa963db2ea854fc1aeb97a9",
+      "bytes": 18028
+    },
+    {
+      "path": "scripts/report_generator.py",
+      "sha256": "0bf56039c5bea496585078686837814adebc43e308ec596a1eb2c70f769f0781",
+      "bytes": 32270
+    },
+    {
+      "path": "scripts/representative_stock_selector.py",
+      "sha256": "0a863dac3fa59ecea15150fb8d5389ba1cbfb6cc7d95d4ffa7fc4fc511ba8474",
+      "bytes": 26651
+    },
+    {
+      "path": "scripts/scorer.py",
+      "sha256": "5aeb44eac9f8ea304b83331682c882e74c114cbac1dbacd53e741d17ecd5669e",
+      "bytes": 3008
+    },
+    {
+      "path": "scripts/tests/README.md",
+      "sha256": "0b509be59f33a5a608c867417640da60e5dcd69733162e4ec612cca10c1de085",
+      "bytes": 653
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "08e0fad225f683707c7b785a22cb5c278c8e0bfaae1d275cc6dc9aa8d5caf4e1",
+      "bytes": 634
+    },
+    {
+      "path": "scripts/tests/test_config_loader.py",
+      "sha256": "0661056e4216f9743ad012182cf1e074060a6f5907ad9382728359ed7471e0ba",
+      "bytes": 7904
+    },
+    {
+      "path": "scripts/tests/test_credential_diagnostics.py",
+      "sha256": "2ad5e71cffee95631b050e8198ea8e2fba8e8997988af6d5324126251fafeeab",
+      "bytes": 2059
+    },
+    {
+      "path": "scripts/tests/test_detect_divergence.py",
+      "sha256": "6749196430fc71ff8930c6d8335edfb7f02c1eee3cc93ec7d761827d08606f83",
+      "bytes": 3971
+    },
+    {
+      "path": "scripts/tests/test_elite_volume_ranking.py",
+      "sha256": "108f5ab87d9ed0f98386f2f3dfb8d6d5a89f7ff5696fa798ddcac69df25e1c1b",
+      "bytes": 6652
+    },
+    {
+      "path": "scripts/tests/test_etf_scanner.py",
+      "sha256": "e389a6e024a736429db9309c04830644987ddaa2511ec72e07574f5920ef38cf",
+      "bytes": 45534
+    },
+    {
+      "path": "scripts/tests/test_finviz_elite_export_contract.py",
+      "sha256": "7e74f18cfbf233929d56dbe70b5cb691575564c042efdf67004fa8f28f55a1c4",
+      "bytes": 5307
+    },
+    {
+      "path": "scripts/tests/test_finviz_group_export.py",
+      "sha256": "ec101d1b7d54b7bd8ed0340a1b542728ad0b54ebbbd18e3df03cbc6c5b8e65af",
+      "bytes": 11293
+    },
+    {
+      "path": "scripts/tests/test_finviz_performance_client.py",
+      "sha256": "1ba06f4b76a5f6bdec8d47e1b7eed0ddaa88aa30f4aef6abd2c0694df4f19e39",
+      "bytes": 5302
+    },
+    {
+      "path": "scripts/tests/test_fmp_stable_migration.py",
+      "sha256": "050b18116e64e7be17bb7f9cb8d3d51f7276a983da4aed97606789edf6966419",
+      "bytes": 3951
+    },
+    {
+      "path": "scripts/tests/test_generated_transport.py",
+      "sha256": "22fff1f468c5441385107c414b125edc0592df5823036f779855bca9b40f6c87",
+      "bytes": 8535
+    },
+    {
+      "path": "scripts/tests/test_heat_calculator.py",
+      "sha256": "bfc8acb90700ab0145bd9eba9b3d5a0954f15d3db9cc713408d538424958ae90",
+      "bytes": 9375
+    },
+    {
+      "path": "scripts/tests/test_industry_ranker.py",
+      "sha256": "bdf1ab170b4b512ab24500841968502113ab421ad9467311357dddc7ef6682c7",
+      "bytes": 10925
+    },
+    {
+      "path": "scripts/tests/test_leadership.py",
+      "sha256": "41a9305ed8f85cc095addf75c2884d82765791eb84d0e36756a002a241a1f8c6",
+      "bytes": 8925
+    },
+    {
+      "path": "scripts/tests/test_lifecycle_calculator.py",
+      "sha256": "539785c499799bc58a61d0238158ad6f8eee78d7d4b67b3a65a50d568866479c",
+      "bytes": 12279
+    },
+    {
+      "path": "scripts/tests/test_market_calendar_contract.py",
+      "sha256": "8465cfddadb5ba32adb6ab75351309a7ca7bba7b6c8e1d1fcc7b29512f4bf0f0",
+      "bytes": 6484
+    },
+    {
+      "path": "scripts/tests/test_missing_calendar_dependency_exit.py",
+      "sha256": "03b4c44292a3e71dbf3c3399c677fbeea294e533cb006196e5d7748e032ad44b",
+      "bytes": 1277
+    },
+    {
+      "path": "scripts/tests/test_missing_dependency_exit.py",
+      "sha256": "52e13fce082aa0ff312ca6c04092cafc86ca659b7f26f816734edb91df82b570",
+      "bytes": 1551
+    },
+    {
+      "path": "scripts/tests/test_network_timeouts.py",
+      "sha256": "4df007e298dbf82e2110c47985e2f4f50938e1347dc375c29cbd66e83fb62571",
+      "bytes": 4067
+    },
+    {
+      "path": "scripts/tests/test_report_generator.py",
+      "sha256": "a04d3de78d4e35e9e858da3f2efe3bace16399873ca61a8e84eb0bdef2af0840",
+      "bytes": 26575
+    },
+    {
+      "path": "scripts/tests/test_representative_stock_selector.py",
+      "sha256": "f534bd99927b934432ab3f1dbb2e3c7e81e192cbb1f8169118c92a99e102de5d",
+      "bytes": 46041
+    },
+    {
+      "path": "scripts/tests/test_scorer.py",
+      "sha256": "08025d1f9b00637b3fe82d5c4ba038771347d8cd745bc04eee26f403130397b4",
+      "bytes": 7404
+    },
+    {
+      "path": "scripts/tests/test_theme_classifier.py",
+      "sha256": "3fef5c0f8df06a2e63f51f3fdf63b1e591094c5fb8bd2ec97d7e91bc788facc1",
+      "bytes": 26776
+    },
+    {
+      "path": "scripts/tests/test_theme_detector_e2e.py",
+      "sha256": "a263137623dccffce9befbc7704ee2d0b298b3903ea45f38656abe34d0c84006",
+      "bytes": 29737
+    },
+    {
+      "path": "scripts/tests/test_theme_discoverer.py",
+      "sha256": "a18a9d0e1ae5dbc33bcb91f4b673bc9edce849756cee49b3f0aa6745d736830f",
+      "bytes": 19422
+    },
+    {
+      "path": "scripts/tests/test_theme_history.py",
+      "sha256": "9c4aa29f50a7355b8fcdf8bccb0b7e398d200dd837762cf28c1661ade6ad686e",
+      "bytes": 2289
+    },
+    {
+      "path": "scripts/tests/test_theme_matcher.py",
+      "sha256": "7e2a61042cb067554a97d65145fa7748182da6292151710ac96f5942d4d3dcca",
+      "bytes": 3365
+    },
+    {
+      "path": "scripts/tests/test_uptrend_client.py",
+      "sha256": "6090e393e46101e41f93c598d14a0cc6a7d64d2aba958afc93fdfdff93130390",
+      "bytes": 3170
+    },
+    {
+      "path": "scripts/theme_detector.py",
+      "sha256": "64d007f99c54375aa3de08e62255883a2be0404dced4458472024cdaa2d63aa0",
+      "bytes": 45509
+    },
+    {
+      "path": "scripts/theme_history.py",
+      "sha256": "62e4d69b53cd4e81e8c80bd46781bdeb3e09c0012319e58e5a0ca0516472e23f",
+      "bytes": 5209
+    },
+    {
+      "path": "scripts/theme_matcher.py",
+      "sha256": "36f3d38071b38cb7b5a0b57bea4f2215129cda73a29498b7b6ec8a752a49f2aa",
+      "bytes": 7064
+    },
+    {
+      "path": "scripts/themes.yaml",
+      "sha256": "bdda97e3c24d9fcdc4820226d434762879df993a8ce3d6c630db9741db5b1bb4",
+      "bytes": 5250
+    },
+    {
+      "path": "scripts/uptrend_client.py",
+      "sha256": "658b02bb03818dccc0d944e4aea32ef1e184eae5e9f03ee5f857b27bd1eadf9c",
+      "bytes": 9641
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "theme_detector_YYYY-MM-DD_HHMMSS.json",
+    "theme_detector_YYYY-MM-DD_HHMMSS.md",
+    "reports/",
+    "theme_detector.py",
+    "theme_classifier.py",
+    "cross_sector_themes.md",
+    "finviz_industry_scanner.py",
+    "calculators/lifecycle_calculator.py",
+    "report_generator.py",
+    "thematic_etf_catalog.md",
+    "finviz_industry_codes.md",
+    "theme_detection_methodology.md",
+    "report_template.md"
+  ]
+}

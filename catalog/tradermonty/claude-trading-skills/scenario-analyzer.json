@@ -1,0 +1,45 @@
+{
+  "id": "tradermonty/claude-trading-skills/scenario-analyzer",
+  "name": "scenario-analyzer",
+  "path": "skills/tradermonty/claude-trading-skills/scenario-analyzer",
+  "digest": "sha256:89950db5d999d1a05ed84c5c0b872522cb939d112ac196ac063be8839eeb27f8",
+  "bytes": 38657,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "d5d970761233ad2b0b93742f86b08565d2515f5675e05343ef8facb569987ba4",
+      "bytes": 10631
+    },
+    {
+      "path": "references/headline_event_patterns.md",
+      "sha256": "3dd12e6bfabfccee429185085bfc5aba3aa8e6f84734bc3c085fe9385cf0ccff",
+      "bytes": 8059
+    },
+    {
+      "path": "references/scenario_playbooks.md",
+      "sha256": "46ddbf0ccb6b6b6fba4474e4119a861d4ceb41b6a3a0cbadd055c22891534171",
+      "bytes": 8757
+    },
+    {
+      "path": "references/sector_sensitivity_matrix.md",
+      "sha256": "ac3f3d11bb3b34f3914236d373d8de275a1847d05927bc801869830a97ef25fa",
+      "bytes": 9760
+    },
+    {
+      "path": "scripts/tests/test_skill_contract.py",
+      "sha256": "39b16eda78682a6d72381f9b6a2fe206c1db879dc4072763da755a844858cc2c",
+      "bytes": 1450
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "headline_event_patterns.md",
+    "sector_sensitivity_matrix.md",
+    "scenario_playbooks.md",
+    "reports/",
+    "scenario_analysis_venezuela_20260104.md",
+    "reports/scenario_analysis_fed_rate_hike_20260104.md"
+  ]
+}

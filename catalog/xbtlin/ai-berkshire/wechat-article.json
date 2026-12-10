@@ -1,0 +1,24 @@
+{
+  "id": "xbtlin/ai-berkshire/wechat-article",
+  "name": "wechat-article",
+  "path": "skills/xbtlin/ai-berkshire/wechat-article",
+  "digest": "sha256:3752d204c14be33e8892ae912561b248f1fe93b2fb6a499becd9d7d2b9e94225",
+  "bytes": 11171,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "6b769fffc2cb3e27f83963f1f2afa9e0e6520fa7a4dd1dd7233a614331aa796e",
+      "bytes": 11171
+    }
+  ],
+  "closure": [
+    "tools"
+  ],
+  "upstreamUnresolved": [
+    "相对路径",
+    "skills/wechat-article.md",
+    "AGENTS.md",
+    "reports/AI产业研究/",
+    "reports/"
+  ]
+}

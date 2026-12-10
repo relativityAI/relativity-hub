@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/sequoia-founder-market",
+  "name": "sequoia-founder-market",
+  "path": "skills/questflowai/investorskills/sequoia-founder-market",
+  "digest": "sha256:c10111314077208efb6315a26aef8e9fb4adef31332b0d6ab06666406d15d6a4",
+  "bytes": 8048,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "ffd7731a50daf7c7041939cd7d9cfb6f43725f6b7183f8b58a3557804b845b9c",
+      "bytes": 1937
+    },
+    {
+      "path": "invest.md",
+      "sha256": "b4160f6eac78398a49bdf09458f79be007665af75c576ea414f51d1f9c56ed83",
+      "bytes": 6111
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

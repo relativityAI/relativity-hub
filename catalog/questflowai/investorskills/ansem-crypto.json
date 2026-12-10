@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/ansem-crypto",
+  "name": "ansem-crypto",
+  "path": "skills/questflowai/investorskills/ansem-crypto",
+  "digest": "sha256:cf92fcb8bf582417c5e1829f7289657c79d856703bdbfc3108cdb7281b835057",
+  "bytes": 17400,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "d419b778e8ed958c19b48017fc8358cf7008b59a90e117e463e03f5298651fab",
+      "bytes": 3172
+    },
+    {
+      "path": "invest.md",
+      "sha256": "2cd12cbec4225d0314fb97fe93267fcf82dc631daf4ebb22687758c7ebe997ad",
+      "bytes": 14228
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

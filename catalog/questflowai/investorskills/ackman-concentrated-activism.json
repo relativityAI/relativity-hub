@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/ackman-concentrated-activism",
+  "name": "ackman-concentrated-activism",
+  "path": "skills/questflowai/investorskills/ackman-concentrated-activism",
+  "digest": "sha256:4e7b5ee3da8e9fc126b4f75e8b351d5d4f2e6096851b477c18478cf7245759f4",
+  "bytes": 7948,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "d8f1e7c94b213b25c2ff3ddf387bd1e9ee842f1384c5ba05aeadd514dd38a020",
+      "bytes": 1963
+    },
+    {
+      "path": "invest.md",
+      "sha256": "3d7756226cdec1529ebfe418fc923940105fc4bba84a1086c5da957ee5b1d947",
+      "bytes": 5985
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

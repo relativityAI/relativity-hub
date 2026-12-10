@@ -1,0 +1,104 @@
+{
+  "id": "tradermonty/claude-trading-skills/stockbee-momentum-burst-screener",
+  "name": "stockbee-momentum-burst-screener",
+  "path": "skills/tradermonty/claude-trading-skills/stockbee-momentum-burst-screener",
+  "digest": "sha256:26cb1640583cdb3dd78a740a074a1e6c52c3497279b1f734db106fe327b7dc65",
+  "bytes": 209520,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "b0d4f7fe8f8e01e043d3e4953fd2c81b0b61168cafe3fb66b7aa01d1d869fc1e",
+      "bytes": 9289
+    },
+    {
+      "path": "references/entry_exit_rules.md",
+      "sha256": "b94a09ac43eacf197a0e75ef8cc6bb983ed7a2cdf9c33941838d5a6810808f4d",
+      "bytes": 1456
+    },
+    {
+      "path": "references/momentum_burst_methodology.md",
+      "sha256": "02aab6f34d9e4f2bc24e6878d6aa7cc4260f725dae79db493c76e91b01c757f2",
+      "bytes": 2038
+    },
+    {
+      "path": "references/scoring_system.md",
+      "sha256": "50bc9083e2d781113edcc84d81484d169c4fd249ce898b17e2813f808ca9083f",
+      "bytes": 1954
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "fcce2073eb679a2c13b4a9ade9659ace52a7e99110f1676b1d8437a2b60390d9",
+      "bytes": 204
+    },
+    {
+      "path": "scripts/_market_calendar.py",
+      "sha256": "766c86dc5bbb56b8a9a7467e39aa8cc45e26e1364ba25a8d65e4053ee8813274",
+      "bytes": 15728
+    },
+    {
+      "path": "scripts/evaluation_coverage.py",
+      "sha256": "2a0b1bcefa5068d4343bc05a1108b36156a24743e80ee6eff7356582e6db9ac2",
+      "bytes": 2826
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "717b9c2bf5ee3bff7e7a06d39fc2e0872031eacbca5d0b36ad1c6908605808c6",
+      "bytes": 23085
+    },
+    {
+      "path": "scripts/screen_momentum_burst.py",
+      "sha256": "517727ff6fd203c82191f13b9758c758265ea1662b371f96adcaf9dbf6dee398",
+      "bytes": 56337
+    },
+    {
+      "path": "scripts/tests/test_evaluation_coverage.py",
+      "sha256": "e45f8e7ba9be732bc33969e7623a53ca4dd9f283fff30978e623337d8a553133",
+      "bytes": 16814
+    },
+    {
+      "path": "scripts/tests/test_fmp_universe_plan_gate.py",
+      "sha256": "609a97a56cad8c33e464dc80a656e3134b7ff6ef514ab1a2047f5565fb807520",
+      "bytes": 2048
+    },
+    {
+      "path": "scripts/tests/test_market_calendar_contract.py",
+      "sha256": "8465cfddadb5ba32adb6ab75351309a7ca7bba7b6c8e1d1fcc7b29512f4bf0f0",
+      "bytes": 6484
+    },
+    {
+      "path": "scripts/tests/test_missing_dependency_exit.py",
+      "sha256": "2439eeb5f4013ae59ec6062a7e35f0f1c7b00cc85e0a2189ff8c72a0cc9a5798",
+      "bytes": 1068
+    },
+    {
+      "path": "scripts/tests/test_price_freshness.py",
+      "sha256": "9365c201729e67786c11848d5a6e22bcdd17b833c1b81db51be7fb39c18bdb97",
+      "bytes": 12996
+    },
+    {
+      "path": "scripts/tests/test_screen_momentum_burst.py",
+      "sha256": "58321b11149b4c5a12b52819c5cf3de212ee0d751e09803159a61f694f07c9f4",
+      "bytes": 6302
+    },
+    {
+      "path": "scripts/tests/test_screen_momentum_burst_coverage.py",
+      "sha256": "849dfb405855b847b104955f9c7edba0c17f6847c1f7740a7c7b4d13054e6f6c",
+      "bytes": 44648
+    },
+    {
+      "path": "scripts/tests/test_zero_result_reasons.py",
+      "sha256": "99c1e96abf61b5b0cfaf652b9df0ce3afce7cfcd3b0373d08e10732156471bcb",
+      "bytes": 6243
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "docs/en/getting-started.md#fmp-plans",
+    "docs/dev/evaluation-coverage-contract.md",
+    "docs/dev/provider-contracts.md",
+    "stockbee_momentum_burst_YYYY-MM-DD_HHMMSS.json",
+    "stockbee_momentum_burst_YYYY-MM-DD_HHMMSS.md"
+  ]
+}

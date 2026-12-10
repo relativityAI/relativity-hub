@@ -1,0 +1,127 @@
+{
+  "id": "tradermonty/claude-trading-skills/pead-screener",
+  "name": "pead-screener",
+  "path": "skills/tradermonty/claude-trading-skills/pead-screener",
+  "digest": "sha256:56cc47e60644c66ec5033e515d66adc71381479dae0d0d8cdaefc5e2c058ed9c",
+  "bytes": 233586,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "47cf00d5dc0725f51ecfa18041d49819e32f197e5e430e43c82f853b4f0989ee",
+      "bytes": 5365
+    },
+    {
+      "path": "references/entry_exit_rules.md",
+      "sha256": "604d29b80c26273fee43b6180e212a5273874361b61b4983479ecc1d640cfbb8",
+      "bytes": 3906
+    },
+    {
+      "path": "references/pead_strategy.md",
+      "sha256": "78bbaa260b3020ab62d3d35b8d5b8b846d703330d459fd85a49ea66b343b6ecc",
+      "bytes": 5462
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "18b5cfdab437ba11fe037dff1efa4e25c2df2c991e2d07c3490b216ef8bb7b7c",
+      "bytes": 128
+    },
+    {
+      "path": "scripts/_fmp_compat.py",
+      "sha256": "c549cf54f9a620577b01af2707aa5832543586616c975cf08265966a677f5b67",
+      "bytes": 5935
+    },
+    {
+      "path": "scripts/_price_bars.py",
+      "sha256": "311bab8b5067edd93e4e396a06802e33a2ce593f4e5afd6e391e727695d3c46e",
+      "bytes": 3577
+    },
+    {
+      "path": "scripts/calculators/__init__.py",
+      "sha256": "84aba8a9ce37ef6d1581ee5e73f3f3d4b6cefc6640b771907aa364c0d8d971fe",
+      "bytes": 28
+    },
+    {
+      "path": "scripts/calculators/breakout_calculator.py",
+      "sha256": "e4dfbb764a59a21afef3ae8a47379b70c9c312bd2e3b7fbff55d4e716c994426",
+      "bytes": 3126
+    },
+    {
+      "path": "scripts/calculators/liquidity_calculator.py",
+      "sha256": "dd6eeefb8baa0b0514bb4503eebf3c6e54856658178956c62f69c20bf6b2a5c3",
+      "bytes": 2668
+    },
+    {
+      "path": "scripts/calculators/risk_reward_calculator.py",
+      "sha256": "529c3446388d2e796b6b45569a4eb626d74c91e43da9af97ed84b457978839b1",
+      "bytes": 2387
+    },
+    {
+      "path": "scripts/calculators/weekly_candle_calculator.py",
+      "sha256": "605f0b19b2967319103e769911de9cec06ac25cff9dbe3a6e00ca0781e2da652",
+      "bytes": 11969
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "155deff4fbce1066c6fc209da2f2cbe4d97101db4e15d08217c2f1c5e68828fe",
+      "bytes": 28999
+    },
+    {
+      "path": "scripts/price_bar_utils.py",
+      "sha256": "47e1f20fc9b86f79b3c3706cfc1827818d814e057d6d33bc343b99ae5991a356",
+      "bytes": 702
+    },
+    {
+      "path": "scripts/report_generator.py",
+      "sha256": "4d70f4d9d1fbb6b3c747e7323e052c97f1c0df0e11bb2af62f70c7657fac7547",
+      "bytes": 11040
+    },
+    {
+      "path": "scripts/scorer.py",
+      "sha256": "5bab3b8f76e7d23da2830f3776a540ee7024df0451da751632a79c0b19320c0e",
+      "bytes": 3697
+    },
+    {
+      "path": "scripts/screen_pead.py",
+      "sha256": "5760c11b96c2c9b98cd561a05b674b48a893f95acd1d75782c8e4bf9ce63e832",
+      "bytes": 31254
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "75548b4ffcce8738dfb5909785522f2986fb9e36e6f133adc73b7259d12f24ee",
+      "bytes": 181
+    },
+    {
+      "path": "scripts/tests/fixtures/healthy_reports.json",
+      "sha256": "094000ecb75c03e3479136d5910688c85819d0045a81b7177270b1562a900633",
+      "bytes": 3638
+    },
+    {
+      "path": "scripts/tests/test_fmp_client_json_retry.py",
+      "sha256": "59ae7b8c0204b2f42936b22767bbaf3b701cb3e85ea6bb8a304a02b3ee302b0c",
+      "bytes": 1789
+    },
+    {
+      "path": "scripts/tests/test_pead_screener.py",
+      "sha256": "467bd9c22ba728596481e44e8ce0c613699054d5477daea1c5b050c31412442f",
+      "bytes": 96173
+    },
+    {
+      "path": "scripts/tests/test_price_bars_contract.py",
+      "sha256": "37292c0276c804ec8729891dfd55aa88cfb00b9c4dbbfd8420065807370f26da",
+      "bytes": 1461
+    },
+    {
+      "path": "scripts/tests/test_price_gaps.py",
+      "sha256": "65f933f3e5dd0a970a62bb9172dee1ba8057622157d97997847b7813027b5c6f",
+      "bytes": 10101
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "pead_screener_YYYY-MM-DD_HHMMSS.json",
+    "pead_screener_YYYY-MM-DD_HHMMSS.md",
+    "n/a"
+  ]
+}

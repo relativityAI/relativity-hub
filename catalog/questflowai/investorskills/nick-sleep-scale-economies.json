@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/nick-sleep-scale-economies",
+  "name": "nick-sleep-scale-economies",
+  "path": "skills/questflowai/investorskills/nick-sleep-scale-economies",
+  "digest": "sha256:fc9f6491ef25c95aba3041930e674c814956bed283d7fb42b14697d98ed134c5",
+  "bytes": 9281,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "a683f511b2033b9501e292eb6b4c712451390a97eae7fb56b1cf444091ad4c3f",
+      "bytes": 1680
+    },
+    {
+      "path": "invest.md",
+      "sha256": "be29f052559c50ddd476291849fcafac5241c79cac56db4d9100337176c880fe",
+      "bytes": 7601
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

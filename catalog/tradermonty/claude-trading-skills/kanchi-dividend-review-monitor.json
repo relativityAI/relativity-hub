@@ -1,0 +1,63 @@
+{
+  "id": "tradermonty/claude-trading-skills/kanchi-dividend-review-monitor",
+  "name": "kanchi-dividend-review-monitor",
+  "path": "skills/tradermonty/claude-trading-skills/kanchi-dividend-review-monitor",
+  "digest": "sha256:b0d8d7fe84e9a290a9ea5025560a71d29a8959ef8e924b3e4fb50196479987fd",
+  "bytes": 36233,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "20da33d7dc9c8013aad1d129ef725e5fbaab5c3d533c6f1f1fa761a47362657d",
+      "bytes": 5242
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "b10d55d2b0d9b4592e0120da19ad4ceeae5c60d0c459ba511d5bdab6ca5a4a5f",
+      "bytes": 130
+    },
+    {
+      "path": "references/input-schema.md",
+      "sha256": "6532463fc0f599004cc9ddb337b32d54a452343dd202a4ebda9e46e04a5db0b5",
+      "bytes": 1681
+    },
+    {
+      "path": "references/review-ticket-template.md",
+      "sha256": "c47da0e18116577171b7b57758255773cc66f7ff16aa5da18bad5b19a7f0fcb9",
+      "bytes": 581
+    },
+    {
+      "path": "references/trigger-matrix.md",
+      "sha256": "6b060e555118f15b8f50d42f051c08b972f3e1cae11ab376bf30613e8c8f93ad",
+      "bytes": 2108
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "73634381ea0c101acafd6fe5bcea1a7a111af65b6c0cab4ad8a998476db095ec",
+      "bytes": 70
+    },
+    {
+      "path": "scripts/build_review_queue.py",
+      "sha256": "6b915779ea5a72f2711b45701cfa7533292aa67b9ce37ef7a383decad3aba1c1",
+      "bytes": 17176
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "6890cadcea4e59b7cedd8ba0f1d3e180183012b70e7497ac2df3a39e34daaf50",
+      "bytes": 153
+    },
+    {
+      "path": "scripts/tests/test_build_review_queue.py",
+      "sha256": "5257607af6057da74f4738366460806408932058e40b7ac431c0f49d15739dfd",
+      "bytes": 9092
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "OK/WARN/REVIEW",
+    "review_queue_20260227.json",
+    ".md",
+    "company_tickers.json"
+  ]
+}

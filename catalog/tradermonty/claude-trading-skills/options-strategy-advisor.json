@@ -1,0 +1,86 @@
+{
+  "id": "tradermonty/claude-trading-skills/options-strategy-advisor",
+  "name": "options-strategy-advisor",
+  "path": "skills/tradermonty/claude-trading-skills/options-strategy-advisor",
+  "digest": "sha256:c941fcc04c3719e14b9c31e0fd2f95c931919e3b7c9a42127241d9fe27b1d981",
+  "bytes": 124453,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "7a495f919c5903400b10d48ce05afca2be571a921c9a7628d217811913a6318d",
+      "bytes": 14000
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "fe6d8241ad9eb2eb41ae5a7326e1b8eb17c7f606eacac983376bd1f50ba4a12f",
+      "bytes": 14532
+    },
+    {
+      "path": "references/analysis_report_template.md",
+      "sha256": "437257b5e67e6436d384e3733eb41eb223fabeeb5da1709f741a7607da13a356",
+      "bytes": 3360
+    },
+    {
+      "path": "references/black_scholes_methodology.md",
+      "sha256": "12a71b527218253b714caf49569f1d052a91912917e475f106e1ea04165c880d",
+      "bytes": 8859
+    },
+    {
+      "path": "references/common_use_cases.md",
+      "sha256": "bcb5a2ba3c071d4440890942fe48d6c5f9de25f1bf32de3c79dcd9cd60a56624",
+      "bytes": 1286
+    },
+    {
+      "path": "references/pricing_and_volatility_guidance.md",
+      "sha256": "bea9cad0256b7a7cd82b3acd558d260f484409fa850a0eaae5955a51a9a74084",
+      "bytes": 1884
+    },
+    {
+      "path": "references/strategy_analysis_examples.md",
+      "sha256": "fe87c9575199cd4c48750eca0bd2833c4c89884311a89d8174f7d6e85dc829f9",
+      "bytes": 8906
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "2e2e9bf5e8cd309d1846c9bf051544317ee53cbdf965a218ddebe2365c39b9e7",
+      "bytes": 199
+    },
+    {
+      "path": "scripts/black_scholes.py",
+      "sha256": "3ea1c766a2a2ac2cc76a9663220ec3c17c297142b089a7e1d288948248d64e42",
+      "bytes": 19382
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "969b006105c9e2cc5307f8acc8e00595f521119eafeb3ec572480495a2f74785",
+      "bytes": 21196
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "1638bee2ef0443f5ba6e84f271177ca903aab2bf2cfe69a8ac9b34f135cdf96a",
+      "bytes": 308
+    },
+    {
+      "path": "scripts/tests/test_black_scholes.py",
+      "sha256": "239a40ec9099ed8db8a1e09fc2915cbdbf200b1b57f748eec2dfba292a3c6ca4",
+      "bytes": 9939
+    },
+    {
+      "path": "scripts/tests/test_fmp_client_breaker.py",
+      "sha256": "eb75ea87566652afaa2d99df35009acc76688263e78835cdb0694ef0ab560fce",
+      "bytes": 6312
+    },
+    {
+      "path": "scripts/tests/test_generated_market_data.py",
+      "sha256": "7c3852c7db90e4cc7e84260ca8a3753c8db2b9bb94e2614a7d8f770cc2eb66d8",
+      "bytes": 14290
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "black_scholes.py",
+    "0.0"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "himself65/finance-skills/stock-correlation",
+  "name": "stock-correlation",
+  "path": "skills/himself65/finance-skills/market-analysis/skills/stock-correlation",
+  "digest": "sha256:680503a1ac352527e79579ddd337c57e2f3fd0fceac561774c35a6440b755496",
+  "bytes": 19613,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "820411eb1b06186ab8533d1c671b44c56a85ea17ccd82178abadfb768da80376",
+      "bytes": 2172
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "1fc3ebf4751111dd95cb634df4f70f2c4b4ed217cd9d82fa8e8b8fa17a515f2c",
+      "bytes": 13694
+    },
+    {
+      "path": "references/sector_universes.md",
+      "sha256": "7a3c06b416265a360bbcecb6020fec057deba282252fd19e4cd90b600c30f227",
+      "bytes": 3747
+    }
+  ],
+  "closure": [
+    "opencli-plugins/tradingview",
+    "opencli-plugins/hyperliquid"
+  ],
+  "upstreamUnresolved": []
+}

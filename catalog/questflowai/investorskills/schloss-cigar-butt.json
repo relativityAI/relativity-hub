@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/schloss-cigar-butt",
+  "name": "schloss-cigar-butt",
+  "path": "skills/questflowai/investorskills/schloss-cigar-butt",
+  "digest": "sha256:3323d88b2d511f1df0d0b6d94ee46dae609b02ec6add50590a24b4b3c6a45a56",
+  "bytes": 7520,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "09fd98ee4bd6980d09c2567d43edbe087957079e3c397ed26a888d80a4df1636",
+      "bytes": 1871
+    },
+    {
+      "path": "invest.md",
+      "sha256": "6b3fd9374bdf6522fc5eaa131cfcc07cc7085432593d0b0b7354773c323135b8",
+      "bytes": 5649
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

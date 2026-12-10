@@ -1,0 +1,127 @@
+{
+  "id": "tradermonty/claude-trading-skills/earnings-trade-analyzer",
+  "name": "earnings-trade-analyzer",
+  "path": "skills/tradermonty/claude-trading-skills/earnings-trade-analyzer",
+  "digest": "sha256:7ccfb02791dbba537e1956253b60a6bfad229eaa433330a3ace346ed56600186",
+  "bytes": 238113,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "db6c74f7d7696aadf54f690517d0ccfb0234e3ab3adc2d7c85c500e78bb91e4c",
+      "bytes": 7559
+    },
+    {
+      "path": "references/scoring_methodology.md",
+      "sha256": "4fb6a3a6a914de61495a97700e1a9e7adfb1d3053c9c58f3a0b24804d3ca7ba4",
+      "bytes": 3854
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "fcce2073eb679a2c13b4a9ade9659ace52a7e99110f1676b1d8437a2b60390d9",
+      "bytes": 204
+    },
+    {
+      "path": "scripts/_fmp_compat.py",
+      "sha256": "c549cf54f9a620577b01af2707aa5832543586616c975cf08265966a677f5b67",
+      "bytes": 5935
+    },
+    {
+      "path": "scripts/_market_calendar.py",
+      "sha256": "766c86dc5bbb56b8a9a7467e39aa8cc45e26e1364ba25a8d65e4053ee8813274",
+      "bytes": 15728
+    },
+    {
+      "path": "scripts/analyze_earnings_trades.py",
+      "sha256": "e8127fd476ccdc860763aed0d5659d50d13b864f34816563e9409bfcf87b51eb",
+      "bytes": 25025
+    },
+    {
+      "path": "scripts/calculators/__init__.py",
+      "sha256": "436d921ec235f75086f101c44ad461136046f33950009f9eb379aacf9b53cb28",
+      "bytes": 38
+    },
+    {
+      "path": "scripts/calculators/gap_size_calculator.py",
+      "sha256": "b1b02bc7416059e751fe43ba508a903f32a1c826f9a7d519a9d97511f5b39d2e",
+      "bytes": 5113
+    },
+    {
+      "path": "scripts/calculators/ma200_calculator.py",
+      "sha256": "ee14628a964d178377256c27276ad78ace44e74654448f93132d3c34c354dc79",
+      "bytes": 2427
+    },
+    {
+      "path": "scripts/calculators/ma50_calculator.py",
+      "sha256": "7a8623d484cbc7cb34a04578cd54cc1bfbf6e40da7dcb4b7552047d92e0e3b24",
+      "bytes": 2263
+    },
+    {
+      "path": "scripts/calculators/pre_earnings_trend_calculator.py",
+      "sha256": "9dbd4ab175f83abcb8510020b60514d748fae01df14d3e4f9356da67829a991b",
+      "bytes": 3730
+    },
+    {
+      "path": "scripts/calculators/volume_trend_calculator.py",
+      "sha256": "2cd0ced4613fac680d87d0d9e1fd9ef4a026e0c477ffeb3e4bfb48b843621ff6",
+      "bytes": 4040
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "4fb9de8f56d0a0ae6d23507817efa1431930e14fcb393fa20d7644bdbe3ba2b7",
+      "bytes": 27116
+    },
+    {
+      "path": "scripts/report_generator.py",
+      "sha256": "90897d273701b6f7079bf6c970aa6f1021ebc6cd251aaa1befd0adb9304405b4",
+      "bytes": 9826
+    },
+    {
+      "path": "scripts/scorer.py",
+      "sha256": "56780ef8835ce659c44fbda64a540880ed63c2e705f3995617500d6f55fcb021",
+      "bytes": 4042
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "31dea0935174aec48b18cfac5e428fc01bacb22e68f33d6cf44e6fce0b86ebef",
+      "bytes": 307
+    },
+    {
+      "path": "scripts/tests/test_cli_reports.py",
+      "sha256": "bc242728961093f17a3fe4195a809dc8d0c733cff097c315425687fbd3816c73",
+      "bytes": 7458
+    },
+    {
+      "path": "scripts/tests/test_earnings_calendar_chunking.py",
+      "sha256": "3a7fc3922d7e222bd0f30a9a2f4af808e15211213698060825032cb6270b2cda",
+      "bytes": 7036
+    },
+    {
+      "path": "scripts/tests/test_earnings_trade_analyzer.py",
+      "sha256": "231d88a40e6afd92fbf0ffbdfdc025e898d60df55c5074b67ab8251240bd3bcb",
+      "bytes": 94529
+    },
+    {
+      "path": "scripts/tests/test_fmp_client_historical.py",
+      "sha256": "746b3b4189d5a8c5a2ff091922baf158dea97d9825ab6ea9c747b9405208aa39",
+      "bytes": 2643
+    },
+    {
+      "path": "scripts/tests/test_fmp_stable_migration.py",
+      "sha256": "0bde4a0aa80317e3873cb37a134439c101109a198ecb9d29f8fece887958b0cc",
+      "bytes": 2756
+    },
+    {
+      "path": "scripts/tests/test_market_calendar_contract.py",
+      "sha256": "8465cfddadb5ba32adb6ab75351309a7ca7bba7b6c8e1d1fcc7b29512f4bf0f0",
+      "bytes": 6484
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "America/New_York",
+    "earnings_trade_analyzer_YYYY-MM-DD_HHMMSS.json",
+    "earnings_trade_analyzer_YYYY-MM-DD_HHMMSS.md"
+  ]
+}

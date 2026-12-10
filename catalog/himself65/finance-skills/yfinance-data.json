@@ -1,0 +1,35 @@
+{
+  "id": "himself65/finance-skills/yfinance-data",
+  "name": "yfinance-data",
+  "path": "skills/himself65/finance-skills/market-analysis/skills/yfinance-data",
+  "digest": "sha256:750aea542970ba0878c79c34b73025a85d7f6d827df85df05d0fc6e30c81f566",
+  "bytes": 16476,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "3ce2f944f7260f898e6451905404dd29601ea3c56a2359d5ff8b67e7f512edf3",
+      "bytes": 1790
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "502db0ad9e13da4c48197dad8378080624827847c4c9332be1884c0fb19a932d",
+      "bytes": 5293
+    },
+    {
+      "path": "references/api_reference.md",
+      "sha256": "5303690532bd4a110a8a893673c757630b46900bcb89022c00ab62b4397204d7",
+      "bytes": 9393
+    }
+  ],
+  "closure": [
+    "opencli-plugins/tradingview",
+    "opencli-plugins/hyperliquid"
+  ],
+  "upstreamUnresolved": [
+    "ticker.info",
+    "ticker.splits",
+    "yf.Sector",
+    "ticker.news",
+    "America/New_York"
+  ]
+}

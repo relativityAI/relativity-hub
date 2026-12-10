@@ -1,0 +1,119 @@
+{
+  "id": "tradermonty/claude-trading-skills/mt5-robot-tester",
+  "name": "mt5-robot-tester",
+  "path": "skills/tradermonty/claude-trading-skills/mt5-robot-tester",
+  "digest": "sha256:2b4bf3f27122d7cacbb8f2c69136bec29a3fe8f3c05bc43af27dc73ffe2a89b7",
+  "bytes": 211474,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "8048035bb29937276e2af7b3a039bc99019dd5c130b308ca96ce63fa58d3c8ff",
+      "bytes": 10451
+    },
+    {
+      "path": "assets/dashboard.html",
+      "sha256": "3cdd5befb116e21bfdf5139ad52f4919296a83317304167ab1d427da6d309dbb",
+      "bytes": 11724
+    },
+    {
+      "path": "assets/pipeline_config.template.json",
+      "sha256": "e25f881659f14ee01ca13c2ed595357798615d453fee0c1ea837749b0af0b71e",
+      "bytes": 2348
+    },
+    {
+      "path": "references/mt5-cli-reference.md",
+      "sha256": "8335067ce3b844ab3ee710fc21d2a4278e157238803b555260c38eac6a26bf86",
+      "bytes": 6528
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "73634381ea0c101acafd6fe5bcea1a7a111af65b6c0cab4ad8a998476db095ec",
+      "bytes": 70
+    },
+    {
+      "path": "scripts/dashboard.py",
+      "sha256": "117bc5622dc623bb4bb83e757f925badba07c780e7cde67f8e511f6adc7b8afb",
+      "bytes": 15871
+    },
+    {
+      "path": "scripts/mt5_batch_tester.py",
+      "sha256": "a6fcb65a9c8baf7c2eb75891d7cf97e4a99af39ef0603d807e8e6d780d4f2380",
+      "bytes": 57870
+    },
+    {
+      "path": "scripts/mt5_common.py",
+      "sha256": "3fbf279c1371e4007d6e6b2b2ede4d91fa39677c5f03071f78b45285d492235d",
+      "bytes": 7612
+    },
+    {
+      "path": "scripts/mt5_learnings.py",
+      "sha256": "ed975291dada44cd98feab2900d5a9834c44d35fbcbf0e870113b226422c0307",
+      "bytes": 7644
+    },
+    {
+      "path": "scripts/parse_mt5_optimization.py",
+      "sha256": "88ed8b02c234707fd767485c27fc6bd689efc567a0875e55115d356a66fa2d5a",
+      "bytes": 6610
+    },
+    {
+      "path": "scripts/parse_mt5_report.py",
+      "sha256": "ec5ee3de9b9451322305f8bc19bef5fb3253d980fab4c3a466c7e7068b1a295e",
+      "bytes": 9971
+    },
+    {
+      "path": "scripts/tests/fixtures/sample_opt.xml",
+      "sha256": "cc13d28c7fa9426dccf496c0eff2d385e43872b71f97309ac7d0e27587ae1ebf",
+      "bytes": 12333
+    },
+    {
+      "path": "scripts/tests/fixtures/sample_report.htm",
+      "sha256": "2e0dcc41e2ae9f2199511f13090afa05fd0db5111f4ea12c172c2a1802b4619c",
+      "bytes": 2911
+    },
+    {
+      "path": "scripts/tests/test_batch_tester.py",
+      "sha256": "75a809cc25d141afb8247de7ad3875396201e3b0503a7863c9b0664d31dd7ff7",
+      "bytes": 41078
+    },
+    {
+      "path": "scripts/tests/test_dashboard.py",
+      "sha256": "4b13c741c8dd9c03358b2ff9889f128bff0a4d68fbd9d6e96cbf8d187c367055",
+      "bytes": 7949
+    },
+    {
+      "path": "scripts/tests/test_dashboard_gates.py",
+      "sha256": "8ec5ebfce4f4cd68a12d51080c9570379e97ccccbc6a7124f096fdc3bcdf2e73",
+      "bytes": 3695
+    },
+    {
+      "path": "scripts/tests/test_learnings.py",
+      "sha256": "f2b586f7d8dd12eacdb70b03ef8c3af61e366a1a49b121d4615dcae68eafff5a",
+      "bytes": 1902
+    },
+    {
+      "path": "scripts/tests/test_parse_optimization.py",
+      "sha256": "3d814a101eff4cbc5cf58d0feb2ad07664941089e58a761ad9b5fb47d44dbae1",
+      "bytes": 1940
+    },
+    {
+      "path": "scripts/tests/test_parse_report.py",
+      "sha256": "90cb843242775593e733b93153f4c3128c74828b5b91c30ce84135219a609eff",
+      "bytes": 2967
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    ".set",
+    "terminal64.exe",
+    "state.json",
+    "run.log",
+    ".json",
+    "learnings.json",
+    "learnings.md",
+    "mt5_reports/",
+    "mt5_ini/",
+    "V×0.05"
+  ]
+}

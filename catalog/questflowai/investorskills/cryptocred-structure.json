@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/cryptocred-structure",
+  "name": "cryptocred-structure",
+  "path": "skills/questflowai/investorskills/cryptocred-structure",
+  "digest": "sha256:ecd627c8b55cac6da7c6a0a14a82659e833713a1c2b4b44b9ace42c7747027b0",
+  "bytes": 6909,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "eb92288913b98847c392fe9a5e12c00de19cdbe9fdce96ff7320a9055095e10a",
+      "bytes": 1666
+    },
+    {
+      "path": "invest.md",
+      "sha256": "60eeebb44ffcfb7c662f36357fb7068fd678f2defdba6d7b0fa70df0b2ffee70",
+      "bytes": 5243
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

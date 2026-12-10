@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/delphi-thematic-crypto",
+  "name": "delphi-thematic-crypto",
+  "path": "skills/questflowai/investorskills/delphi-thematic-crypto",
+  "digest": "sha256:3316d697aab01527c106f8c1f65060556d77bb70f89fdf587921b462940c1589",
+  "bytes": 7141,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "98b687f216e211d772dcb177d8e95cf242f9e398151d77de84edac0a194af062",
+      "bytes": 1734
+    },
+    {
+      "path": "invest.md",
+      "sha256": "d73b05f865ea261eb5bab5278068ec02a020d5971792058d7f8ee4199b2e6ec0",
+      "bytes": 5407
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

@@ -1,0 +1,116 @@
+{
+  "id": "tradermonty/claude-trading-skills/downtrend-duration-analyzer",
+  "name": "downtrend-duration-analyzer",
+  "path": "skills/tradermonty/claude-trading-skills/downtrend-duration-analyzer",
+  "digest": "sha256:a978f3a917597bd9649e607e85e8e4e2a62a9d83adc16e63cf5127ef1281bcf0",
+  "bytes": 152181,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "b1ea2e3fc0ed0d2393c378b7412a5e0810e832670a19a6daba943b40b667d2f2",
+      "bytes": 8143
+    },
+    {
+      "path": "references/downtrend_methodology.md",
+      "sha256": "d4462e943d362dbdb089279aa4424ba0caeee86345de0b7b159c4a979574b9a5",
+      "bytes": 6535
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "90c15c3f0c31a14255f473a207f76e189bb6e3416881454589a6c7825c0ae58d",
+      "bytes": 243
+    },
+    {
+      "path": "scripts/analyze_downtrends.py",
+      "sha256": "75366bbfbe364ac7ac9d3e905d9802bcde83ad5987c85f16ebcfcbc2af3e6d6b",
+      "bytes": 26163
+    },
+    {
+      "path": "scripts/downtrend_fmp_client.py",
+      "sha256": "141d12b1424249fa5a079924b4696e7516db50991c9df9a4e6c83caab1673b4e",
+      "bytes": 1213
+    },
+    {
+      "path": "scripts/evaluation_coverage.py",
+      "sha256": "2a0b1bcefa5068d4343bc05a1108b36156a24743e80ee6eff7356582e6db9ac2",
+      "bytes": 2826
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "21bdb218d92e82f1f33279147fed498314ca60013dba2f469fdad65c8fede0b8",
+      "bytes": 21705
+    },
+    {
+      "path": "scripts/generate_histogram_html.py",
+      "sha256": "e6f470f3fef4b784477f5f48fc6cd04599f47d004e8f997ad4cda9e7f53d42f6",
+      "bytes": 13363
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "11c65cfa5cc5ae3cb4061cd490ea1e090747ab45da9229331fc6b010ebfae61c",
+      "bytes": 240
+    },
+    {
+      "path": "scripts/tests/test_analyze_downtrends.py",
+      "sha256": "47a81d2960336f2f89c7a9df2a3b280f9665752c777a0b4d311f11e4d48af3c9",
+      "bytes": 12259
+    },
+    {
+      "path": "scripts/tests/test_analyze_symbol_and_main.py",
+      "sha256": "9e2eab67cbc78519cedf2f6a78accfc5ec88c892b5263bf34ba59a3c8d8eb5cf",
+      "bytes": 13198
+    },
+    {
+      "path": "scripts/tests/test_credential_diagnostics.py",
+      "sha256": "3345466ceb5b06462b671fac1ac404b017108e2ca4945d9241b04b8483f9b0c7",
+      "bytes": 1112
+    },
+    {
+      "path": "scripts/tests/test_fetch_stock_list.py",
+      "sha256": "c6942c5c20e6359c2724b358c246ccae7314b72068913a5979e066cb1b5fdc2d",
+      "bytes": 2573
+    },
+    {
+      "path": "scripts/tests/test_generate_histogram_html.py",
+      "sha256": "f0773fa3d5cfa33bb51aafe7a14e877c9f5b4e11b33585fce3b0099ad74ed793",
+      "bytes": 6292
+    },
+    {
+      "path": "scripts/tests/test_generated_transport.py",
+      "sha256": "48d0a61a371439905ad8eb4c60edd70132d9512fcad6810f024d746ba94ea1ae",
+      "bytes": 17853
+    },
+    {
+      "path": "scripts/tests/test_histogram_encoding.py",
+      "sha256": "f008c4160e42b619c136bbb6abbf5bcbbfa6b76eb2b94a322be917a73ce04410",
+      "bytes": 5703
+    },
+    {
+      "path": "scripts/tests/test_histogram_main.py",
+      "sha256": "e4bc096020dae5e957b36fc13d374ac4772ade6e382d444c762f72d8a3c363b9",
+      "bytes": 3557
+    },
+    {
+      "path": "scripts/tests/test_independent_windows.py",
+      "sha256": "bca1697d51b62e3ed00933fbb6f1710e58a2ced78ff54dbc27f511105ffa3911",
+      "bytes": 3920
+    },
+    {
+      "path": "scripts/tests/test_zero_result_reasons.py",
+      "sha256": "fa350e4bfaf3ef0debf791d5e85b7c85174840780f4cc6102f6e71eb58c8d28b",
+      "bytes": 5283
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "docs/en/getting-started.md#fmp-plans",
+    "docs/dev/provider-contracts.md",
+    "reports/downtrend_histogram_YYYY-MM-DD.html",
+    "reports/",
+    "downtrend_analysis_YYYY-MM-DD_HHMMSS.json",
+    "downtrend_analysis_YYYY-MM-DD_HHMMSS.md",
+    "downtrend_histogram_YYYY-MM-DD_HHMMSS.html"
+  ]
+}

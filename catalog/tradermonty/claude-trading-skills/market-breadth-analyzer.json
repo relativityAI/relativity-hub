@@ -1,0 +1,176 @@
+{
+  "id": "tradermonty/claude-trading-skills/market-breadth-analyzer",
+  "name": "market-breadth-analyzer",
+  "path": "skills/tradermonty/claude-trading-skills/market-breadth-analyzer",
+  "digest": "sha256:9dd6a113789f58ce4ba39d3a923a66cc1ba30f344e5021779f996fe8bd66d597",
+  "bytes": 196268,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "d03cc9c2e61da49b07ebdb89840941391b47854567923822b0d67a631ab24a7d",
+      "bytes": 7547
+    },
+    {
+      "path": "references/breadth_analysis_methodology.md",
+      "sha256": "992b7af208b6fe30dee6b00ee5a934014ab273c37b6ad6dfe4405e579693d49c",
+      "bytes": 13992
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "18b5cfdab437ba11fe037dff1efa4e25c2df2c991e2d07c3490b216ef8bb7b7c",
+      "bytes": 128
+    },
+    {
+      "path": "scripts/calculators/__init__.py",
+      "sha256": "df009f89a78a47d507b31f11629be439bd083dc6f3d01c7b2dd025d862207437",
+      "bytes": 47
+    },
+    {
+      "path": "scripts/calculators/bearish_signal_calculator.py",
+      "sha256": "284b224793c173f107d41b5137957f5d2fe7a130845d9b8465f9a8081f1412fe",
+      "bytes": 4756
+    },
+    {
+      "path": "scripts/calculators/cycle_calculator.py",
+      "sha256": "ba533a7bedc14183098ba322ecab609d2b8d4f6ee87ea41c512af7a1761e0c59",
+      "bytes": 5404
+    },
+    {
+      "path": "scripts/calculators/divergence_calculator.py",
+      "sha256": "55bfb81a8e78ad7cf20a56b5a050c06afac79d592000dc0df7ecb3cd4676e9e2",
+      "bytes": 7264
+    },
+    {
+      "path": "scripts/calculators/historical_context_calculator.py",
+      "sha256": "cb40031214236595e346a988014fcd37ef5d80932700bb5036c1b415f2a6d6b3",
+      "bytes": 3502
+    },
+    {
+      "path": "scripts/calculators/ma_crossover_calculator.py",
+      "sha256": "7b1972fec6741265da72d702d9b36ee2ca24a2e223476e37369c5a015e67982e",
+      "bytes": 3299
+    },
+    {
+      "path": "scripts/calculators/trend_level_calculator.py",
+      "sha256": "4d333e1314a6d9962858bde0d57909afc5928a6c8962f0d2976fc1450715d05d",
+      "bytes": 3964
+    },
+    {
+      "path": "scripts/csv_client.py",
+      "sha256": "b396de4f77f614d4973be1b7af98463fc24be0cbe829cd478dbd40c0a5ff1d46",
+      "bytes": 11210
+    },
+    {
+      "path": "scripts/evaluation_coverage.py",
+      "sha256": "2a0b1bcefa5068d4343bc05a1108b36156a24743e80ee6eff7356582e6db9ac2",
+      "bytes": 2826
+    },
+    {
+      "path": "scripts/history_tracker.py",
+      "sha256": "e5f812399c24c915e05ab7442638de31ff8d1970501f63d68253c866ac37d06b",
+      "bytes": 2984
+    },
+    {
+      "path": "scripts/market_breadth_analyzer.py",
+      "sha256": "a4750cb881d7ed85ee53c008d84b1b74a71e3a838ac99190654b58037ac2c121",
+      "bytes": 12799
+    },
+    {
+      "path": "scripts/provenance_contract.py",
+      "sha256": "613c6c6bc5b61b488b9b7521099496dc577c42bd84b98e651188e350810f0c72",
+      "bytes": 7607
+    },
+    {
+      "path": "scripts/report_generator.py",
+      "sha256": "74068c59188681fd8fd8e0bf594231c54de0c327c56336286e0e06c552418483",
+      "bytes": 17128
+    },
+    {
+      "path": "scripts/scorer.py",
+      "sha256": "aa59b22b3879bab60c8accb3d9e76e0408eaddb4e73049ec3e771b760bcc28f0",
+      "bytes": 9159
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "8a3b63e80babf0e8621d12b125a0a029f36090488fd372b4e328c3c2345a90ca",
+      "bytes": 1578
+    },
+    {
+      "path": "scripts/tests/test_bearish_signal_calculator.py",
+      "sha256": "4bf2ede670c70dc42354923e81dbcb36b1cee9477c7a844f0c439a5ef415a83e",
+      "bytes": 5601
+    },
+    {
+      "path": "scripts/tests/test_csv_client.py",
+      "sha256": "3e1a0cf29f3238ed940bc76b07bc18d34ed0dd0a44aaaf1b651aaea528919b20",
+      "bytes": 9373
+    },
+    {
+      "path": "scripts/tests/test_csv_schema_drift.py",
+      "sha256": "171b4564e877054e7fe1a665cc12337a591d6bf41d71eeaf274a6dbe43a5b327",
+      "bytes": 6159
+    },
+    {
+      "path": "scripts/tests/test_cycle_calculator.py",
+      "sha256": "6e816243ea829179a3bddd2178530895c98715564597b606b614699ac352709c",
+      "bytes": 1686
+    },
+    {
+      "path": "scripts/tests/test_divergence_calculator.py",
+      "sha256": "37333b16340e767d77b64e94cf82a736fad0b3652333334c67aea2b5b17ba391",
+      "bytes": 8838
+    },
+    {
+      "path": "scripts/tests/test_historical_context_calculator.py",
+      "sha256": "1846d3e958cfff18171087409b4d55f4fdd0a6453a0adf7aca8f32d24ae1409b",
+      "bytes": 3664
+    },
+    {
+      "path": "scripts/tests/test_history_tracker.py",
+      "sha256": "540708f6c620a4b16aba0f6682a7f94c18043e6f6e93aa58bf54a5865aa032db",
+      "bytes": 4243
+    },
+    {
+      "path": "scripts/tests/test_ma_crossover_calculator.py",
+      "sha256": "124d05e38216029966b427e89e139193c2258bed2bbaf6de643ca4325ea8d19a",
+      "bytes": 4547
+    },
+    {
+      "path": "scripts/tests/test_main_provenance.py",
+      "sha256": "84e3a7c08cce6be1e6229d66d064a37f933fadd319e73f8f53b1de7cbcd4665d",
+      "bytes": 5917
+    },
+    {
+      "path": "scripts/tests/test_provenance_contract.py",
+      "sha256": "1b1d941e6febfbd3f6f1956cd5cfd3abf5bb9e1b2dbca88981b69fe517de0ccd",
+      "bytes": 6077
+    },
+    {
+      "path": "scripts/tests/test_report_generator.py",
+      "sha256": "487b0219fdf130ca82b7f56bf7a2ff7021d81e0dee8a09f25c5b804674b98292",
+      "bytes": 15826
+    },
+    {
+      "path": "scripts/tests/test_scorer.py",
+      "sha256": "2b691129a236c83fd46661bf50674b351001ed72cfe51fcba6663362d4730775",
+      "bytes": 4396
+    },
+    {
+      "path": "scripts/tests/test_trend_level_calculator.py",
+      "sha256": "0b5d18eee2cf0c469db2a704167c2267ed6893a6ce23d370285920dc20dde606",
+      "bytes": 4747
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "reports/",
+    "reports/after-close-YYYY-MM-DD",
+    "market_breadth_data.csv",
+    "market_breadth_summary.csv",
+    "market_breadth_YYYY-MM-DD_HHMMSS.json",
+    "market_breadth_YYYY-MM-DD_HHMMSS.md",
+    "market_breadth_history.json"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/watsa-insurance-float",
+  "name": "watsa-insurance-float",
+  "path": "skills/questflowai/investorskills/watsa-insurance-float",
+  "digest": "sha256:9247d953a1e92ed318547dfdfdf70995f1e3b2e178cf1e8f65c2a607360412a8",
+  "bytes": 7842,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "0d5363b7edd22f1ccb581ec6bdf499202a044792bc282de2467f7ca7dd5e20a4",
+      "bytes": 2003
+    },
+    {
+      "path": "invest.md",
+      "sha256": "4497aca4fd1e38ae186932184e677ad2ade93778f0890608dd2729f7e8484d3a",
+      "bytes": 5839
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

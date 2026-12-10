@@ -1,0 +1,58 @@
+{
+  "id": "tradermonty/claude-trading-skills/market-environment-analysis",
+  "name": "market-environment-analysis",
+  "path": "skills/tradermonty/claude-trading-skills/market-environment-analysis",
+  "digest": "sha256:cf9f453266b33715ba1a071cd4869322c9436a72f39c0d632ea50352952a8693",
+  "bytes": 48042,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "8be844fbfc4ffb4fe645b4de9142b7f74de36275b7665c581bcbdb0807ff20d8",
+      "bytes": 5693
+    },
+    {
+      "path": "references/analysis_patterns.md",
+      "sha256": "30c850380889eb2ec055eb75f6f9c5ae9861cb142d52969b8d178f139841630a",
+      "bytes": 3377
+    },
+    {
+      "path": "references/indicators.md",
+      "sha256": "edf9152849ca1e3f2b0388ed7c6e9e958131c2284576266f2f11d997532e51b1",
+      "bytes": 2487
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "ce138b4332f79f6121beacaea7d87e6c6a68d981d597083b7385671eb3760692",
+      "bytes": 187
+    },
+    {
+      "path": "scripts/_market_calendar.py",
+      "sha256": "766c86dc5bbb56b8a9a7467e39aa8cc45e26e1364ba25a8d65e4053ee8813274",
+      "bytes": 15728
+    },
+    {
+      "path": "scripts/market_utils.py",
+      "sha256": "66f88490ba469a0fe2cdf2426a597ae8b369390059c2655f71bca8a945b90cd7",
+      "bytes": 6644
+    },
+    {
+      "path": "scripts/tests/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/tests/test_market_calendar_contract.py",
+      "sha256": "8465cfddadb5ba32adb6ab75351309a7ca7bba7b6c8e1d1fcc7b29512f4bf0f0",
+      "bytes": 6484
+    },
+    {
+      "path": "scripts/tests/test_market_utils.py",
+      "sha256": "277eaf1799a82d39e99943f5288a1f8688af42fb21e73326b658c3d45d376f20",
+      "bytes": 7442
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": []
+}

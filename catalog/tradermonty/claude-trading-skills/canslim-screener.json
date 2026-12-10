@@ -1,0 +1,224 @@
+{
+  "id": "tradermonty/claude-trading-skills/canslim-screener",
+  "name": "canslim-screener",
+  "path": "skills/tradermonty/claude-trading-skills/canslim-screener",
+  "digest": "sha256:6492308762b19636a6672745d91422da183deced86bc9778f3ee04dc08071b51",
+  "bytes": 558823,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "a375fab77ca74d9978fe9e458ff442a4bb5e3e563b264cb93339d8288a7fb21a",
+      "bytes": 18152
+    },
+    {
+      "path": "references/canslim_methodology.md",
+      "sha256": "610234bb0d089369c328f221225f8c021a98c4a7254fd4a5912c2a1782cd70ad",
+      "bytes": 25900
+    },
+    {
+      "path": "references/fmp_api_endpoints.md",
+      "sha256": "a87685bc0d65bbe63e34bf7cf8b44f65fb818e7844e319e4186bf246b425cfa6",
+      "bytes": 19909
+    },
+    {
+      "path": "references/implementation_notes.md",
+      "sha256": "5d88fbea1236c61b8cec5408b91c5ee912e0a519784a28704ae7d0d5f13055c3",
+      "bytes": 2161
+    },
+    {
+      "path": "references/interpretation_guide.md",
+      "sha256": "7152d91d254331b2d3e30afbc2642728d4083fe006d12b61536ea44030c08026",
+      "bytes": 17616
+    },
+    {
+      "path": "references/report_template.md",
+      "sha256": "292bd06e46a9f4c1c93371d0ca9c5a431c9eaa2cd937f81f8e4b0e804336a61f",
+      "bytes": 2101
+    },
+    {
+      "path": "references/scoring_overview.md",
+      "sha256": "ee971bd569f98326e0f185ca954d1a34f3f33223cfb52cf33eb1b844ff8820a8",
+      "bytes": 974
+    },
+    {
+      "path": "references/scoring_system.md",
+      "sha256": "4601d259077f58c810ac0ce0741f7b912524911373b8018888f36e0c3d8c5f7e",
+      "bytes": 20988
+    },
+    {
+      "path": "references/script_inventory.md",
+      "sha256": "a6a1e4b2e5237c43baaece61ecc1c94df6aeeefdfa43c00f482bd5f0c92fc852",
+      "bytes": 2902
+    },
+    {
+      "path": "references/troubleshooting.md",
+      "sha256": "3872f59b6b992178f2790816a19c8b76f3b6a56fad381917d42dc4baafb684ec",
+      "bytes": 3886
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "becdff5dd230a7a5d3495b2c1edd593678b9c4975ead5d6e89518535aef663f0",
+      "bytes": 301
+    },
+    {
+      "path": "scripts/_price_bars.py",
+      "sha256": "311bab8b5067edd93e4e396a06802e33a2ce593f4e5afd6e391e727695d3c46e",
+      "bytes": 3577
+    },
+    {
+      "path": "scripts/calculators/earnings_calculator.py",
+      "sha256": "89123cc36d436d0c81556d0be0aa701f2c8411b0ce9f62eaf52152e96d614953",
+      "bytes": 14938
+    },
+    {
+      "path": "scripts/calculators/growth_calculator.py",
+      "sha256": "0088e48156c32c73a6217116687371b5a9f89a5fba5a1a0842882863ae789b96",
+      "bytes": 12543
+    },
+    {
+      "path": "scripts/calculators/institutional_calculator.py",
+      "sha256": "67ba55a4c143e2a8259000a394c4445ac02a0a970ac75b02d8aefe76179b63d9",
+      "bytes": 15545
+    },
+    {
+      "path": "scripts/calculators/leadership_calculator.py",
+      "sha256": "7667969911c97e69018b160465feb94b1fbb91c38c3ff083d35985d32274a4a8",
+      "bytes": 27319
+    },
+    {
+      "path": "scripts/calculators/market_calculator.py",
+      "sha256": "f1a985bf738282dc90d7307f0113d5372b9036602607a7e6a9c194dcf359aca0",
+      "bytes": 8704
+    },
+    {
+      "path": "scripts/calculators/new_highs_calculator.py",
+      "sha256": "e0aebcb3363c636398467157b79bdb3aaba3cd85cfb47e0ab3b7dffa75ecbe7c",
+      "bytes": 8611
+    },
+    {
+      "path": "scripts/calculators/supply_demand_calculator.py",
+      "sha256": "060566bab1f79c0ec898d04dbd2af12dd620ccb0db59223f5be0541e609738cd",
+      "bytes": 7947
+    },
+    {
+      "path": "scripts/check_institutional_endpoint.py",
+      "sha256": "0b5570e7b421be2db5c795fc5eca682e022f1138ac1a92638751cf1d7aedb607",
+      "bytes": 3271
+    },
+    {
+      "path": "scripts/evaluation_coverage.py",
+      "sha256": "2a0b1bcefa5068d4343bc05a1108b36156a24743e80ee6eff7356582e6db9ac2",
+      "bytes": 2826
+    },
+    {
+      "path": "scripts/finviz_stock_client.py",
+      "sha256": "006ea5aa4d122f764c1ebc98e473b3e4f26cf101cfcc29e612c5c3ff80fefcc8",
+      "bytes": 7335
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "b5f53a866f562cd06523d8e80b6e8df330d08ed6b0f4cd0bb8b571bb885bb452",
+      "bytes": 26958
+    },
+    {
+      "path": "scripts/report_generator.py",
+      "sha256": "11f391cc5d3c149de2f323ff16949960802dada084d84fa979953a89e6c01317",
+      "bytes": 21366
+    },
+    {
+      "path": "scripts/scorer.py",
+      "sha256": "76f3f0818b04655b34a0f5aca5ff58e07f5a9ba7d4a56dbb2c47fb302f3c687f",
+      "bytes": 21943
+    },
+    {
+      "path": "scripts/screen_canslim.py",
+      "sha256": "6757a741395e60afdefb44a650ea242c0865377fd8e1ae89b2bdd920d385a12d",
+      "bytes": 26237
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "afd2c1914fbeb4a4b2ac04d34143169f3eb6987cb76281bccf44d76a9d24072f",
+      "bytes": 412
+    },
+    {
+      "path": "scripts/tests/test_canslim_calculators_coverage.py",
+      "sha256": "2f0e06eca966e7cc6b6a825ffd4ca86f32b962c06073adb3b8c1844d9c84fd53",
+      "bytes": 45556
+    },
+    {
+      "path": "scripts/tests/test_canslim_coverage.py",
+      "sha256": "f847cdf4e32f9df6b76c65a4b894ed4823105bf0fd6f78315c18d772b9b3d0ce",
+      "bytes": 74466
+    },
+    {
+      "path": "scripts/tests/test_canslim_evaluation_coverage.py",
+      "sha256": "2feb9efcfd0a52277d00214902b18b630cd28328ca43fd148fca9223c95a8b9a",
+      "bytes": 22726
+    },
+    {
+      "path": "scripts/tests/test_canslim_fixes.py",
+      "sha256": "503c475e5c1a8b78c2a8b3fdf0e70deb38a9b08f68d861ad9155bfe632d57781",
+      "bytes": 21501
+    },
+    {
+      "path": "scripts/tests/test_credential_diagnostics.py",
+      "sha256": "6a7e45fa889a5ac4844c90298a0a2fbae8dd18e59679c5feb367c4eb9cfbb370",
+      "bytes": 967
+    },
+    {
+      "path": "scripts/tests/test_fmp_fallback.py",
+      "sha256": "0548872ff12ad535696730c1e9ff2a71af84af2fd375e3932ee100f9589a1d84",
+      "bytes": 17143
+    },
+    {
+      "path": "scripts/tests/test_fmp_stable_migration.py",
+      "sha256": "069b95cd047599814acefcd1ad47dcff20c1991c4f2a8951ee9ba161713b63be",
+      "bytes": 5314
+    },
+    {
+      "path": "scripts/tests/test_institutional_fallback.py",
+      "sha256": "3cd2d3354a491c94c2911a5b0175fa9d8f2b8dd22da75570bdc454d7bf45fecd",
+      "bytes": 4532
+    },
+    {
+      "path": "scripts/tests/test_leadership_price_gaps.py",
+      "sha256": "f3b523906344bc7cf1023d14c044e153be22024a8828f482ca6142e5d1ecc45e",
+      "bytes": 7293
+    },
+    {
+      "path": "scripts/tests/test_leadership_rs.py",
+      "sha256": "17e74f4e36c46c2dbbcac43b6e4f6a2c0a9b4500e81b34c9d0e80f73e91b5fa8",
+      "bytes": 22608
+    },
+    {
+      "path": "scripts/tests/test_missing_component_evidence.py",
+      "sha256": "d353f138acbc4a06d69d8125bdc924c7db39fcbeb8bbb1cc73d90a9d0fe08eb6",
+      "bytes": 6111
+    },
+    {
+      "path": "scripts/tests/test_missing_dependency_hint.py",
+      "sha256": "ed2aeb17bd166a3071963ca602ba63fe53626c5f26e46505fc8f5622fb0e42a1",
+      "bytes": 1295
+    },
+    {
+      "path": "scripts/tests/test_missing_evidence_distribution.py",
+      "sha256": "6c4efe340263c76f668fc03ca4508da0f61353e24b5d8decc75350bca410b611",
+      "bytes": 3428
+    },
+    {
+      "path": "scripts/tests/test_price_bars_contract.py",
+      "sha256": "37292c0276c804ec8729891dfd55aa88cfb00b9c4dbbfd8420065807370f26da",
+      "bytes": 1461
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "site.financialmodelingprep.com/pricing-plans",
+    "reports/",
+    "canslim_screener_YYYY-MM-DD_HHMMSS.json",
+    "canslim_screener_YYYY-MM-DD_HHMMSS.md",
+    "docs/dev/evaluation-coverage-contract.md"
+  ]
+}

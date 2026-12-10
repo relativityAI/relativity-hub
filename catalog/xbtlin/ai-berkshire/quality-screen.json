@@ -1,0 +1,21 @@
+{
+  "id": "xbtlin/ai-berkshire/quality-screen",
+  "name": "quality-screen",
+  "path": "skills/xbtlin/ai-berkshire/quality-screen",
+  "digest": "sha256:fe905a6ef211bed3e59d2226db2723c5c1aea0fe71df7a554eea9e8d826fd92e",
+  "bytes": 8525,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "ea302e077cbf1ce635edcaab304bea1041ddc0557a350dfde8608bd52aeb103e",
+      "bytes": 8525
+    }
+  ],
+  "closure": [
+    "tools"
+  ],
+  "upstreamUnresolved": [
+    "skills/quality-screen.md",
+    "AGENTS.md"
+  ]
+}

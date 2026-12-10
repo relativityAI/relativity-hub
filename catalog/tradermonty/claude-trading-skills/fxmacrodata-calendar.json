@@ -1,0 +1,33 @@
+{
+  "id": "tradermonty/claude-trading-skills/fxmacrodata-calendar",
+  "name": "fxmacrodata-calendar",
+  "path": "skills/tradermonty/claude-trading-skills/fxmacrodata-calendar",
+  "digest": "sha256:d45623f9896f0803f60a11052feb20a56844cbdfde18ce05c5663713646f3212",
+  "bytes": 52405,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "b14c06e4941455ea0d3ee6d4cb4b95e42be261acfc9fead5c3d9464c668b7f60",
+      "bytes": 3463
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "73634381ea0c101acafd6fe5bcea1a7a111af65b6c0cab4ad8a998476db095ec",
+      "bytes": 70
+    },
+    {
+      "path": "scripts/fetch_calendar.py",
+      "sha256": "23adf809509b538d84a07229651975d7d180083794bf6455bd6e2bc76844d1a7",
+      "bytes": 12198
+    },
+    {
+      "path": "scripts/tests/test_fetch_calendar.py",
+      "sha256": "5fd09c1007544ea4329a9af603fa17980d6d380450b7e53dc53a7fbd083ab2a0",
+      "bytes": 36674
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": []
+}

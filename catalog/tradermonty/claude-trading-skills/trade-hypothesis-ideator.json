@@ -1,0 +1,254 @@
+{
+  "id": "tradermonty/claude-trading-skills/trade-hypothesis-ideator",
+  "name": "trade-hypothesis-ideator",
+  "path": "skills/tradermonty/claude-trading-skills/trade-hypothesis-ideator",
+  "digest": "sha256:b5ec0fc582c7a5f200dcb5042ac880a1710e1d05e9b8e32aadd3d9370da66a90",
+  "bytes": 589749,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "3ee8da8be19ed9bb50641b50477a6bce2198282f69727135f0f107a7b61d1a9e",
+      "bytes": 5747
+    },
+    {
+      "path": "assets/blueprint-template.json",
+      "sha256": "63394656a569d0b0cdbee7f72b1111aae9ed4370697d5473ea82cad925af4091",
+      "bytes": 4747
+    },
+    {
+      "path": "examples/blueprint.json",
+      "sha256": "ce7879812c5608e63a7c3216a120eb16fabdfd13c74a208981070422b27c0242",
+      "bytes": 15445
+    },
+    {
+      "path": "examples/example_input.json",
+      "sha256": "bd0574d88100b037f4271e76f2cf923b4bb66b5f7210b847a3d60d65f4c19c07",
+      "bytes": 2557
+    },
+    {
+      "path": "examples/example_output.json",
+      "sha256": "6ccc95ea57f5e01c25432e0da5e6ce5c7c7524925e204554a79e6e188b295f35",
+      "bytes": 3405
+    },
+    {
+      "path": "examples/sample_input.json",
+      "sha256": "bdacfd7967ca6169c5bf19bd57937f6594a7397f90b7bf2fc653dcf9792c8263",
+      "bytes": 1843
+    },
+    {
+      "path": "prompts/critique_prompt_template.md",
+      "sha256": "e99b23125044dfd544cd269c50734afdc83862c8f888330ddb1ec027a097a742",
+      "bytes": 309
+    },
+    {
+      "path": "prompts/developer_prompt_template.md",
+      "sha256": "63f546f7cfaf8ad447d5930afeeb4ea8431b4d9f043386c8688db7e458bdd640",
+      "bytes": 405
+    },
+    {
+      "path": "prompts/system_prompt.md",
+      "sha256": "ddec9cd873beb02b1c24d747f8b0c49a05aa273357d24cb873564e3c90397cad",
+      "bytes": 406
+    },
+    {
+      "path": "references/blueprint-contract.md",
+      "sha256": "511a035368fe1e9d70890fc9ea244000c0ee8858378cd71660af32308bc309a7",
+      "bytes": 11111
+    },
+    {
+      "path": "references/catalog.json",
+      "sha256": "14002b19fd68320630b802a47ad780d2b3a88cc1181e872e974df4f57be6a9a1",
+      "bytes": 134890
+    },
+    {
+      "path": "references/composition-rules.md",
+      "sha256": "4933a4598aa74f0ee5fdc2ed317e76e2f915df90d338968ceacbbabdcd14adb5",
+      "bytes": 6208
+    },
+    {
+      "path": "references/design.md",
+      "sha256": "406e9561fb1ea44c171cc85c35e991cd17e00ecee34d9be2a03e04caa66a76ba",
+      "bytes": 7221
+    },
+    {
+      "path": "references/evidence_quality_guide.md",
+      "sha256": "0dc4a0012ce9a163417252bbf5188f43b3af366d4cd2224a2f25237681e900dd",
+      "bytes": 654
+    },
+    {
+      "path": "references/hypothesis_types.md",
+      "sha256": "b610eada095f20e027baeff47fcba57f6a118e7c9b75ffee27626583bea84b33",
+      "bytes": 428
+    },
+    {
+      "path": "references/index.md",
+      "sha256": "4f5ae2e2a81446e3b800487bf2d5705d7aab2073236af9aed088b54b6d4376f9",
+      "bytes": 9901
+    },
+    {
+      "path": "references/integration-map.md",
+      "sha256": "3697a47963b286154fa9e873a2ff9aff6a0c84d4173285e8f610b053b1c6afd5",
+      "bytes": 2881
+    },
+    {
+      "path": "references/notebook.json",
+      "sha256": "adc7bc0c080d8c1bf0cf84873ba73f4bf3c5e74ed257db437e3453da99905b76",
+      "bytes": 170634
+    },
+    {
+      "path": "references/recipe-component-map.json",
+      "sha256": "30242da4c905cc0a211c8184fcfd8a9482c67eada235c01787288422e21cfd9b",
+      "bytes": 34453
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "71ec7989f88a466d6dd6217a88a055e968c81bd98d9a386ba69d04ddf256e78b",
+      "bytes": 123
+    },
+    {
+      "path": "schemas/hypothesis_card.schema.json",
+      "sha256": "36237c50011598ab7a49d2d579f2c69e8a7efdd07d749e9da8f76dd1248ee981",
+      "bytes": 4376
+    },
+    {
+      "path": "schemas/input_bundle.schema.json",
+      "sha256": "5855e53b67ebdd41cbbda0f90c03a0db138f200943396e5257a65edc72bd80f2",
+      "bytes": 2300
+    },
+    {
+      "path": "schemas/output_bundle.schema.json",
+      "sha256": "2184ef8e852cad6b6ad6526f283ac761fdce969d7d9efcc4d518d4f621f76de9",
+      "bytes": 1538
+    },
+    {
+      "path": "schemas/raw_hypotheses.schema.json",
+      "sha256": "ee529e5751c0f6e528f5b5575dfd0dbd38a589e46c2e70e79d12a5760d34cf21",
+      "bytes": 598
+    },
+    {
+      "path": "scripts/ideas.py",
+      "sha256": "3d326b1f85e2c1ae0d723c2a0bd68b8107b2888e4d8422d2db1d30edcf0eb0c1",
+      "bytes": 8934
+    },
+    {
+      "path": "scripts/ideator_blueprint.py",
+      "sha256": "3bac08ed12387da5c6d6975949e76ae4d63d882732d96b0926d08c4914446659",
+      "bytes": 27304
+    },
+    {
+      "path": "scripts/ideator_provenance.py",
+      "sha256": "dcb3320690bd7771750079776d87ffcb6f001974a37a40b11b20a3c2a4a4eeba",
+      "bytes": 11829
+    },
+    {
+      "path": "scripts/ideator_review.py",
+      "sha256": "1cbc61ac04b8533b77c44454c9457d784f9e85302ef739421e3772d930ffbe73",
+      "bytes": 4917
+    },
+    {
+      "path": "scripts/pipeline/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/pipeline/blueprint_link.py",
+      "sha256": "507a376d4321ff0c994b0bfcc9e2c08479e407d89e40de77f40f283fa56fba60",
+      "bytes": 5731
+    },
+    {
+      "path": "scripts/pipeline/evidence_extractor.py",
+      "sha256": "a0d032ae7a2ad3cd423a5e84a2972dee4e139361575b13ea6ec0036ae08bd321",
+      "bytes": 3851
+    },
+    {
+      "path": "scripts/pipeline/format_output.py",
+      "sha256": "d9a553eaa4f9a46143b58bedd33682400ba4d56b2c2face07a094fd99e5c118a",
+      "bytes": 13972
+    },
+    {
+      "path": "scripts/pipeline/normalize.py",
+      "sha256": "0e255ba0cb0b3c468f5ead09872467f0e1ccae562a8c03aa31ed945602e12a5e",
+      "bytes": 7262
+    },
+    {
+      "path": "scripts/pipeline/ranking.py",
+      "sha256": "1d35cd2cf9b1d8b0af0dfe57784f902a884f104c9bc67ce263baac210baf3ec3",
+      "bytes": 2673
+    },
+    {
+      "path": "scripts/pipeline/strategy_exporter.py",
+      "sha256": "24d20408eef14f7cadd41ce923edf0b65a23d42726466d4d74a84f74bd7a3dd1",
+      "bytes": 11054
+    },
+    {
+      "path": "scripts/run_hypothesis_ideator.py",
+      "sha256": "fafe61472c326956958eb9daa9b0560f80750beb8023c1207aed17905e024bba",
+      "bytes": 9684
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "e4e279221ed6ce16692e6a06202c4d8845d2e32e1296a20475287e21cbb4d3c8",
+      "bytes": 1105
+    },
+    {
+      "path": "scripts/tests/test_blueprint_link.py",
+      "sha256": "93cc5929ed6f3042995ea71ae19b62e5d053fe665c5aef582a34550366b1db83",
+      "bytes": 11435
+    },
+    {
+      "path": "scripts/tests/test_evidence_extractor.py",
+      "sha256": "4b96a21446dab03bdc1c9fcf1c82ea0686b45c19dcfa9afa704bfcb874a21e03",
+      "bytes": 2749
+    },
+    {
+      "path": "scripts/tests/test_format_output.py",
+      "sha256": "e8ee289e0fcace1e150440dddc8d2983a7b19791f10532da19d0501d21560426",
+      "bytes": 4210
+    },
+    {
+      "path": "scripts/tests/test_guardrails.py",
+      "sha256": "d6aa224c3658d3aa2cf47c347a2b76f901dbba0b8a21a9f101f7482074578db5",
+      "bytes": 5628
+    },
+    {
+      "path": "scripts/tests/test_ideas.py",
+      "sha256": "e458cb6278df316a0a7a83f6eeb8d20667ebe6e14be0329cdf80d02f3e95fc1a",
+      "bytes": 2977
+    },
+    {
+      "path": "scripts/tests/test_normalize.py",
+      "sha256": "b9f8f39b770b3a8f8a7c0c5491c08a360a1488e38bd2d3c8b3ed132d7716fab2",
+      "bytes": 5474
+    },
+    {
+      "path": "scripts/tests/test_ranking.py",
+      "sha256": "1ed7be1dc712b45ec7e7a95c5461b154b67d9716d58f17344c97d69bad7f1286",
+      "bytes": 2775
+    },
+    {
+      "path": "scripts/tests/test_strategy_exporter.py",
+      "sha256": "937368a8e10eef06fcbe64a4ebdf5b7c2a76ccee96b8405d94c529d0c88e9c68",
+      "bytes": 8187
+    },
+    {
+      "path": "scripts/tests/test_toolkit.py",
+      "sha256": "3dae00c8ef77f79ecd7a1073696dc849369cd67486db1687cd83df63fd7b9417",
+      "bytes": 10757
+    },
+    {
+      "path": "scripts/toolkit.py",
+      "sha256": "f78916bea17090c2be63e5282fbd16bf931b1754f2c519a5d8541c84c68435f0",
+      "bytes": 5061
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "evidence_summary.json",
+    "output_bundle.json",
+    "hypothesis_report.md",
+    "metadata.json",
+    "strategy_exports.json"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/oneil-canslim",
+  "name": "oneil-canslim",
+  "path": "skills/questflowai/investorskills/oneil-canslim",
+  "digest": "sha256:b95c15749269eb983e3ce126a181d2fbf6fadefe5cab643f177ab618111cc605",
+  "bytes": 11011,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "53311fcca9c13e3d5171dd8fc1745268773c70982872ddbd9f58c1c7f616f89a",
+      "bytes": 2480
+    },
+    {
+      "path": "invest.md",
+      "sha256": "1d2ff52f0c2fca5d80523869e4e14245f4d93c164e6f23c54d9877d7f50f58cb",
+      "bytes": 8531
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

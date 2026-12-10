@@ -1,0 +1,92 @@
+{
+  "id": "tradermonty/claude-trading-skills/signal-postmortem",
+  "name": "signal-postmortem",
+  "path": "skills/tradermonty/claude-trading-skills/signal-postmortem",
+  "digest": "sha256:4dc224fd70368517570dc6c52fce68e06cd9a200ea2f16c10e8f66de65fe60d8",
+  "bytes": 138283,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "d04c99e8b67e5e646121924d2cc095f310d54d155300ba9f608ae5c2b1bd6a72",
+      "bytes": 9278
+    },
+    {
+      "path": "references/feedback-integration.md",
+      "sha256": "740974884c9bcb51f62480e4f5a58f3b84abc0ae9920fbda873db415a2b23c7f",
+      "bytes": 5261
+    },
+    {
+      "path": "references/outcome-classification.md",
+      "sha256": "f930e51ef9906cfd8c9776b6a74907c46d0cb20507f17af878cdb1e3a451f0e4",
+      "bytes": 5801
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "18b5cfdab437ba11fe037dff1efa4e25c2df2c991e2d07c3490b216ef8bb7b7c",
+      "bytes": 128
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "263b1510b87a141f0545f1a0b1ebafe9b21863ba81f26a35f5550613c8336aa1",
+      "bytes": 20931
+    },
+    {
+      "path": "scripts/postmortem_analyzer.py",
+      "sha256": "23293656d774f98d86a99f05ed9df242b8746807cfb2641ef2091e20831f4e09",
+      "bytes": 19806
+    },
+    {
+      "path": "scripts/postmortem_fmp_client.py",
+      "sha256": "ef823a82887f163943f7439c3e14fee1fc91e49350fb2bc386d79fc8dc05817c",
+      "bytes": 2282
+    },
+    {
+      "path": "scripts/postmortem_recorder.py",
+      "sha256": "8b326d498ce9a757c9a02d943f5e46abc559395641103caf4ae39a40fdb06d90",
+      "bytes": 19963
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "b461e7542759ed3047b72acc9fc3c336261b7405a1106afac69b7371307ee51a",
+      "bytes": 230
+    },
+    {
+      "path": "scripts/tests/test_batch_price_evidence.py",
+      "sha256": "5ceb8c2a98c4063a2ac3a35ce00a7088cdcc227effef873b0afab83c37494b1f",
+      "bytes": 6615
+    },
+    {
+      "path": "scripts/tests/test_cli_workflow.py",
+      "sha256": "4f53f6d3b8fd6715339369c4fca0cf92f58df7311eb0abbba0e9c245bb76a84f",
+      "bytes": 11182
+    },
+    {
+      "path": "scripts/tests/test_generated_transport.py",
+      "sha256": "4871d6b360416bcac844454a43944a6987c358117d4a7bbb023ec8b098c473db",
+      "bytes": 6232
+    },
+    {
+      "path": "scripts/tests/test_manual_evidence.py",
+      "sha256": "74690ed700044381be35bb6507043ecd7ed37a62757efaec268f277ac3cec66c",
+      "bytes": 11569
+    },
+    {
+      "path": "scripts/tests/test_postmortem_analyzer.py",
+      "sha256": "d906b5949f2dc0b2adf0e21c43ffcd365fe8dfaffb588787f9290be5bb08043c",
+      "bytes": 11351
+    },
+    {
+      "path": "scripts/tests/test_postmortem_recorder.py",
+      "sha256": "384a3740858548d5a425641bab085829370defb5ffa8abdff6465f9505ece30c",
+      "bytes": 7654
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "realized_returns.actual",
+    "reports/",
+    "postmortem_summary_YYYY-MM-DD.md"
+  ]
+}

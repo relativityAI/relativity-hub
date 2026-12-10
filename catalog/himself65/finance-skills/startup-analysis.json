@@ -1,0 +1,39 @@
+{
+  "id": "himself65/finance-skills/startup-analysis",
+  "name": "startup-analysis",
+  "path": "skills/himself65/finance-skills/startup-tools/skills/startup-analysis",
+  "digest": "sha256:0bb6e28048f0aedde325296e1be9bc968a4ccc4189c7d181cf2cac1257ecfb11",
+  "bytes": 33066,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "0d4017b691fd25cf9e2fb14a23d73cc7ee698b3b451076d5dc5488a4ec155d3c",
+      "bytes": 2038
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "7430e7165004c6cf7f5746c8894e2dcec681bbcdaf8d877b2aafa9283604cbb4",
+      "bytes": 8849
+    },
+    {
+      "path": "references/ceo-framework.md",
+      "sha256": "8b1d174536bb08c449b44a049c0d187149440df8da649d0e1cfff6429eb6557a",
+      "bytes": 8009
+    },
+    {
+      "path": "references/job-applicant-framework.md",
+      "sha256": "b5c6948fc5bff7d5035c2e1d2e3003a54f231ccb1a32a07dcc818dfae265213b",
+      "bytes": 7585
+    },
+    {
+      "path": "references/vc-framework.md",
+      "sha256": "def73b537206b19f9be0f23ba4be6c006eeceb369973461ddab02deaef16cadd",
+      "bytes": 6585
+    }
+  ],
+  "closure": [
+    "opencli-plugins/tradingview",
+    "opencli-plugins/hyperliquid"
+  ],
+  "upstreamUnresolved": []
+}

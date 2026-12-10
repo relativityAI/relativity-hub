@@ -1,0 +1,83 @@
+{
+  "id": "tradermonty/claude-trading-skills/strategy-pivot-designer",
+  "name": "strategy-pivot-designer",
+  "path": "skills/tradermonty/claude-trading-skills/strategy-pivot-designer",
+  "digest": "sha256:f743504dbfe4df01d270564c064fa182f42b13a644345e26dde1e3c71653d6f6",
+  "bytes": 135086,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "782aaf829ac0939733ae2652567a26004485a40e2cf18e8a5f1b1b5e8861395f",
+      "bytes": 3674
+    },
+    {
+      "path": "assets/pivot_report_template.md",
+      "sha256": "d102624cb247a8cfcea07edcb3993311b791a3789c99f37f02fbdce8343aec75",
+      "bytes": 1289
+    },
+    {
+      "path": "references/pivot_proposal_schema.md",
+      "sha256": "82998607c4f688b56a500acdf584b4dcfcdda225d25f34330402e0c7c6e8d735",
+      "bytes": 3501
+    },
+    {
+      "path": "references/pivot_techniques.md",
+      "sha256": "67ee48dd42d3271665ccffc1e2e6c82890a4d7995acdbb5e5c7c3df9c2e81407",
+      "bytes": 5339
+    },
+    {
+      "path": "references/stagnation_triggers.md",
+      "sha256": "6bac4f0c47b2f52b4aba9594e5a1937a89460619894153f6bf2806553112fb57",
+      "bytes": 5123
+    },
+    {
+      "path": "references/strategy_archetypes.md",
+      "sha256": "b495998fbca083715ff7a7fe080e6b7e9ffbad24b29688a7fb8729075931c54e",
+      "bytes": 6156
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "71ec7989f88a466d6dd6217a88a055e968c81bd98d9a386ba69d04ddf256e78b",
+      "bytes": 123
+    },
+    {
+      "path": "scripts/detect_stagnation.py",
+      "sha256": "9f04f3a5c3a55334cd4eb6ddcfe4024cfc85ccf9e477be476f1b42ca764539dc",
+      "bytes": 16921
+    },
+    {
+      "path": "scripts/generate_pivots.py",
+      "sha256": "f6f42bda0db7e8f8a651e4c23003ef0a8b6bd19758932c6b71df1e0194a4caa0",
+      "bytes": 37812
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "01433281b673566a555c8f7097bbb5683bc2f1e5b61fdddf18a828e313fcec75",
+      "bytes": 4696
+    },
+    {
+      "path": "scripts/tests/helpers.py",
+      "sha256": "163c3d3a537692869eae8d2e3ec58bb745c0f9b07d9250a362342a066d31c190",
+      "bytes": 2128
+    },
+    {
+      "path": "scripts/tests/test_cli_workflow.py",
+      "sha256": "0bb114e0c8a8c6b57f7b35fcaf120e57b46b8934cf9bbf4326135aec4d6c68aa",
+      "bytes": 11712
+    },
+    {
+      "path": "scripts/tests/test_detect_stagnation.py",
+      "sha256": "bd59d33af776b8e37a198a987b40866c7aef14abea29fff62eeee542ab2adffe",
+      "bytes": 15878
+    },
+    {
+      "path": "scripts/tests/test_generate_pivots.py",
+      "sha256": "0217899d4ec7ecc8096d780fda23ede293c1a595265a129ea53617c274b20241",
+      "bytes": 20734
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": []
+}

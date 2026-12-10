@@ -1,0 +1,201 @@
+{
+  "id": "tradermonty/claude-trading-skills/trader-memory-core",
+  "name": "trader-memory-core",
+  "path": "skills/tradermonty/claude-trading-skills/trader-memory-core",
+  "digest": "sha256:71abbdde1194a52a0080c309ab9ea39e4b5b718ffcfbbb3f9a0731122527fe27",
+  "bytes": 663154,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "0744a3bd7ea2eadce6897fa2a72719d7cd96a88fa340b7dab46fe7123fcd029d",
+      "bytes": 26487
+    },
+    {
+      "path": "assets/postmortem_template.md",
+      "sha256": "9800800da86820109ab36ffc84050048c5c7969b6e6973a65b4e4b2b0c5b45d6",
+      "bytes": 971
+    },
+    {
+      "path": "references/field_mapping.md",
+      "sha256": "0729ee2d142ed5546195453cd47b94950b5df329b6aa175907e22e23f812eb54",
+      "bytes": 7827
+    },
+    {
+      "path": "references/thesis_lifecycle.md",
+      "sha256": "2096b3c7fe8f9314a4aa02931abd3851f1d6d7a87baac2526b001063b4c17d02",
+      "bytes": 10550
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "4f10beea1e4dcf66032cba980240080f7476461a05334b979df1ff96030ea1a9",
+      "bytes": 159
+    },
+    {
+      "path": "schemas/thesis.schema.json",
+      "sha256": "31d773f782e49f03710f33df22fb25e743d6302d5073496f7d6eff030374208f",
+      "bytes": 8297
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "706ecaf739383b2f7a3da6d0846bf8041047788e22e8f36d47e86218d47f24fb",
+      "bytes": 20834
+    },
+    {
+      "path": "scripts/fmp_price_adapter.py",
+      "sha256": "f4d8fad48675a85f612ac01a83d0074e42269d6c865e2679feeb18a334afb752",
+      "bytes": 4207
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "664ab4863149b64be1b218e74f138f104483d9b348bc86b095ce6063d0777ab2",
+      "bytes": 141
+    },
+    {
+      "path": "scripts/tests/test_doctor_readonly.py",
+      "sha256": "fa8a562187db822ec0fa4895b89ac948da8b9306396ad9f18fdfd95ede7ed8a3",
+      "bytes": 4928
+    },
+    {
+      "path": "scripts/tests/test_equity_expected_prices.py",
+      "sha256": "2ff428010e4d59408242b3221d6ea95c50751bc1192b50bd24a4c5aa88f96438",
+      "bytes": 5560
+    },
+    {
+      "path": "scripts/tests/test_equity_long_only.py",
+      "sha256": "b1423a010d42bf26b757461b6715c6f77b4560acea6416eef008300823e38754",
+      "bytes": 24223
+    },
+    {
+      "path": "scripts/tests/test_fmp_price_adapter.py",
+      "sha256": "ddfda964ef7784e1dcad9ca9efa6ecd574329632f1b7bfad87fc2eec1e1372c9",
+      "bytes": 9854
+    },
+    {
+      "path": "scripts/tests/test_gap_fill.py",
+      "sha256": "2abd3034d3845a2eb4624c48857da6e8b37ca811ee7874e840209eca5c01ea8f",
+      "bytes": 10618
+    },
+    {
+      "path": "scripts/tests/test_issue847_index_consistency.py",
+      "sha256": "8f0daf77b73c8eb55beed2fee597437c31950a0533c2059e41c27fa4d4edbef8",
+      "bytes": 13243
+    },
+    {
+      "path": "scripts/tests/test_launcher_installs.py",
+      "sha256": "e47fbbe4bc9a5d4c41c59c4759fa8e06aea1431d10144af59afd71834785968b",
+      "bytes": 6746
+    },
+    {
+      "path": "scripts/tests/test_open_quantity_and_doctor.py",
+      "sha256": "817deab389eb22273b11b6bb3701cf53e7563344d3b81e0960fe4f3cd9f4c3e4",
+      "bytes": 16529
+    },
+    {
+      "path": "scripts/tests/test_record_lessons.py",
+      "sha256": "f0b00c0b34a7bffa75f571fdf5756ee852cd7c43616ce368f41cb6d1b151de47",
+      "bytes": 18050
+    },
+    {
+      "path": "scripts/tests/test_thesis_ingest.py",
+      "sha256": "396bf03d28ff27e6f7fa6c9e995540e05af8512d8b571aacbc530a24433e2219",
+      "bytes": 27488
+    },
+    {
+      "path": "scripts/tests/test_thesis_review.py",
+      "sha256": "97574aa4a67c7145a439f61dd2c47cb528cef01cf8c826313eca29cc3612c4d6",
+      "bytes": 12706
+    },
+    {
+      "path": "scripts/tests/test_thesis_store.py",
+      "sha256": "617699f7d63eb2d218beee8507190b6ee33554b568e5101e38c3382db559f602",
+      "bytes": 98496
+    },
+    {
+      "path": "scripts/tests/test_thesis_store_futures.py",
+      "sha256": "cff41ab659724adaa2595a9ccd1117d9e10153fd3a3c536566257bec7f9a771f",
+      "bytes": 90537
+    },
+    {
+      "path": "scripts/tests/test_thesis_store_parts.py",
+      "sha256": "7be6346bcfbd762cc02f698b3d1b0ed95f3bccef72fa4320becc5eae87d28c70",
+      "bytes": 5974
+    },
+    {
+      "path": "scripts/tests/test_trader_memory_cli.py",
+      "sha256": "9905a2566c5e0501b96d0aa1f340677d92c3ffca44b8c3ffaa71b1f8b955141c",
+      "bytes": 10657
+    },
+    {
+      "path": "scripts/thesis_ingest.py",
+      "sha256": "ef9c6beff511452979b9619190a030c4b670f13fa3b80ebfa54bd77ee3590302",
+      "bytes": 24057
+    },
+    {
+      "path": "scripts/thesis_review.py",
+      "sha256": "9ff6a065ab3add4f95b5ef5f56c0fa58a4cd73fd2a811a9af416be070d9faf5d",
+      "bytes": 19466
+    },
+    {
+      "path": "scripts/thesis_store.py",
+      "sha256": "30f59519e6ca1253ff928cd78ed611c12ca7432424118037941876b582f1c054",
+      "bytes": 30575
+    },
+    {
+      "path": "scripts/thesis_store_parts/lifecycle.py",
+      "sha256": "23320edabbee051877da18eff8e89adf3767744f2c8d9006c0d9a61816db1996",
+      "bytes": 19633
+    },
+    {
+      "path": "scripts/thesis_store_parts/locking.py",
+      "sha256": "7ea90488a29c0c790ae5d645fbd995e9dd331c702eb548e8acbd2dca573ded89",
+      "bytes": 5705
+    },
+    {
+      "path": "scripts/thesis_store_parts/persistence.py",
+      "sha256": "b6099b3d4f21b1dc2994bc66330d98b820dfb1e458e73df35b99f4c2c67cadb1",
+      "bytes": 11006
+    },
+    {
+      "path": "scripts/thesis_store_parts/positions_equity.py",
+      "sha256": "dfaed8b3843d4682187366fd192eae9b16c65fb14453003f4da170043378abe4",
+      "bytes": 39182
+    },
+    {
+      "path": "scripts/thesis_store_parts/positions_futures.py",
+      "sha256": "8c78615847d3e71c1642010f354a4f1c7d50e4192508664e304f9b98bc2b92ee",
+      "bytes": 33389
+    },
+    {
+      "path": "scripts/thesis_store_parts/queries.py",
+      "sha256": "642bf9b3e3dd554238a214d6161d16588e0641b2ea6f167c0e397d7f8beca0de",
+      "bytes": 5628
+    },
+    {
+      "path": "scripts/thesis_store_parts/validation.py",
+      "sha256": "0edffc76dbd0fc60e40f11345a19f67ed7d3fe1adfb11b51441671811955f36d",
+      "bytes": 33782
+    },
+    {
+      "path": "scripts/trader_memory_cli.py",
+      "sha256": "8a83faf6ff4408428d0bfcb0ad00fb9971b55bc67ccc5a963694f6fa737f7369",
+      "bytes": 5649
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "pyproject.toml",
+    "thesis_store.py",
+    "thesis_ingest.py",
+    "thesis_review.py",
+    "trader_memory_cli.py",
+    ".skill",
+    "status_history.reason",
+    "status_history.at",
+    "position.shares",
+    "state/journal/",
+    "state/",
+    ".lock"
+  ]
+}

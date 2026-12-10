@@ -1,0 +1,56 @@
+{
+  "id": "tradermonty/claude-trading-skills/edge-strategy-reviewer",
+  "name": "edge-strategy-reviewer",
+  "path": "skills/tradermonty/claude-trading-skills/edge-strategy-reviewer",
+  "digest": "sha256:dfad4538e51fce10903120eddd26a26fda116d06e8aee9b98c17a87497eee99a",
+  "bytes": 90276,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "b893b68ca083804841e579c2fd8c0d6a2defdd25909304e255526c608f2352cd",
+      "bytes": 3968
+    },
+    {
+      "path": "assets/bias_checklist.yaml",
+      "sha256": "224805efe559b4040820c0d3909afef881c7a7f897359852bca7fe4febc21aa6",
+      "bytes": 2429
+    },
+    {
+      "path": "references/overfitting_checklist.md",
+      "sha256": "3cee0ba89aa3a7a9dd78405d8a627d173d04faa649458edfb0f895f8fc3cdaec",
+      "bytes": 2003
+    },
+    {
+      "path": "references/review_criteria.md",
+      "sha256": "2eb2c90288a0525678c82b8071d752d6e18d77e1255a8c4af0d375cc5f1dea79",
+      "bytes": 4387
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "71ec7989f88a466d6dd6217a88a055e968c81bd98d9a386ba69d04ddf256e78b",
+      "bytes": 123
+    },
+    {
+      "path": "scripts/review_strategy_drafts.py",
+      "sha256": "28a4728c59e548f8d8f1cad95b043707e169af712455ce1ffdabc4148a88b7e4",
+      "bytes": 31739
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "5c59d044f85219eeb6585471d37f37cc10b03822274cdeebe94521c4f351f7be",
+      "bytes": 13366
+    },
+    {
+      "path": "scripts/tests/test_review_strategy_drafts.py",
+      "sha256": "69a02efc4622f91d8a2ec319fb8b88a14bcd266924bc6c26cce6376bb90fc6db",
+      "bytes": 32261
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "review.yaml",
+    "review.json"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/a16z-crypto",
+  "name": "a16z-crypto",
+  "path": "skills/questflowai/investorskills/a16z-crypto",
+  "digest": "sha256:d23efa7fd106819967ce509b89b23bc42d545005c3909f23e43ad058e3c8424b",
+  "bytes": 7304,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "c5c82db6ced869274ccfe8123158b17065a6671efff5bbc6dd99524d06c86cb4",
+      "bytes": 1741
+    },
+    {
+      "path": "invest.md",
+      "sha256": "b043859581e8b58894f91b8718e3ff5855b5b6a6e80e3150dbe374580bfa498e",
+      "bytes": 5563
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

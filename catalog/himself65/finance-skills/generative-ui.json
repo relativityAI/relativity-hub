@@ -1,0 +1,44 @@
+{
+  "id": "himself65/finance-skills/generative-ui",
+  "name": "generative-ui",
+  "path": "skills/himself65/finance-skills/ui-tools/skills/generative-ui",
+  "digest": "sha256:d24634ca4b7abf904f64af57ddd176349325dedbd60f24e4b9d49a32666cdd49",
+  "bytes": 38650,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "5a891c8de73160ae9a057958c286e553ef24be0089688f813ad71f3bc0d0570c",
+      "bytes": 2250
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "f52710b144d3c621dc0a87a2bfd1cc8e98edf9459f5f4cbc5052eaf18764242a",
+      "bytes": 13272
+    },
+    {
+      "path": "references/chart_js.md",
+      "sha256": "7b785fccfcf4264e5326a43550c2ba4fa5c79f6be34f4a200aae053be443d224",
+      "bytes": 5276
+    },
+    {
+      "path": "references/design_system.md",
+      "sha256": "8f3016cf3485203e5f2e80fded01891873cf8fe52c8208fddff9f6473ea1ab7a",
+      "bytes": 6709
+    },
+    {
+      "path": "references/svg_and_diagrams.md",
+      "sha256": "e8b62160d7aaa182020a04f9e8368e5eb56ee3ca6e1d986bca3a9539d8bdfcac",
+      "bytes": 11143
+    }
+  ],
+  "closure": [
+    "opencli-plugins/tradingview",
+    "opencli-plugins/hyperliquid"
+  ],
+  "upstreamUnresolved": [
+    "cdnjs.cloudflare.com",
+    "cdn.jsdelivr.net",
+    "unpkg.com",
+    "esm.sh"
+  ]
+}

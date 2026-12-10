@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/zhanglei-longterm-research-value",
+  "name": "zhanglei-longterm-research-value",
+  "path": "skills/questflowai/investorskills/zhanglei-longterm-research-value",
+  "digest": "sha256:69a4c2cd466b4dd09844ae8adbd4e1bd5b6ddbd4872fb9a06d51aa5f089949a8",
+  "bytes": 7942,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "54145632b2b84d5e98afe66f71bd1925be480f9f479efd708acae326b65de1e0",
+      "bytes": 2014
+    },
+    {
+      "path": "invest.md",
+      "sha256": "99f32be1e8bff803bf59531249e2644452b1df9e9b3551fa209275282a5ad316",
+      "bytes": 5928
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

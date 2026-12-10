@@ -1,0 +1,24 @@
+{
+  "id": "xbtlin/ai-berkshire/investment-team",
+  "name": "investment-team",
+  "path": "skills/xbtlin/ai-berkshire/investment-team",
+  "digest": "sha256:2b1fd2cb94e64d27fdd315a860f23e5fc88d7ed57635c5849f95c2b7a47df7b9",
+  "bytes": 12421,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "4b5060622c325111053edb75e521684da3749cf6bfc7090618f5bd47fd9a307f",
+      "bytes": 12421
+    }
+  ],
+  "closure": [
+    "tools"
+  ],
+  "upstreamUnresolved": [
+    "skills/investment-team.md",
+    "AGENTS.md",
+    ".claude/settings.local.json",
+    "permissions.allow",
+    "skills/financial-data.md"
+  ]
+}

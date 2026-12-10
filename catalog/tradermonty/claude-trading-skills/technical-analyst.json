@@ -1,0 +1,97 @@
+{
+  "id": "tradermonty/claude-trading-skills/technical-analyst",
+  "name": "technical-analyst",
+  "path": "skills/tradermonty/claude-trading-skills/technical-analyst",
+  "digest": "sha256:658aa192be62adc37c243da73683e2cbbc7046539a88d73d551a8b6aea100070",
+  "bytes": 230742,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "1dd9a5d44d72abca61cbb680750bfc7ea2fd6fe9cb0409d7b422c3ede0c621e2",
+      "bytes": 20646
+    },
+    {
+      "path": "assets/analysis_template.md",
+      "sha256": "0f9a703857cbfa08c32ef8c1910ad5519a6e473a4b9bdddc5c984aaa96f115df",
+      "bytes": 4607
+    },
+    {
+      "path": "references/contrarian-confirmation-checklist.md",
+      "sha256": "2ae0a6900a30f0052f958e6b492eeb5a48b5118c98273e0362cc9dfb1195ee69",
+      "bytes": 15704
+    },
+    {
+      "path": "references/technical_analysis_framework.md",
+      "sha256": "a530ffebf10c04f28e6e2696ce1f6b0068a74ffc532e67caf7afd0fa28b31465",
+      "bytes": 10987
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "18b5cfdab437ba11fe037dff1efa4e25c2df2c991e2d07c3490b216ef8bb7b7c",
+      "bytes": 128
+    },
+    {
+      "path": "scripts/_price_bars.py",
+      "sha256": "311bab8b5067edd93e4e396a06802e33a2ce593f4e5afd6e391e727695d3c46e",
+      "bytes": 3577
+    },
+    {
+      "path": "scripts/check_weekly_price_action.py",
+      "sha256": "2ed74e0ae5b04d92ea524f547199426cf1a1b0312fdc5cc641a3f123e3cec1e6",
+      "bytes": 32539
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "a256bc5ace9c54ea129945d9ce208be8e425d3d7089ad4088c060d9fe863d5c8",
+      "bytes": 21186
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "8697a26f4327eceba370a5707b4f1798dc5bfc2802e7bf20e3fcbc14b30e4e14",
+      "bytes": 290
+    },
+    {
+      "path": "scripts/tests/test_check_weekly_price_action.py",
+      "sha256": "4792150214fb1fe14ef53b970b80a942c36418e6d81e2ddfcd3c1a74b51d4fdf",
+      "bytes": 36371
+    },
+    {
+      "path": "scripts/tests/test_cot_market_vintage.py",
+      "sha256": "f80c913bb06ff984352d2c4b0ceaab58e2fcb030dd70d47d8f1432d88ed52cdb",
+      "bytes": 5247
+    },
+    {
+      "path": "scripts/tests/test_generated_transport.py",
+      "sha256": "6edae1e9832962e8009e01b4e39146f009c97be01a531656f3e669c0e24798e9",
+      "bytes": 8500
+    },
+    {
+      "path": "scripts/tests/test_price_bars_contract.py",
+      "sha256": "37292c0276c804ec8729891dfd55aa88cfb00b9c4dbbfd8420065807370f26da",
+      "bytes": 1461
+    },
+    {
+      "path": "scripts/tests/test_skill_contract.py",
+      "sha256": "a8643386d0571f4513784ee7ba316d94ae2940fb6a310f925a822d60b2b4f1e6",
+      "bytes": 3698
+    },
+    {
+      "path": "scripts/tests/test_weekly_price_action.py",
+      "sha256": "e3f8f1ebe3ab9a90054a1faff3b16bb063d5fc0aa330c5fb39cbb2c878cb1564",
+      "bytes": 39060
+    },
+    {
+      "path": "scripts/weekly_price_action.py",
+      "sha256": "af0c797b30e4057b7316243a54520a73990289032b9cdd320c606a2e29970112",
+      "bytes": 26741
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "reports/",
+    "SPY_technical_analysis_2025-11-02.md",
+    ".md"
+  ]
+}

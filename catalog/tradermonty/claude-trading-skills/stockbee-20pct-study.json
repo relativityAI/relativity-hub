@@ -1,0 +1,112 @@
+{
+  "id": "tradermonty/claude-trading-skills/stockbee-20pct-study",
+  "name": "stockbee-20pct-study",
+  "path": "skills/tradermonty/claude-trading-skills/stockbee-20pct-study",
+  "digest": "sha256:817f485c885d56ad64759029ce7eadda7f1fab5916ee67e39d7c0e47e2db00d1",
+  "bytes": 161700,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "a03b18bf4a0875958e9d0882bb87b580167007701b13edc8a99d8e58177369a0",
+      "bytes": 6859
+    },
+    {
+      "path": "assets/cohort_summary_template.md",
+      "sha256": "4b06f26634c1616b6893773b2785c61ff07aef118d30323b93042b6131483549",
+      "bytes": 158
+    },
+    {
+      "path": "assets/daily_report_template.md",
+      "sha256": "d911df23cda54a872008c6ae96b4dee7ea6a289f594d6b1723311e532af579ad",
+      "bytes": 196
+    },
+    {
+      "path": "references/catalyst_taxonomy.md",
+      "sha256": "971d3d05003c1c9160e6449bdba43fff2258fd6055ddce2402f667f975c34e0c",
+      "bytes": 2267
+    },
+    {
+      "path": "references/cohort_mining_rules.md",
+      "sha256": "fb80c94c0c70d4b56856e3d3949217a7c8fe58ba375e89a697ab9e5b310f5882",
+      "bytes": 2180
+    },
+    {
+      "path": "references/event_schema.md",
+      "sha256": "a06cd83678d7ab5a0b7cf691549e055f27d3d32806016db97e28057ac60e0bbb",
+      "bytes": 3627
+    },
+    {
+      "path": "references/methodology.md",
+      "sha256": "a479ef95140e2c187d4ed4c587a7b7dd58688a4f0ca70e8ca8602bed52da1e46",
+      "bytes": 3154
+    },
+    {
+      "path": "references/scoring_system.md",
+      "sha256": "d78c761aad0cd04bfb735653d88b0ad5cc3fc0735b813d6b32f50bfbca0a9d05",
+      "bytes": 2238
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "18b5cfdab437ba11fe037dff1efa4e25c2df2c991e2d07c3490b216ef8bb7b7c",
+      "bytes": 128
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "608685235e0015302dde8ec08cfb9151f0a753afe271afd0f966f4d2ecba9ed5",
+      "bytes": 23075
+    },
+    {
+      "path": "scripts/run_20pct_study.py",
+      "sha256": "381d3878dbee9574c14127950e750c3c432697d240994740120a47c9953f9b9a",
+      "bytes": 73038
+    },
+    {
+      "path": "scripts/tests/test_cli_outputs.py",
+      "sha256": "3e0b22e1f8965ab3672de0696d7a79105107508e67746791f7ca84bdde00f243",
+      "bytes": 9449
+    },
+    {
+      "path": "scripts/tests/test_cohort_summary.py",
+      "sha256": "07e55c50e454bebbbf22ed6be96a1c12fa98f1aa670b5d96edc9af6790289a7c",
+      "bytes": 3025
+    },
+    {
+      "path": "scripts/tests/test_event_detection.py",
+      "sha256": "3f6ef204009f0ae704dea0b6d61c57caae2a6ea38be5f1d28cf63fab4bbbc800",
+      "bytes": 4529
+    },
+    {
+      "path": "scripts/tests/test_fmp_client.py",
+      "sha256": "b857cd5ae127054b560e8812208472122bb8270a363f89e01a9ca1cd7d5a17e4",
+      "bytes": 14372
+    },
+    {
+      "path": "scripts/tests/test_forward_outcomes.py",
+      "sha256": "3dd6f52caa78bc58d2710f9f9963e6e339fd3bfc7ba203f5d675a29ededd7fca",
+      "bytes": 4152
+    },
+    {
+      "path": "scripts/tests/test_missing_dependency_exit.py",
+      "sha256": "96eb54015bab8853f17399a3d97e13d49f6e6fe450a93cfcc3ede7b81226e184",
+      "bytes": 1523
+    },
+    {
+      "path": "scripts/tests/test_zero_result_reasons.py",
+      "sha256": "d9ab0bed809f8549fd850a0f5c1bd866ecddced124f3413a951663d6c2141ded",
+      "bytes": 7730
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "state/stockbee/20pct_study_events.jsonl",
+    "docs/dev/provider-contracts.md",
+    "stockbee_20pct_events_YYYY-MM-DD_HHMMSS.json",
+    "stockbee_20pct_daily_report_YYYY-MM-DD_HHMMSS.md",
+    "stockbee_20pct_enriched_YYYY-MM-DD_HHMMSS.json",
+    "stockbee_20pct_outcome_update_YYYY-MM-DD_HHMMSS.json/md",
+    "stockbee_20pct_cohort_summary_YYYY-MM-DD_HHMMSS.json/md",
+    "stockbee_20pct_edge_hints_YYYY-MM-DD_HHMMSS.yaml"
+  ]
+}

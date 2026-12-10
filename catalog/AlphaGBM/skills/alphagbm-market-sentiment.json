@@ -1,0 +1,21 @@
+{
+  "id": "AlphaGBM/skills/alphagbm-market-sentiment",
+  "name": "alphagbm-market-sentiment",
+  "path": "skills/AlphaGBM/skills/stocks/alphagbm-market-sentiment",
+  "digest": "sha256:92f58dae5eddde0f8e78728f2d4a502f7b49df8801c884bec78fe61732766e3e",
+  "bytes": 9104,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "c74f0f5ea2b702737159c0f5ac6be5e6d9fef5a5cf641a76fdd6bc50c4597eab",
+      "bytes": 5720
+    },
+    {
+      "path": "references/legacy.md",
+      "sha256": "d711903061ce9859d68003b3957d640abd10d9cd0a989d4523881bd0e4c252ae",
+      "bytes": 3384
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

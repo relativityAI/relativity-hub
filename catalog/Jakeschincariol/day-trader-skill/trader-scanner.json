@@ -1,0 +1,33 @@
+{
+  "id": "Jakeschincariol/day-trader-skill/trader-scanner",
+  "name": "trader-scanner",
+  "path": "skills/Jakeschincariol/day-trader-skill/trader-scanner",
+  "digest": "sha256:544126ae87853ae035587156dbf912d8146bd1cfc23ceb107aa232229c26540b",
+  "bytes": 58619,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "8db022339f3ddd3a5f0574152040d154c484ef4c56f5dbc4a4d6c5768b8c92f7",
+      "bytes": 10940
+    },
+    {
+      "path": "scan.py",
+      "sha256": "2cc0d99a4f21d2b8a28b6917d527ca17e3a71dea0951365d5f82c6b5afcac913",
+      "bytes": 47679
+    }
+  ],
+  "closure": [
+    "tests/fixtures/trader-scanner"
+  ],
+  "upstreamUnresolved": [
+    "trader/universe.txt",
+    "trader/watchlist.json",
+    "trader/config.json",
+    "nasdaqlisted.txt",
+    "otherlisted.txt",
+    ".U",
+    ".W",
+    ".R",
+    "refs/scan.py"
+  ]
+}

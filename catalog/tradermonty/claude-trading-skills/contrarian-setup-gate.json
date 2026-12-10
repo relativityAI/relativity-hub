@@ -1,0 +1,60 @@
+{
+  "id": "tradermonty/claude-trading-skills/contrarian-setup-gate",
+  "name": "contrarian-setup-gate",
+  "path": "skills/tradermonty/claude-trading-skills/contrarian-setup-gate",
+  "digest": "sha256:003fefa3f95707fa703eedb6c1bb1f98fb1ce3c1e66845c7f165f729d663a615",
+  "bytes": 195710,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "d20fa9d851d5c8d77b402fb56e21cc4ee49c7ff45119ad9592d07dab989ebeef",
+      "bytes": 10585
+    },
+    {
+      "path": "references/gate-decision-table.md",
+      "sha256": "834685142c819df89375be6d717a68a6bc2e6ceb185144afba9f06894a82be70",
+      "bytes": 22675
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "73634381ea0c101acafd6fe5bcea1a7a111af65b6c0cab4ad8a998476db095ec",
+      "bytes": 70
+    },
+    {
+      "path": "scripts/gate_logic.py",
+      "sha256": "e1dcdd12967a44c538738faa669a4992393f881b200ea09ed16c9f084dd29ab4",
+      "bytes": 42893
+    },
+    {
+      "path": "scripts/run_contrarian_setup_gate.py",
+      "sha256": "41478b8df65dadf11ca47152f8e6b36a8ff5f5b314c362c0e57b6b7557c2216e",
+      "bytes": 16087
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "dd058b568ef804764e95dab3cca52833dd96b9eaf1b83afd28c8319cefd797df",
+      "bytes": 226
+    },
+    {
+      "path": "scripts/tests/test_cot_market_vintage.py",
+      "sha256": "25e728f99f696a2df888e970b8f1c8c356a164295275468a1c8b9ae00766729a",
+      "bytes": 6719
+    },
+    {
+      "path": "scripts/tests/test_gate_logic.py",
+      "sha256": "d78d9b5045df5e2d5c453b0f215155e89a4165a7fb12a985c9ed19afdbb46f1b",
+      "bytes": 53916
+    },
+    {
+      "path": "scripts/tests/test_run_contrarian_setup_gate.py",
+      "sha256": "43365a7c1482713741133469082fddfaf5b7293979b6f003b90ce6c969d22ee3",
+      "bytes": 42539
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    ".md"
+  ]
+}

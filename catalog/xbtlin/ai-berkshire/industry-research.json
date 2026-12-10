@@ -1,0 +1,21 @@
+{
+  "id": "xbtlin/ai-berkshire/industry-research",
+  "name": "industry-research",
+  "path": "skills/xbtlin/ai-berkshire/industry-research",
+  "digest": "sha256:f38b36094474edbb292d552aa6a902b4b187a4083640541f67d5217eb03e73ed",
+  "bytes": 10655,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "39bca0b2dc0f8f828196a6b1bd0116eaae539828c7cd7295dce0abbec2c8fdf0",
+      "bytes": 10655
+    }
+  ],
+  "closure": [
+    "tools"
+  ],
+  "upstreamUnresolved": [
+    "skills/industry-research.md",
+    "AGENTS.md"
+  ]
+}

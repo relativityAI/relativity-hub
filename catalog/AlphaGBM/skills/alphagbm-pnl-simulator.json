@@ -1,0 +1,21 @@
+{
+  "id": "AlphaGBM/skills/alphagbm-pnl-simulator",
+  "name": "alphagbm-pnl-simulator",
+  "path": "skills/AlphaGBM/skills/options/alphagbm-pnl-simulator",
+  "digest": "sha256:4ca50f5fdc5b5f9a5a5a31d499bc03d9e9eb363957cdd3d9f55fe250f7e7f344",
+  "bytes": 11621,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "35d1137c509da1b9a91359bf0949b02a20610f6e8b3e1d5637f9ed79e9a28eca",
+      "bytes": 5721
+    },
+    {
+      "path": "references/legacy.md",
+      "sha256": "41963106c75727f26470891867e75bebee1df014cb2d0694738cc3aa0be2b9a3",
+      "bytes": 5900
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

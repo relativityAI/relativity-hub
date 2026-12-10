@@ -1,0 +1,31 @@
+{
+  "id": "himself65/finance-skills/finance-sentiment",
+  "name": "finance-sentiment",
+  "path": "skills/himself65/finance-skills/data-providers/skills/finance-sentiment",
+  "digest": "sha256:57331e0b55cdf7d21e913e29af2e92603811d8e427478b3230a173b5732326b2",
+  "bytes": 9544,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "544a90705413a4c37be16888a69bfae8dac2ae09ff5c09729c7544858297cf5e",
+      "bytes": 1609
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "1995fc5936b8b8bc88e667e8b342acc82ea98a673ff531be06aaf1f928959c0c",
+      "bytes": 5395
+    },
+    {
+      "path": "references/api_reference.md",
+      "sha256": "7ff5f000a3850f328edd5d6dcb45fc9dc9cc14b8ec148036e3ee13ecb3213a93",
+      "bytes": 2540
+    }
+  ],
+  "closure": [
+    "opencli-plugins/tradingview",
+    "opencli-plugins/hyperliquid"
+  ],
+  "upstreamUnresolved": [
+    "1..10"
+  ]
+}

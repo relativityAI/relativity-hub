@@ -1,0 +1,70 @@
+{
+  "id": "tradermonty/claude-trading-skills/us-market-bubble-detector",
+  "name": "us-market-bubble-detector",
+  "path": "skills/tradermonty/claude-trading-skills/us-market-bubble-detector",
+  "digest": "sha256:a57f3c08ecc2a18e3ea6fd74e1763d0a2c0854379d1a5902f285220e08aee8f0",
+  "bytes": 105138,
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "6c504ac5c50dcd44514ad4e29318e0ed37b74da3925a8d0ef99c06647165931c",
+      "bytes": 4545
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "eb1e64b333d11315b87458bcddcf4cea73fefc2eb3e7ee1b42bdeaa5bc53583b",
+      "bytes": 19266
+    },
+    {
+      "path": "references/bubble_framework.md",
+      "sha256": "abdbca1c2d46d5433493fd4ac9a168aa6fa084209633f260008adfe9332265b0",
+      "bytes": 11167
+    },
+    {
+      "path": "references/historical_cases.md",
+      "sha256": "051c8e87d5377f0050a201a51a4edb68accd775b8c508878f96f58796765d67c",
+      "bytes": 11486
+    },
+    {
+      "path": "references/implementation_guide.md",
+      "sha256": "63f23980670d567468dcdaf38af62d267b7b533ccca6c6e23f468830b05578ba",
+      "bytes": 12317
+    },
+    {
+      "path": "references/quick_reference.md",
+      "sha256": "70682b2ac5a9172e016ab306b748a9baf64e69cf996ba0c7adbc8a65cccd1f6c",
+      "bytes": 10215
+    },
+    {
+      "path": "references/quick_reference_en.md",
+      "sha256": "fc27e0f94184a32d30294fe717a49d14280c554fd58db6f931f58c0e64bf34b3",
+      "bytes": 9438
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "73634381ea0c101acafd6fe5bcea1a7a111af65b6c0cab4ad8a998476db095ec",
+      "bytes": 70
+    },
+    {
+      "path": "scripts/bubble_scorer.py",
+      "sha256": "e59c6084a27fd01dd232b1dd4776b1be6e5fa2b413a02d760105ad8665a7a855",
+      "bytes": 14503
+    },
+    {
+      "path": "scripts/tests/test_skill_contract.py",
+      "sha256": "4beef1307a305c3ca33e5204c9441fd6a6c4d1ec8e9663b6e8266ecd601ccf76",
+      "bytes": 12131
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "bubble_scorer.py",
+    "implementation_guide.md",
+    "bubble_framework.md",
+    "historical_cases.md",
+    "quick_reference.md",
+    "quick_reference_en.md"
+  ]
+}

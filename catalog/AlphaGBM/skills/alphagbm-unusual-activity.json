@@ -1,0 +1,21 @@
+{
+  "id": "AlphaGBM/skills/alphagbm-unusual-activity",
+  "name": "alphagbm-unusual-activity",
+  "path": "skills/AlphaGBM/skills/options/alphagbm-unusual-activity",
+  "digest": "sha256:068281646ab7473c2128a1468fce245857a257aaae0503edd884ff0372979cdd",
+  "bytes": 9007,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "86394513c3143efaea459f1dad648411de795093d21f3086cea41bf710d02921",
+      "bytes": 5752
+    },
+    {
+      "path": "references/legacy.md",
+      "sha256": "98e020c34df1334033fa8635612891640f87f113219b7358d3cf28bf2465e9ee",
+      "bytes": 3255
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

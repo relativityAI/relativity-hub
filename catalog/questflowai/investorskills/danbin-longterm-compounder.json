@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/danbin-longterm-compounder",
+  "name": "danbin-longterm-compounder",
+  "path": "skills/questflowai/investorskills/danbin-longterm-compounder",
+  "digest": "sha256:1a82f5f9e86951f3adf2423ae643904d24666e948d467c4dc5835dd8bf8624b0",
+  "bytes": 7698,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "1475326bec4d0806d7ac46b99ba099c93cd99be9e1f45d3e11b47194fdd948b5",
+      "bytes": 1921
+    },
+    {
+      "path": "invest.md",
+      "sha256": "adc5db02490cbc1e927829b53f71005d61698acc1321e5b1466279a2dc460b50",
+      "bytes": 5777
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

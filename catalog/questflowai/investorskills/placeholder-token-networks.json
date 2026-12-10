@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/placeholder-token-networks",
+  "name": "placeholder-token-networks",
+  "path": "skills/questflowai/investorskills/placeholder-token-networks",
+  "digest": "sha256:2f1676b1576cd58c707cb5ef0e2e8ded09222ae781ae7026a171507a3e8383a6",
+  "bytes": 7463,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "fa2a825da06959cabd89036a2181ade5ebb10489ff560e59f2545e9774d3dfd5",
+      "bytes": 1798
+    },
+    {
+      "path": "invest.md",
+      "sha256": "be242436cb2f4bf73bdfc4a6e69c5d20de865feb2516b18d2ec0b3ffab5ac476",
+      "bytes": 5665
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

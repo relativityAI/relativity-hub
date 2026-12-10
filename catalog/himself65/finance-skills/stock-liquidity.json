@@ -1,0 +1,31 @@
+{
+  "id": "himself65/finance-skills/stock-liquidity",
+  "name": "stock-liquidity",
+  "path": "skills/himself65/finance-skills/market-analysis/skills/stock-liquidity",
+  "digest": "sha256:c79c3b2feeaccf09c1fddec1259ce8eb65754522d31f82953e3ea5d123bfc9a1",
+  "bytes": 35187,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "b8684b1ae073838d5b5a7b3c7230534f8701b05947d4fea6d78bde6e4c8ecb13",
+      "bytes": 1476
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "4295779f600087089017d8fce4a5bd6b0a43d4b2a321f8761f1f04e3ad4a04a8",
+      "bytes": 20026
+    },
+    {
+      "path": "references/liquidity_reference.md",
+      "sha256": "cfde788a0695b764806f28cec6d8722aece7ef22e64ad8922de40bac5b30fc3e",
+      "bytes": 13685
+    }
+  ],
+  "closure": [
+    "opencli-plugins/tradingview",
+    "opencli-plugins/hyperliquid"
+  ],
+  "upstreamUnresolved": [
+    "ticker.info"
+  ]
+}

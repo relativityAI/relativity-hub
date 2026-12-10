@@ -1,0 +1,41 @@
+{
+  "id": "RKiding/Awesome-finance-skills/alphaear-logic-visualizer",
+  "name": "alphaear-logic-visualizer",
+  "path": "skills/RKiding/Awesome-finance-skills/alphaear-logic-visualizer",
+  "digest": "sha256:d9dfdcb42c9035a9f758aa46b7d3d85d5a7c461acebb51961cdf7879956bf2bf",
+  "bytes": 24856,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "070e250447606f3cb20b096b83eb8a59242b6e735a9b9f90bc7a89277ed9fefc",
+      "bytes": 1264
+    },
+    {
+      "path": "references/PROMPTS.md",
+      "sha256": "372780c9f0fe07a0cc53e6c8b6e332201be3b74b77b537dfb9d8450aae9f5652",
+      "bytes": 1998
+    },
+    {
+      "path": "scripts/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/visualizer.py",
+      "sha256": "726c2db2d0f2eec27ffb37a52624bca934a738abd809ffe4716839ec707c7bc8",
+      "bytes": 19060
+    },
+    {
+      "path": "scripts/visualizer_prompt.py",
+      "sha256": "3770fb21c1a8d1dd34c1ff5d614061e4194ad18d020ef89c7be116ccab7012c3",
+      "bytes": 2028
+    },
+    {
+      "path": "tests/test_visualizer.py",
+      "sha256": "3a63f0f0e59ea283ad34b49e999fd26ae24049d9b28e441130d07564f0dbe30d",
+      "bytes": 506
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

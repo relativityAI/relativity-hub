@@ -1,0 +1,51 @@
+{
+  "id": "tradermonty/claude-trading-skills/dual-axis-skill-reviewer",
+  "name": "dual-axis-skill-reviewer",
+  "path": "skills/tradermonty/claude-trading-skills/dual-axis-skill-reviewer",
+  "digest": "sha256:637dec4be463e12873c1c66e370a4ca2916aff6651d6ad0b8f09f8e333f83691",
+  "bytes": 82562,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "6e5a375fe35f4903698bf836587801c931fad1a767bcd092c1aeaab088158109",
+      "bytes": 4836
+    },
+    {
+      "path": "references/llm_review_schema.md",
+      "sha256": "66d4e7f66295dfaea3fdacc17339c401c70b1cee0ff9d1d197d1f86024fce329",
+      "bytes": 938
+    },
+    {
+      "path": "references/scoring_rubric.md",
+      "sha256": "b77a92d59187e8a143fe1d73285e31bf48d7d3b37f4310eed38559da82d338af",
+      "bytes": 1772
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "71ec7989f88a466d6dd6217a88a055e968c81bd98d9a386ba69d04ddf256e78b",
+      "bytes": 123
+    },
+    {
+      "path": "scripts/run_dual_axis_review.py",
+      "sha256": "3f93a2a9a6080cd1fc6aaee26739153328beeb1846433ef58afcbb4227b19636",
+      "bytes": 42577
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "f2caaef8d6c11383876afb163815487c61bb433810d170075115cfcd5f3e3369",
+      "bytes": 701
+    },
+    {
+      "path": "scripts/tests/test_run_dual_axis_review.py",
+      "sha256": "effafe468b709b0efd04f91d7eeebd078fa54e11c069121302e477dcf7f4d1eb",
+      "bytes": 31615
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "reports/",
+    "skills-index.yaml"
+  ]
+}

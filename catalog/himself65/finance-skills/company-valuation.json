@@ -1,0 +1,44 @@
+{
+  "id": "himself65/finance-skills/company-valuation",
+  "name": "company-valuation",
+  "path": "skills/himself65/finance-skills/market-analysis/skills/company-valuation",
+  "digest": "sha256:3fc713eb52cdb6386194b48ee440c45de9fe0282a8ab105a3e5eebd9959b6c10",
+  "bytes": 41190,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "84d37e76e5279c062aec6e4489e0c5e842f6327894e9e26252a52439257db7ce",
+      "bytes": 2174
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "bb3e65fe377541eec655da96a5d4417be8d01fcedd4319c49c52e52d5fffc5b2",
+      "bytes": 13397
+    },
+    {
+      "path": "references/dcf.md",
+      "sha256": "71b4fb10de0cdddf8ada7170ad37b50db2262a853fd4afd5de60dfefee7331d2",
+      "bytes": 7515
+    },
+    {
+      "path": "references/relative_valuation.md",
+      "sha256": "7fd32e31223d2a03bb404bcb390256d325d41e31f70e564141d0a2203581db7b",
+      "bytes": 5670
+    },
+    {
+      "path": "references/sotp.md",
+      "sha256": "6d7f0a8e36c503639c0ead9f99d4b92da79f96e76f3fce62ce5a929ffa25353d",
+      "bytes": 5588
+    },
+    {
+      "path": "references/wacc_erp_rates.md",
+      "sha256": "7a77f82bdf6460485ab371c58a0cf411638b78d0617029bd905861e2e4a68037",
+      "bytes": 6846
+    }
+  ],
+  "closure": [
+    "opencli-plugins/tradingview",
+    "opencli-plugins/hyperliquid"
+  ],
+  "upstreamUnresolved": []
+}

@@ -1,0 +1,63 @@
+{
+  "id": "tradermonty/claude-trading-skills/drawdown-circuit-breaker",
+  "name": "drawdown-circuit-breaker",
+  "path": "skills/tradermonty/claude-trading-skills/drawdown-circuit-breaker",
+  "digest": "sha256:4da8ab02959ec10651b5be2fcbdbbcf7688b49d35580bc8aebb7468dac9b155c",
+  "bytes": 136026,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "4a2a9302a0837ee8a24f074a107df6e5cb70948c0d106a2f02ca9e18777067d2",
+      "bytes": 8593
+    },
+    {
+      "path": "references/circuit_breaker_framework.md",
+      "sha256": "9860d671331754079c1c5e1d866e3bf67a6a5ee036277db4c5b02fcc16a59fd3",
+      "bytes": 6328
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "832e0f335fab4c3891d1aaf78c151428221dab1a2a7839fd38c5c770dfc4e822",
+      "bytes": 199
+    },
+    {
+      "path": "scripts/_market_calendar.py",
+      "sha256": "766c86dc5bbb56b8a9a7467e39aa8cc45e26e1364ba25a8d65e4053ee8813274",
+      "bytes": 15728
+    },
+    {
+      "path": "scripts/check_circuit_breaker.py",
+      "sha256": "18fd40edb2e796e3092d2cf686de193ef8a529a38e376fafb50350b0e7e5e077",
+      "bytes": 33409
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "02122eac2abc4cf604ddcdb941d8f66ba0131ef4baaa841b8256bb0ec0394caa",
+      "bytes": 229
+    },
+    {
+      "path": "scripts/tests/test_check_circuit_breaker.py",
+      "sha256": "bde528a004f25cafd7c013485bff8a3c79cb4c73c18ecfc97510584c63f6299c",
+      "bytes": 61402
+    },
+    {
+      "path": "scripts/tests/test_config_encoding.py",
+      "sha256": "174c9e765b702cdbda37408446834d68c461979a9a51e5d42bff1bc62e5d7387",
+      "bytes": 3654
+    },
+    {
+      "path": "scripts/tests/test_market_calendar_contract.py",
+      "sha256": "8465cfddadb5ba32adb6ab75351309a7ca7bba7b6c8e1d1fcc7b29512f4bf0f0",
+      "bytes": 6484
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "state/theses/",
+    "_index.json",
+    "America/New_York",
+    "circuit_breaker_decision_YYYY-MM-DD_HHMMSS.json"
+  ]
+}

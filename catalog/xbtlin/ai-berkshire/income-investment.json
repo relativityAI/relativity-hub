@@ -1,0 +1,22 @@
+{
+  "id": "xbtlin/ai-berkshire/income-investment",
+  "name": "income-investment",
+  "path": "skills/xbtlin/ai-berkshire/income-investment",
+  "digest": "sha256:85623d3c414519929cdb8091a7e80acefbcc8184de2215a22b7f376bd2dae9fd",
+  "bytes": 11902,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "683ac1947d3bc7007f2b6a0866514ed9ad33b1fea6a1c023d4ca3996bcf61e0f",
+      "bytes": 11902
+    }
+  ],
+  "closure": [
+    "tools"
+  ],
+  "upstreamUnresolved": [
+    "skills/income-investment.md",
+    "AGENTS.md",
+    "skills/financial-data.md"
+  ]
+}

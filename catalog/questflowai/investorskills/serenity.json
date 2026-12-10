@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/serenity",
+  "name": "serenity",
+  "path": "skills/questflowai/investorskills/serenity",
+  "digest": "sha256:1bf926078841e934cc3eb8f9a7c70168a05d7ef482e0205494e1455ea14cf31b",
+  "bytes": 15757,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "23870fc15243baf4a9ec5bf20b8416d49040783fb0a4cf8bc5d6abd4af8da72e",
+      "bytes": 3737
+    },
+    {
+      "path": "invest.md",
+      "sha256": "90c723b422d67e7e2fbf900e15f1cf2263d1ab4e08c14281631ccd4c44a43fff",
+      "bytes": 12020
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

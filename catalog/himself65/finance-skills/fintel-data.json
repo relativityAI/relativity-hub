@@ -1,0 +1,32 @@
+{
+  "id": "himself65/finance-skills/fintel-data",
+  "name": "fintel-data",
+  "path": "skills/himself65/finance-skills/data-providers/skills/fintel-data",
+  "digest": "sha256:b96763538c145678b3b4f42d9070d3bd16147d1ea8a11cbacc5ca7ddbbf41982",
+  "bytes": 20891,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "b57ef9f94fe7ed9cf4c334964a2a8be3a5f314e8e668d17bd532a0424d6a8d75",
+      "bytes": 2499
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "dcb856e10a2d99ea3bbf9c57bcc1c5581dae9b6cb3f8b38d772e3cab7ca84ec9",
+      "bytes": 8902
+    },
+    {
+      "path": "references/api-reference.md",
+      "sha256": "d05cad2b69174581c97718cb265bd4d7b4a8e5d2ce0cc30841eddfb4c59f4d61",
+      "bytes": 9490
+    }
+  ],
+  "closure": [
+    "opencli-plugins/tradingview",
+    "opencli-plugins/hyperliquid"
+  ],
+  "upstreamUnresolved": [
+    ".env",
+    "us/AAPL"
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": "tradermonty/claude-trading-skills/kanchi-dividend-sop",
+  "name": "kanchi-dividend-sop",
+  "path": "skills/tradermonty/claude-trading-skills/kanchi-dividend-sop",
+  "digest": "sha256:d0b4204bde2918717f3977fe9bee35a96928e72dee65ee2422787b64068cf5f8",
+  "bytes": 357299,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "0ac40503e2663073d7b28936524593787ca6e9fab41434e586e0849c15c19de7",
+      "bytes": 21105
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "8c111719217ea5fe86a415225ca0e120643c77b0360395049319cadc1b34205f",
+      "bytes": 108
+    },
+    {
+      "path": "references/default-thresholds.md",
+      "sha256": "d26d1453c53704d77c88130f96d0240a99713f5b9bd656bc1cd92d1a49da29c8",
+      "bytes": 10245
+    },
+    {
+      "path": "references/sector-step2-modules.md",
+      "sha256": "33a403ff8ad4529011ae8b0b9e0a5eeb31fbd3ec19c367060fd9c96af2bcfa36",
+      "bytes": 5413
+    },
+    {
+      "path": "references/sourced-financials.md",
+      "sha256": "d7a4c729207c67d733d5e16c92746f16a6bdb1d06148f4009e5aeb227c628669",
+      "bytes": 4283
+    },
+    {
+      "path": "references/stock-note-template.md",
+      "sha256": "9da75d24f4d2919f58433a2dfab3e5141edc3a6704eff309d0d98742bde34ddd",
+      "bytes": 2585
+    },
+    {
+      "path": "references/valuation-and-one-off-checks.md",
+      "sha256": "bfb8673b5917e093d64c349ac86b899581fc82d7f9ae81ba6f437c90ef6f030f",
+      "bytes": 1588
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "18b5cfdab437ba11fe037dff1efa4e25c2df2c991e2d07c3490b216ef8bb7b7c",
+      "bytes": 128
+    },
+    {
+      "path": "scripts/build_entry_signals.py",
+      "sha256": "12280971b7587bbbfd858a05c7aeb13ddb9a1b9dc2878cba4ae39947e2614d06",
+      "bytes": 42361
+    },
+    {
+      "path": "scripts/build_sop_plan.py",
+      "sha256": "72be6f35c0e3dbb39dd48cbee323150c87828b02246a13932629a43a49d8bc09",
+      "bytes": 4751
+    },
+    {
+      "path": "scripts/dividend_basis.py",
+      "sha256": "75165a3860c4cff433bcf9bfbf294c20f9fa7bf973a4f7ddfb79ad697e04de6e",
+      "bytes": 24829
+    },
+    {
+      "path": "scripts/event_scanner.py",
+      "sha256": "f0f7a83b7478b97148fc4c2475dbad3a30eba9c995bf2af185541be53aaa5003",
+      "bytes": 9507
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "d99db6f286d7e0baf4ba31d1fed29356fa0bf9f7ea09f2b6715d322b47d680d1",
+      "bytes": 23991
+    },
+    {
+      "path": "scripts/payout_safety.py",
+      "sha256": "ae6f3cb4c20aa58ac19916597fc08d6049ecd37d4e9829fcbd8694424ce61e69",
+      "bytes": 18006
+    },
+    {
+      "path": "scripts/regular_yield_history.py",
+      "sha256": "473a494346de0a969d6e1ef8b929575208b3fcd0f56f35b3ba47b62dc088a644",
+      "bytes": 24202
+    },
+    {
+      "path": "scripts/sourced_financials.py",
+      "sha256": "5e08966333aedb1161bab627cdf777f911e839f6473aea64fc66c80fcf2fca83",
+      "bytes": 6870
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "0061535421175fc6caed5f416949e3fa6baa3cc7c1b7c49e4b4522db2618cae6",
+      "bytes": 149
+    },
+    {
+      "path": "scripts/tests/test_build_entry_signals.py",
+      "sha256": "7173e934de9edee6b6201627214d7670dc527b4b41d0e1709c0f1665dda6fc50",
+      "bytes": 6732
+    },
+    {
+      "path": "scripts/tests/test_build_sop_plan.py",
+      "sha256": "5e0fcb115707cdc1f47997561a5234f30eb6898885fc7ecb83489b170713f07b",
+      "bytes": 2085
+    },
+    {
+      "path": "scripts/tests/test_currency_cut_evidence.py",
+      "sha256": "1e5969c7681ad8e3c1cd4182d7d50bb13b9d3dc0471361efbd669c58108c9729",
+      "bytes": 3931
+    },
+    {
+      "path": "scripts/tests/test_dividend_basis.py",
+      "sha256": "40f59895c3da7a5d16b589dd3cba3776b3679f84f29b22ef91009e91c27c6657",
+      "bytes": 6735
+    },
+    {
+      "path": "scripts/tests/test_event_scanner.py",
+      "sha256": "8c4c6498e00775e00721dcc9482c798be87f56a80e1cb703109bb2387344c8f2",
+      "bytes": 4151
+    },
+    {
+      "path": "scripts/tests/test_fifth_review_fixes.py",
+      "sha256": "b4e5128b30152a53f31131e48463a76b9ac8ecc5afeea5e249d42fce7e53b758",
+      "bytes": 6831
+    },
+    {
+      "path": "scripts/tests/test_golden_p0.py",
+      "sha256": "61a2a7ba0cd9a1f9980a9eb3ec29c376730ac6f20cf5b2426c805ac117cd1de9",
+      "bytes": 4974
+    },
+    {
+      "path": "scripts/tests/test_golden_p0_sector.py",
+      "sha256": "c6b26ff7bc605d086fcc4becd083ed9a0a9f97b84ae4259e471f26239ff1bed5",
+      "bytes": 4450
+    },
+    {
+      "path": "scripts/tests/test_issue768_safety.py",
+      "sha256": "fb294dfc11c4d25ae6955aad5200724922218fab9ca410e544001a2a6097083c",
+      "bytes": 5334
+    },
+    {
+      "path": "scripts/tests/test_issue769_yield_basis.py",
+      "sha256": "1cb3b4cdc5481f6500e7117a896cf6849eef88fb3de835f3e048d89f73a429b5",
+      "bytes": 5807
+    },
+    {
+      "path": "scripts/tests/test_issue770_dividend_tolerance.py",
+      "sha256": "51d014552e666462b37759edc180c087f0f2c9cc4523b86cd2e99f4947e4ba0a",
+      "bytes": 3900
+    },
+    {
+      "path": "scripts/tests/test_issue771_safety.py",
+      "sha256": "1c3af92a7ce3be8805f280c658a0f0e0507cc39a808cbce4433f09390de5e0be",
+      "bytes": 9417
+    },
+    {
+      "path": "scripts/tests/test_issue834_regular_yield_history.py",
+      "sha256": "2ad376c29ae99238fcd510c5af1fd3314daeb59cf24a14924a2979e0ced2bc66",
+      "bytes": 37379
+    },
+    {
+      "path": "scripts/tests/test_issue843_dividend_evidence.py",
+      "sha256": "c2d781efd3415d03099a8044d285d76c31aa90d6b4db6ec5900fe4f52132fa58",
+      "bytes": 10956
+    },
+    {
+      "path": "scripts/tests/test_payout_safety.py",
+      "sha256": "95984a5dfafb0cc26ed6799df749413909ea1c42dc27bdee5b3ee801e6d33853",
+      "bytes": 4584
+    },
+    {
+      "path": "scripts/tests/test_pr776_review.py",
+      "sha256": "22d23f47f2a6cca3c0d58746b1fba10746015e1a276b4bd79ff25440c7dd1743",
+      "bytes": 4468
+    },
+    {
+      "path": "scripts/tests/test_seventh_review_fixes.py",
+      "sha256": "5ba00ee3db24ef714bb080ce0888f9dc462b7e60fdca8bf60f72c458b67b924f",
+      "bytes": 3981
+    },
+    {
+      "path": "scripts/tests/test_shared_fmp_transport.py",
+      "sha256": "9535d6eaa6cbc26e52ea5836ae27c7773f1246e5a4d0569df803a78774a85103",
+      "bytes": 395
+    },
+    {
+      "path": "scripts/tests/test_sixth_review_fixes.py",
+      "sha256": "0f2f1abe13e7fff7592a28ce3ed3f0b85d994b7c2538ea799fcffdcae462b125",
+      "bytes": 4957
+    },
+    {
+      "path": "scripts/tests/test_sourced_financials.py",
+      "sha256": "4f8644394907664ad0069e12c18b4dc0d2524558337003f38900c3ac9ef7c635",
+      "bytes": 11357
+    },
+    {
+      "path": "scripts/tests/test_verdict.py",
+      "sha256": "bf943eff04bbd5381a0b73a1c2fe1c9b1bcdd4c2c428e0df5da3cc1c9455444e",
+      "bytes": 2786
+    },
+    {
+      "path": "scripts/thresholds.py",
+      "sha256": "a655b2835ed7cbc297fe755dbb210a7202171b08ad82ec3facdff0cc3552ea18",
+      "bytes": 5873
+    },
+    {
+      "path": "scripts/verdict.py",
+      "sha256": "81bf6b9bc8e28e18537cb1a69f984737deca84b4f965d9726b1696d42d4e45c8",
+      "bytes": 6095
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "dividend_basis.py",
+    "P/FFO",
+    "P/AFFO",
+    "P/E",
+    "P/FCF",
+    "+0.5pp",
+    "verdict.py",
+    "reports/",
+    "scripts/run_all_tests.sh"
+  ]
+}

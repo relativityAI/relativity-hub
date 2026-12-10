@@ -1,0 +1,36 @@
+{
+  "id": "AlphaGBM/skills/alphagbm-grid-plan",
+  "name": "alphagbm-grid-plan",
+  "path": "skills/AlphaGBM/skills/stocks/alphagbm-grid-plan",
+  "digest": "sha256:01b0a8be1c9358a4d136b7ee42cf24d24883aebaa5d58079da48b26641c81908",
+  "bytes": 64909,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "c6b208e2ba265ef7917dc1cb25780c801613ca104a62484515785c632d5bd1e4",
+      "bytes": 6766
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "f59ca75f5f9385b52fd5de060a743ecb2da9918a037cb1d1e8402c4ffdd486cc",
+      "bytes": 264
+    },
+    {
+      "path": "references/access.md",
+      "sha256": "82b808c359c670edca09dccf1281e56c5164dedce2bc4ea2b20adb2dbd47d5cf",
+      "bytes": 2461
+    },
+    {
+      "path": "scripts/review_engine.py",
+      "sha256": "9a2d167ca5ef7e6e284091c36701ce75ff8bc429228daa2ba1910dc1f9f9c062",
+      "bytes": 16028
+    },
+    {
+      "path": "scripts/run.py",
+      "sha256": "9e01df32d7fbc632bf16673fd7fb029d2e2c9a950a91045e271d92207de1d24a",
+      "bytes": 39390
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

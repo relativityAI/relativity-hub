@@ -1,0 +1,34 @@
+{
+  "id": "himself65/finance-skills/etf-premium",
+  "name": "etf-premium",
+  "path": "skills/himself65/finance-skills/market-analysis/skills/etf-premium",
+  "digest": "sha256:1898fbf8332fd3824056efaca7c5ba2ae156e3ece3776aa67233bfea4bb8f402",
+  "bytes": 41254,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "cdd612487d21519b92d171fa7bcbdf01aedc8cddbeac06e4215d84cdc60c75a1",
+      "bytes": 2251
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "7730298b2476093ecc3ca1bf33412ac7a4153742f64b31810f0247668133cf02",
+      "bytes": 21199
+    },
+    {
+      "path": "references/etf_premium_reference.md",
+      "sha256": "c8f4658e33ff351cbfa8079d50cdede3d7e886fbd278137b7dfb6d08f9acf76d",
+      "bytes": 7862
+    },
+    {
+      "path": "references/gamma_squeeze_reference.md",
+      "sha256": "a69caa8d16b35a822e31b6897b7d9fba08de9aacf9ab6889a7449c838dff1099",
+      "bytes": 9942
+    }
+  ],
+  "closure": [
+    "opencli-plugins/tradingview",
+    "opencli-plugins/hyperliquid"
+  ],
+  "upstreamUnresolved": []
+}

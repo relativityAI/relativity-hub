@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/yc-early-pmf",
+  "name": "yc-early-pmf",
+  "path": "skills/questflowai/investorskills/yc-early-pmf",
+  "digest": "sha256:963f617adeb93393c5b9283495d7c13f7eff46d8b588b141785ced0199c957d1",
+  "bytes": 7976,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "f1c739b701c65282dba6f6326c781c8ad0d7236054ca083a5b3c8a4df2679eba",
+      "bytes": 1931
+    },
+    {
+      "path": "invest.md",
+      "sha256": "42e0fde0621ef70287bd146571da4fa3c4cfc9560d0a9a924c7ef901101d1969",
+      "bytes": 6045
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

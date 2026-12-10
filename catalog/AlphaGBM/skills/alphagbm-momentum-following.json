@@ -1,0 +1,36 @@
+{
+  "id": "AlphaGBM/skills/alphagbm-momentum-following",
+  "name": "alphagbm-momentum-following",
+  "path": "skills/AlphaGBM/skills/stocks/alphagbm-momentum-following",
+  "digest": "sha256:795c576aec4c2574760b8096717de3150d707e4c584717c5a43b9461c7f8ade2",
+  "bytes": 65106,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "f0dc60f09171d9ff9e22e68290e85497b82747d138b9d1b9aea62085d6309806",
+      "bytes": 6947
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "a7c0870d097cb1b9987de7d9f20326c68d163d04517cc94292b50ed5a4b31414",
+      "bytes": 280
+    },
+    {
+      "path": "references/access.md",
+      "sha256": "82b808c359c670edca09dccf1281e56c5164dedce2bc4ea2b20adb2dbd47d5cf",
+      "bytes": 2461
+    },
+    {
+      "path": "scripts/review_engine.py",
+      "sha256": "9a2d167ca5ef7e6e284091c36701ce75ff8bc429228daa2ba1910dc1f9f9c062",
+      "bytes": 16028
+    },
+    {
+      "path": "scripts/run.py",
+      "sha256": "9e01df32d7fbc632bf16673fd7fb029d2e2c9a950a91045e271d92207de1d24a",
+      "bytes": 39390
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

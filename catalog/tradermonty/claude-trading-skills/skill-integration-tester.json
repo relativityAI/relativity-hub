@@ -1,0 +1,46 @@
+{
+  "id": "tradermonty/claude-trading-skills/skill-integration-tester",
+  "name": "skill-integration-tester",
+  "path": "skills/tradermonty/claude-trading-skills/skill-integration-tester",
+  "digest": "sha256:26cd9745326749d49f2335b6dca25f299d2e20856658a945f4a93ad5a64be55f",
+  "bytes": 43748,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "ca63232cffe8462bdea7dd2fa28707d1fb0f61c0e3fb8a52a50f2106f154d1c8",
+      "bytes": 3977
+    },
+    {
+      "path": "references/workflow_contracts.md",
+      "sha256": "01be06ae83a0c9791e27ef0b7c5bbe49ef6ac20540dc4ba19f6da5e205025c22",
+      "bytes": 3511
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "73634381ea0c101acafd6fe5bcea1a7a111af65b6c0cab4ad8a998476db095ec",
+      "bytes": 70
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "9b08a1f34b4ce7a902002884a0ca933e7d77d62ee0058618f46b0546c3d27591",
+      "bytes": 308
+    },
+    {
+      "path": "scripts/tests/test_test_workflows.py",
+      "sha256": "f5d543ec69714f050cf19bb8f3323bd5d123a111c06b4c7535a505c858657cd9",
+      "bytes": 12505
+    },
+    {
+      "path": "scripts/validate_workflows.py",
+      "sha256": "409fb14e2adece7795ef289cd572f8218c8cf0b9c684269963092df8be39d0b3",
+      "bytes": 23377
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "reports/fixtures/",
+    "reports/"
+  ]
+}

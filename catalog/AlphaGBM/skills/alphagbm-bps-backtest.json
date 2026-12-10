@@ -1,0 +1,21 @@
+{
+  "id": "AlphaGBM/skills/alphagbm-bps-backtest",
+  "name": "alphagbm-bps-backtest",
+  "path": "skills/AlphaGBM/skills/options/alphagbm-bps-backtest",
+  "digest": "sha256:56369c4c1ca2d7ba51ac5a530794721b7d3dc3c08c13cf599e41e6ffaba0d9c0",
+  "bytes": 11328,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "d431c30d6a9aff3dbf8b975e66816a3e5cd55f2822ebcb39fd5ab573e218c7ac",
+      "bytes": 5740
+    },
+    {
+      "path": "references/legacy.md",
+      "sha256": "33f8e23a75a18c2db0bfec8de27c7f8af838bd2790025a48305753f3698bcded",
+      "bytes": 5588
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

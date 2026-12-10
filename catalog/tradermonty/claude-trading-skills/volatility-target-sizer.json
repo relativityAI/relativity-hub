@@ -1,0 +1,139 @@
+{
+  "id": "tradermonty/claude-trading-skills/volatility-target-sizer",
+  "name": "volatility-target-sizer",
+  "path": "skills/tradermonty/claude-trading-skills/volatility-target-sizer",
+  "digest": "sha256:ab378020402eda59e963720c598853786b5073a80f966bac02f59d6d964604f1",
+  "bytes": 223517,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "9f85f350a0a180e7c868eaa55cde16d26d1bba65d32e58414f0aae7070c15e7a",
+      "bytes": 15949
+    },
+    {
+      "path": "assets/sample_prices_synthetic.csv",
+      "sha256": "519335dd9eb6b3f5dc9d4fd4badedca0be759477ee11f4a395139efae407d99b",
+      "bytes": 6469
+    },
+    {
+      "path": "references/methodology.md",
+      "sha256": "a27c98d21e027eed59a7577ec216e52a7eba005b00059b713e0c4790f0c9d789",
+      "bytes": 10613
+    },
+    {
+      "path": "references/parameter_guidance.md",
+      "sha256": "142c0b1be9efb4806dd61e57067eb69654983ad1d6b7eda8ded7f7ff9d95ccfc",
+      "bytes": 3414
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "73634381ea0c101acafd6fe5bcea1a7a111af65b6c0cab4ad8a998476db095ec",
+      "bytes": 70
+    },
+    {
+      "path": "scripts/csv_input.py",
+      "sha256": "17cb6a16486dd93fbf7b2fcffb2cd95586624c87b1f7551fc29daaf50b936467",
+      "bytes": 8637
+    },
+    {
+      "path": "scripts/report.py",
+      "sha256": "0c5707264b08768f4a74cbb584e4ac8fe89b6cd7195dfa2ddadb4430211e7a85",
+      "bytes": 15818
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "9519c66f00d9ac241896c251599b23fd4753d51813e9f34179ab4a6939330247",
+      "bytes": 307
+    },
+    {
+      "path": "scripts/tests/fixtures/golden_cases.json",
+      "sha256": "25a463ae0208d5f248edda826007abef1d861ee150764e3a793dd77eb4671b1b",
+      "bytes": 9958
+    },
+    {
+      "path": "scripts/tests/fixtures/parity_expected.csv",
+      "sha256": "25b9d2674e86a600d6a9bc085aabaa5f5c726b4ae9bfbc748f6b8eb817ae3e35",
+      "bytes": 41170
+    },
+    {
+      "path": "scripts/tests/helpers.py",
+      "sha256": "f64c7491c4d11bbbfaab15d2ece408dce31f4f867585be0a7f0bae08fca17ac7",
+      "bytes": 2757
+    },
+    {
+      "path": "scripts/tests/test_band.py",
+      "sha256": "8d7a14369806d15f66c0fed22271abda235b27575820e74905526df0c4c379c8",
+      "bytes": 7701
+    },
+    {
+      "path": "scripts/tests/test_cli.py",
+      "sha256": "6bf30d4d17b3fc20438a6415d2dcdafdfd81456d174fcc4998da4b5e0b6e9544",
+      "bytes": 4380
+    },
+    {
+      "path": "scripts/tests/test_core_single.py",
+      "sha256": "ea0e12226810b02519922b85b19688a06182a267c12c3610040ce564c6be0fff",
+      "bytes": 5739
+    },
+    {
+      "path": "scripts/tests/test_input_validation.py",
+      "sha256": "45c27534c44cd1009e86d6d8e88e3b752482a79d5ec084968deaba09797c2813",
+      "bytes": 8072
+    },
+    {
+      "path": "scripts/tests/test_portfolio.py",
+      "sha256": "1f929da30886011cf0ce264990024f9a785f2c12fa65dc26a2aaafd33b0b8b60",
+      "bytes": 8670
+    },
+    {
+      "path": "scripts/tests/test_report_schema.py",
+      "sha256": "dfc820f328de107675db2a5e9f4acf2e3b11b06e162fc148f343b4d9063594ab",
+      "bytes": 9609
+    },
+    {
+      "path": "scripts/tests/test_review_fixes.py",
+      "sha256": "6b8964deda2ebd6d634961ababafc47ead81d094ed08877efb3541113e6a3771",
+      "bytes": 5037
+    },
+    {
+      "path": "scripts/tests/test_review_round2.py",
+      "sha256": "1bc37ad287b83df9867d504b02329b5da4c6999caa8dccf62cdefaa2593c81bf",
+      "bytes": 6025
+    },
+    {
+      "path": "scripts/tests/test_review_round3.py",
+      "sha256": "48fa003e74f93ae2431eb04f7838ecb12d5333a43aba43a4b39bcb71b1bd87e3",
+      "bytes": 3759
+    },
+    {
+      "path": "scripts/tests/test_review_round4.py",
+      "sha256": "3f384861e91c90b3c5b28ff9153714ee03a94731ecfad19404a8325666a2c7b6",
+      "bytes": 816
+    },
+    {
+      "path": "scripts/tests/test_timing_no_lookahead.py",
+      "sha256": "fb52f0f1c9b6375a68b36270a342312917ed68983817d432281f4fb0f069e71a",
+      "bytes": 3898
+    },
+    {
+      "path": "scripts/vol_target_core.py",
+      "sha256": "c1cc35fdca1031239efa2caf94e01e14b8e257eb78162d418e93d065224d1051",
+      "bytes": 35006
+    },
+    {
+      "path": "scripts/volatility_target_sizer.py",
+      "sha256": "672d62c557d9df227666a30a35b9f34eb3eb61d7b0294c72e3d897817b6b432d",
+      "bytes": 9643
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "0.20",
+    "1.0",
+    "reports/",
+    ".md",
+    "allocation_engine.py"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "Jakeschincariol/day-trader-skill/trader-pelosi",
+  "name": "trader-pelosi",
+  "path": "skills/Jakeschincariol/day-trader-skill/trader-pelosi",
+  "digest": "sha256:83871cd7cfd1b8d6ddb8a70156791a047443181fba6c13b2861ed2a0c443e894",
+  "bytes": 30323,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "960f2fb1c2a1921c3cbb70f837fd942a05b74a345e3ef05d0c90c7b2341f67bb",
+      "bytes": 7395
+    },
+    {
+      "path": "ptr.py",
+      "sha256": "b325c8b56a9580f8ce6a447b5b5d3d9c34508bbed3d67d50d3f71603807e9fcc",
+      "bytes": 22928
+    }
+  ],
+  "closure": [
+    "tests/fixtures/trader-scanner"
+  ],
+  "upstreamUnresolved": [
+    "trader/state/pelosi.json",
+    "trader/state/ptr-pdfs/",
+    "trader/portfolio.json",
+    "trader/config.json"
+  ]
+}

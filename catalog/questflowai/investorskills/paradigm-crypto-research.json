@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/paradigm-crypto-research",
+  "name": "paradigm-crypto-research",
+  "path": "skills/questflowai/investorskills/paradigm-crypto-research",
+  "digest": "sha256:0bf0d53a48273d377ecd006ad2541269faa5bdd89338ba53ea8df1296f895009",
+  "bytes": 7369,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "d45a420cf44c3c521f08ed2a4f237f21289a92d1b9cb6520d65092636e3a6ab5",
+      "bytes": 1741
+    },
+    {
+      "path": "invest.md",
+      "sha256": "5dd8a86dc12619cf7162e5e2f6f09ac0279821d137a4d88ae1f931c220ab3117",
+      "bytes": 5628
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

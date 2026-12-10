@@ -1,0 +1,36 @@
+{
+  "id": "AlphaGBM/skills/alphagbm-etf-strategy",
+  "name": "alphagbm-etf-strategy",
+  "path": "skills/AlphaGBM/skills/stocks/alphagbm-etf-strategy",
+  "digest": "sha256:a510f5da89106947b9c0c7142ee276823d2d19212ccff3bf9e8dca33462c52e0",
+  "bytes": 65113,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "57f3ca1eb50e149fe2677f1387d304996f2fab23b65b4e09a6fbe3463758bbfa",
+      "bytes": 6949
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "52b204572af67432c5259fbea4c577fac496c72dc623eccd7203321ca5ad609d",
+      "bytes": 285
+    },
+    {
+      "path": "references/access.md",
+      "sha256": "82b808c359c670edca09dccf1281e56c5164dedce2bc4ea2b20adb2dbd47d5cf",
+      "bytes": 2461
+    },
+    {
+      "path": "scripts/review_engine.py",
+      "sha256": "9a2d167ca5ef7e6e284091c36701ce75ff8bc429228daa2ba1910dc1f9f9c062",
+      "bytes": 16028
+    },
+    {
+      "path": "scripts/run.py",
+      "sha256": "9e01df32d7fbc632bf16673fd7fb029d2e2c9a950a91045e271d92207de1d24a",
+      "bytes": 39390
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

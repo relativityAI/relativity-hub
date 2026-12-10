@@ -1,0 +1,39 @@
+{
+  "id": "Jakeschincariol/day-trader-skill/trader-budget",
+  "name": "trader-budget",
+  "path": "skills/Jakeschincariol/day-trader-skill/trader-budget",
+  "digest": "sha256:d9ab917dc235a45e9591daffc4b7e2baec20ec53fc7595d2168b8a0ab21902f7",
+  "bytes": 49072,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "ce404e7877013eccbcc757c9db6926a4974d40ed3471696b929e253a27b81112",
+      "bytes": 8629
+    },
+    {
+      "path": "config.example.json",
+      "sha256": "a889c0283ab24d30f16707b71e1a2e242ad97312a83731061255087f96697008",
+      "bytes": 595
+    },
+    {
+      "path": "size.py",
+      "sha256": "2dcb2ef604a92fb022ca210eb67a9b28ef82fefe5f7a2382ce2592461a6d3cba",
+      "bytes": 39238
+    },
+    {
+      "path": "targets.example.json",
+      "sha256": "901df8a605f79a064a770a3a21a915e4852bb7a64eaca90a5df5c8e0fec3a6b8",
+      "bytes": 610
+    }
+  ],
+  "closure": [
+    "tests/fixtures/trader-scanner"
+  ],
+  "upstreamUnresolved": [
+    "trader/config.json",
+    "trader/plan.json",
+    "trader/prices.json",
+    "trader/portfolio.json",
+    "trader/orders.json"
+  ]
+}

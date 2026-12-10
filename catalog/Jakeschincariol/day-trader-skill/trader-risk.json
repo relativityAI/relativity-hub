@@ -1,0 +1,31 @@
+{
+  "id": "Jakeschincariol/day-trader-skill/trader-risk",
+  "name": "trader-risk",
+  "path": "skills/Jakeschincariol/day-trader-skill/trader-risk",
+  "digest": "sha256:7cb32b5c1fb5cfd4c2208385c0bd726599db87afe243511921e8360afe23d20d",
+  "bytes": 48759,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "e3671889e6b658ed769f3ccc2f117436ff54080c1378d5bfbbe29463da6c16d5",
+      "bytes": 9608
+    },
+    {
+      "path": "check.py",
+      "sha256": "6faf9372c20d30b33dbc6175d0d81935f8dc88bc8e94aacd2ed0ae6919aafa18",
+      "bytes": 39151
+    }
+  ],
+  "closure": [
+    "tests/fixtures/trader-scanner"
+  ],
+  "upstreamUnresolved": [
+    "trader/orders.json",
+    "trader/config.json",
+    "config.example.json",
+    "trader/portfolio.json",
+    "trader/prices.json",
+    "trader/state/broker.json",
+    "trader/state/risk.json"
+  ]
+}

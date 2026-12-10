@@ -1,0 +1,21 @@
+{
+  "id": "AlphaGBM/skills/alphagbm-hedge-advisor",
+  "name": "alphagbm-hedge-advisor",
+  "path": "skills/AlphaGBM/skills/options/alphagbm-hedge-advisor",
+  "digest": "sha256:2348c52b0b83c4c1d72474802c9a90afc5fb9a32cfeb9c910e9f3488cb9f443c",
+  "bytes": 10867,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "1c87f764060d2705918469d4773902c54e09792342a415c2c40de6121455fc38",
+      "bytes": 5721
+    },
+    {
+      "path": "references/legacy.md",
+      "sha256": "69a9cf4f48a49d1f53b905c9e675910a6d7c4e542ae3d52ca3bc6dd460820ee5",
+      "bytes": 5146
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

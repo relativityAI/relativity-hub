@@ -1,0 +1,47 @@
+{
+  "id": "tradermonty/claude-trading-skills/position-sizer",
+  "name": "position-sizer",
+  "path": "skills/tradermonty/claude-trading-skills/position-sizer",
+  "digest": "sha256:c1a6359f2d5b9934af6c86a959e8b27fb5bc319e610001242a26e8a75f8027a3",
+  "bytes": 80648,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "b0eda467eef9c0804118ee34d67bda89038e10fb7471f7d0fd0b591ccd67f6ac",
+      "bytes": 8172
+    },
+    {
+      "path": "references/sizing_methodologies.md",
+      "sha256": "3619c46149d29f01936c32cb249a4b629f1fc41ba197d2fff50beaa67bb3989f",
+      "bytes": 13224
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "73634381ea0c101acafd6fe5bcea1a7a111af65b6c0cab4ad8a998476db095ec",
+      "bytes": 70
+    },
+    {
+      "path": "scripts/position_sizer.py",
+      "sha256": "a0b502ae421833ace08129ab2926aefdaa2221be31b76df91ae4b593b9b61b38",
+      "bytes": 21942
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "53bf9463ab3e1ef825d9aaf3c7e9b0996fb5f78d9dbb7db1c172274094d2605f",
+      "bytes": 298
+    },
+    {
+      "path": "scripts/tests/test_position_sizer.py",
+      "sha256": "de6359c6a0b9428f09fbbfc68aabfceae99b5936e7ba1bc10b136ba764e2d295",
+      "bytes": 36942
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "reports/",
+    "position_sizer_YYYY-MM-DD_HHMMSS.json",
+    ".md"
+  ]
+}

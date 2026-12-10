@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/willy-woo-onchain",
+  "name": "willy-woo-onchain",
+  "path": "skills/questflowai/investorskills/willy-woo-onchain",
+  "digest": "sha256:15c3773fd07c269d3429e286688d60627239ead6b8e39ae0071a8ce4dc3af315",
+  "bytes": 7283,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "a8169d68d61952095c909e3ce8233a749ad04f58b66cf0414aadc3b7b339f5b9",
+      "bytes": 1720
+    },
+    {
+      "path": "invest.md",
+      "sha256": "9dee28a58a7e9e6038f6fc45cadd25e954947424fc0a2ce30f0698388a1437d8",
+      "bytes": 5563
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

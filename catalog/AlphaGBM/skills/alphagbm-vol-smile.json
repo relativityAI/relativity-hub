@@ -1,0 +1,21 @@
+{
+  "id": "AlphaGBM/skills/alphagbm-vol-smile",
+  "name": "alphagbm-vol-smile",
+  "path": "skills/AlphaGBM/skills/options/alphagbm-vol-smile",
+  "digest": "sha256:b6e453e80241c0776d53d92ff846a8d71822dfab7792bd990e03d3c3c6c7dbf3",
+  "bytes": 10340,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "8128181f8f3065c6181302c2fa74a8246093c03f062c81304737f32783b655aa",
+      "bytes": 5719
+    },
+    {
+      "path": "references/legacy.md",
+      "sha256": "24e95de557edc84068052dabe1cd38b2e3c18d66008dca0fc5853340e43fc7da",
+      "bytes": 4621
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/soros-reflexivity",
+  "name": "soros-reflexivity",
+  "path": "skills/questflowai/investorskills/soros-reflexivity",
+  "digest": "sha256:b5023dc3f2a9082be459c3cdfea49fd251ae30ad49b83b5ac2e19caa9c444e74",
+  "bytes": 10669,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "2e41b0241ba323dcd9d431f0257ba76746c277b320f0194b29546c220c15e531",
+      "bytes": 2455
+    },
+    {
+      "path": "invest.md",
+      "sha256": "acc6ef5a17fdd0743f2ff1547a8bc9d6487fd513cad8c6737da396eb00744ef8",
+      "bytes": 8214
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

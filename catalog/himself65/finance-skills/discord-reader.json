@@ -1,0 +1,32 @@
+{
+  "id": "himself65/finance-skills/discord-reader",
+  "name": "discord-reader",
+  "path": "skills/himself65/finance-skills/social-readers/skills/discord-reader",
+  "digest": "sha256:f19272f582643a692700c8c6222398b83f720bde1c2dc4bb235dfe702fac2772",
+  "bytes": 16122,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "c82f951d411e3c75de5c44bb3256c2444eb9109f590bbad04f43002e940b9df3",
+      "bytes": 2210
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "2ab4440ed19a4cf98a329205858dd96138acc20416999ee83218b1fdaedccf92",
+      "bytes": 7617
+    },
+    {
+      "path": "references/commands.md",
+      "sha256": "cc3696dfd3c830943dc3142c2ab9f507970750ba704451a4a925d221b59cece0",
+      "bytes": 6295
+    }
+  ],
+  "closure": [
+    "opencli-plugins/tradingview",
+    "opencli-plugins/hyperliquid"
+  ],
+  "upstreamUnresolved": [
+    ".zshrc",
+    ".bashrc"
+  ]
+}

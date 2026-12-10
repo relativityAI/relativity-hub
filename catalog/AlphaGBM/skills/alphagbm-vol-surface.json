@@ -1,0 +1,21 @@
+{
+  "id": "AlphaGBM/skills/alphagbm-vol-surface",
+  "name": "alphagbm-vol-surface",
+  "path": "skills/AlphaGBM/skills/options/alphagbm-vol-surface",
+  "digest": "sha256:afd7b1eb00026ebd4b922b8d6beb0a86aa3eb5ad8ec0b74f62db0104583b3ae4",
+  "bytes": 10702,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "d96a2c89fff9f8323c06174140b94d9e04c2e689ec654499893ca8cd23a742fd",
+      "bytes": 5729
+    },
+    {
+      "path": "references/legacy.md",
+      "sha256": "dd134f9561d99a095f063fde64e8e18911df1a10b424cb73b3e620abe73cb5fb",
+      "bytes": 4973
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "Jakeschincariol/day-trader-skill/trader-timemachine",
+  "name": "trader-timemachine",
+  "path": "skills/Jakeschincariol/day-trader-skill/trader-timemachine",
+  "digest": "sha256:19eca0ec94a78e2ee29e9ddf9185330269f4b9f1eaa8c0c74e8f19466cf8dc7d",
+  "bytes": 52694,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "394e025b2584fee9e485c1c3ff5255ff8efefc816cad72c2a1b97e30107701dc",
+      "bytes": 9624
+    },
+    {
+      "path": "timemachine.py",
+      "sha256": "5e73d566c78e5e42142371319491eef6257b6fc31fab5a87aa62506d03e9b5a1",
+      "bytes": 43070
+    }
+  ],
+  "closure": [
+    "tests/fixtures/trader-scanner"
+  ],
+  "upstreamUnresolved": [
+    ".json",
+    ".json.gz",
+    "trader/plan.json",
+    "trader/timemachine.json"
+  ]
+}

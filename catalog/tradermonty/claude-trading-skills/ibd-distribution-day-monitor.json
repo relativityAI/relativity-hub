@@ -1,0 +1,193 @@
+{
+  "id": "tradermonty/claude-trading-skills/ibd-distribution-day-monitor",
+  "name": "ibd-distribution-day-monitor",
+  "path": "skills/tradermonty/claude-trading-skills/ibd-distribution-day-monitor",
+  "digest": "sha256:632276e1c74c4e2f0083998edfdc6e0f83e089ab6bd37052b87bd470fd93d626",
+  "bytes": 254286,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "39630621fefb238b5c9bb2b8b9a1ae5f779bbddb31d35091df0f45384d8feaa6",
+      "bytes": 9794
+    },
+    {
+      "path": "config/default.yaml",
+      "sha256": "d7b59d38caeec7f9bb312862c523081a1f5909805c06288ebd0ace86a5262098",
+      "bytes": 1130
+    },
+    {
+      "path": "references/ibd_distribution_methodology.md",
+      "sha256": "606392af727cecb39670c337a4d00132791a14d82b57eae22b6c5f194461d197",
+      "bytes": 4794
+    },
+    {
+      "path": "references/tqqq_exposure_policy.md",
+      "sha256": "3023032469094a77af57d585ee027dadd044a7903e2870d6de20d3c0ff201f99",
+      "bytes": 2567
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "a9cccf53e95e51f1ef2139aa3b923239ac6fc3ca907b4790db070b51bb316f4f",
+      "bytes": 216
+    },
+    {
+      "path": "scripts/_fmp_compat.py",
+      "sha256": "c549cf54f9a620577b01af2707aa5832543586616c975cf08265966a677f5b67",
+      "bytes": 5935
+    },
+    {
+      "path": "scripts/_market_calendar.py",
+      "sha256": "766c86dc5bbb56b8a9a7467e39aa8cc45e26e1364ba25a8d65e4053ee8813274",
+      "bytes": 15728
+    },
+    {
+      "path": "scripts/data_loader.py",
+      "sha256": "bd5a2a9b04826e3b3702190daa9b5e3d634c896a1b69013bdb282d57f6aa23ed",
+      "bytes": 4519
+    },
+    {
+      "path": "scripts/distribution_day_tracker.py",
+      "sha256": "ecc077cc8a1751540fbd59f1ab50732a8dccfeb60a421b2d6cd20a79ac64cb57",
+      "bytes": 7515
+    },
+    {
+      "path": "scripts/exposure_policy.py",
+      "sha256": "2184b463ee6e58c0f19e49f4e4a8f952a329989f321c7a473f64ae11b80269fc",
+      "bytes": 2256
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "f422089198ed15cc4ed3b8364d042a9769e7f67a5d434e7b7d6c641d5d583a1f",
+      "bytes": 26800
+    },
+    {
+      "path": "scripts/history_utils.py",
+      "sha256": "55496ea00e5b98c68293fd91821e2401733f9beacfae8f8e901e719c9dfbc0ec",
+      "bytes": 2210
+    },
+    {
+      "path": "scripts/ibd_monitor.py",
+      "sha256": "352d21859c87aa6f810d91d7cdeffb5c13c4a1b819c8323cefd5b2fc28898a07",
+      "bytes": 26399
+    },
+    {
+      "path": "scripts/math_utils.py",
+      "sha256": "b14b0badfc001ca12069271a110e0afef7b06497c07fcfe933010eb1a930135f",
+      "bytes": 1626
+    },
+    {
+      "path": "scripts/models.py",
+      "sha256": "0b2aed07d3037129b03cec0dddb7d59d4bfc9407770601a1fc73d58baf478434",
+      "bytes": 2594
+    },
+    {
+      "path": "scripts/report_generator.py",
+      "sha256": "d80177a74195393b96b2c3d827827dd81bc6831b754f897a3f526daf9e7354b3",
+      "bytes": 6778
+    },
+    {
+      "path": "scripts/risk_classifier.py",
+      "sha256": "c6c3b83bd6aa1cdc715a2f524e9f8b06fc99a92e527f2d310bbd0566a10af812",
+      "bytes": 1936
+    },
+    {
+      "path": "scripts/session_sequence.py",
+      "sha256": "2f0f7a3b04a305604222bb9d6e6bc3cb7b79b40ce9546127449b40381b35cbfc",
+      "bytes": 3372
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "7af2048a0a64799c0f1053cfd7bb0e1f84480b20bd7a8b84edf814e49e0ba94e",
+      "bytes": 315
+    },
+    {
+      "path": "scripts/tests/helpers.py",
+      "sha256": "59f1437510b21c131d3e8d45401ae5b47c414d693aefd52a8de8d309e6075e28",
+      "bytes": 3489
+    },
+    {
+      "path": "scripts/tests/test_close_integrity.py",
+      "sha256": "9e98832bbfcb4be5a65c037570b2839a7bf0fef5f451ddc4be3855ed72802f6d",
+      "bytes": 8440
+    },
+    {
+      "path": "scripts/tests/test_config_errors.py",
+      "sha256": "54d8442c3d607d2e291efa155acb1d003de222317bc379f31ad23bc685ddae70",
+      "bytes": 7106
+    },
+    {
+      "path": "scripts/tests/test_data_loader.py",
+      "sha256": "a3a5bd44bee03baa4ad9eca2ab45e9e04abe59b0e1b4fadc4bcb07246fc8f7ca",
+      "bytes": 4506
+    },
+    {
+      "path": "scripts/tests/test_distribution_day_tracker.py",
+      "sha256": "168698d7a338fa45fe84620fbe6ade982b65501bdf3e62e931214ee88ffc784c",
+      "bytes": 14481
+    },
+    {
+      "path": "scripts/tests/test_early_close_volume.py",
+      "sha256": "dec39674d12a402351aba5fa15aa026c07f1596422d0a66532c2c69320a9e103",
+      "bytes": 3126
+    },
+    {
+      "path": "scripts/tests/test_exposure_policy.py",
+      "sha256": "7b1c7a34dfadacbed008bc247ea4964baad48bc079d167f40c18da07e08a18ba",
+      "bytes": 2393
+    },
+    {
+      "path": "scripts/tests/test_fmp_client_et.py",
+      "sha256": "4a8c731ab9d123a7884878bfbed63045a82e375a46829707ab8b4ffe851d951e",
+      "bytes": 2541
+    },
+    {
+      "path": "scripts/tests/test_fmp_client_transport.py",
+      "sha256": "c2aab75a6020f01658a05099220c470130d44990cf93c66e1fb003fbf6b6efc4",
+      "bytes": 3397
+    },
+    {
+      "path": "scripts/tests/test_history_utils.py",
+      "sha256": "c0d6a8c9a4f6c4c7ed012d92152c94aa12fcc187e57b9523776ed9eb89ecef5d",
+      "bytes": 2094
+    },
+    {
+      "path": "scripts/tests/test_ibd_monitor_coverage.py",
+      "sha256": "471d042d7c2ee2b1619756d996d96c918a36ae6713e5fa2f6584c74d0034b4de",
+      "bytes": 54416
+    },
+    {
+      "path": "scripts/tests/test_market_calendar_contract.py",
+      "sha256": "8465cfddadb5ba32adb6ab75351309a7ca7bba7b6c8e1d1fcc7b29512f4bf0f0",
+      "bytes": 6484
+    },
+    {
+      "path": "scripts/tests/test_math_utils.py",
+      "sha256": "c52f0e82de5223790af89c77b4dd9c9b2944a0eeec7dfb98d8c00e18680e2ce1",
+      "bytes": 1083
+    },
+    {
+      "path": "scripts/tests/test_report_generator.py",
+      "sha256": "0d8ad24d8604e7cb6db94490f678a6c1850c7c72c48732ebe7b54756d451dfd0",
+      "bytes": 3129
+    },
+    {
+      "path": "scripts/tests/test_risk_classifier.py",
+      "sha256": "d6ee9b9f41da416153bffdc8cabf789ae9f1e2d540bfa5d678f165598e674511",
+      "bytes": 2971
+    },
+    {
+      "path": "scripts/tests/test_session_sequence.py",
+      "sha256": "9b8a64c22c89e0d1d1faf3ad66d32863b589a2b2ba0b786a67862d12065dc698",
+      "bytes": 8146
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "reports/",
+    "ibd_distribution_day_monitor_YYYY-MM-DD_HHMMSS.json",
+    "ibd_distribution_day_monitor_YYYY-MM-DD_HHMMSS.md",
+    "docs/en/getting-started.md#fmp-plans"
+  ]
+}

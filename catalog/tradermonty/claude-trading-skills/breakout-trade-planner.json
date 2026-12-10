@@ -1,0 +1,76 @@
+{
+  "id": "tradermonty/claude-trading-skills/breakout-trade-planner",
+  "name": "breakout-trade-planner",
+  "path": "skills/tradermonty/claude-trading-skills/breakout-trade-planner",
+  "digest": "sha256:e64d1b7b6c663bf5a7c46abc9bd293f383765fe922ac51b596762ffe8ad3a1c7",
+  "bytes": 89572,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "cc819f88031bbb3b2ca525b67c0a13cee72c364a929e129cb93e19b8ea6cbfdc",
+      "bytes": 4191
+    },
+    {
+      "path": "references/minervini_entry_rules.md",
+      "sha256": "3590a5016061610e63c0dbdfc222b56ef91b9698564d56658533bc818166619d",
+      "bytes": 2331
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "ce138b4332f79f6121beacaea7d87e6c6a68d981d597083b7385671eb3760692",
+      "bytes": 187
+    },
+    {
+      "path": "scripts/_market_calendar.py",
+      "sha256": "766c86dc5bbb56b8a9a7467e39aa8cc45e26e1364ba25a8d65e4053ee8813274",
+      "bytes": 15728
+    },
+    {
+      "path": "scripts/order_builder.py",
+      "sha256": "53321b8fa28d45c41367a37b78e4d6ac99c47b03640ea103c72474476e158579",
+      "bytes": 4428
+    },
+    {
+      "path": "scripts/plan_breakout_trades.py",
+      "sha256": "52a7ec481888c4bc8a0e29a61aa073a8dae12878ba224dab295d5a79cbadf63c",
+      "bytes": 23411
+    },
+    {
+      "path": "scripts/risk_calculator.py",
+      "sha256": "f68741975c3c5483d3f620c3ff9ed0ef30b92ba0f0ed97c8044d323e93d58fa5",
+      "bytes": 6295
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "0f91785cb52122f678448e413b57188885d77cabea6a3dd65d242235a00d11c0",
+      "bytes": 254
+    },
+    {
+      "path": "scripts/tests/test_market_calendar_contract.py",
+      "sha256": "8465cfddadb5ba32adb6ab75351309a7ca7bba7b6c8e1d1fcc7b29512f4bf0f0",
+      "bytes": 6484
+    },
+    {
+      "path": "scripts/tests/test_order_builder.py",
+      "sha256": "5f68e86163efe748269f6f424cfb39098725bf6018e52a4576a15651c0a0c350",
+      "bytes": 5015
+    },
+    {
+      "path": "scripts/tests/test_plan_breakout_trades.py",
+      "sha256": "f838472b7a67993a0031c0642c210a406df79e4331d5d44332c2ce5592d98ef9",
+      "bytes": 14120
+    },
+    {
+      "path": "scripts/tests/test_risk_calculator.py",
+      "sha256": "5d9fcd459308bb0b1fa64579a38b6947e836319b4ce09a2ca82af384ac90cf93",
+      "bytes": 7128
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "breakout_trade_plan_YYYY-MM-DD_HHMMSS.json",
+    "breakout_trade_plan_YYYY-MM-DD_HHMMSS.md"
+  ]
+}

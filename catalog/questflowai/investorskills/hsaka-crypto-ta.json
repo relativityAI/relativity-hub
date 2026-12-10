@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/hsaka-crypto-ta",
+  "name": "hsaka-crypto-ta",
+  "path": "skills/questflowai/investorskills/hsaka-crypto-ta",
+  "digest": "sha256:9d99e952d7ec3d903641a3bbf0869a4e8196347acd3055059284fdccb022e5b4",
+  "bytes": 7098,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "f4224268f9247efab22e67f7a88aa3b25ec3281f6550fe7ae444948f48ce7261",
+      "bytes": 1647
+    },
+    {
+      "path": "invest.md",
+      "sha256": "26803c273418aa8414ca01ac76c757a7daefdca0f8189411eec6dbae88617cce",
+      "bytes": 5451
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

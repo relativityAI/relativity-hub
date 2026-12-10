@@ -1,0 +1,29 @@
+{
+  "id": "xbtlin/ai-berkshire/eval-bench",
+  "name": "eval-bench",
+  "path": "skills/xbtlin/ai-berkshire/eval-bench",
+  "digest": "sha256:70a8c0e6da15d49c55da4d8c2a928cbaaeb44e687dd7800d48d3f334335a7e3f",
+  "bytes": 6349,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "ad9bd219680697efcfd511e5239656663a80177c50e1a3de292e2f289d7a5340",
+      "bytes": 6349
+    }
+  ],
+  "closure": [
+    "tools"
+  ],
+  "upstreamUnresolved": [
+    "skills/eval-bench.md",
+    "AGENTS.md",
+    "evals/runner.py",
+    "skills/",
+    "CLAUDE.md",
+    "reports/",
+    "evals/",
+    "evals/LEADERBOARD.md",
+    "evals/rubrics/core.json",
+    "evals/EVAL_REPORT-20261206.md"
+  ]
+}

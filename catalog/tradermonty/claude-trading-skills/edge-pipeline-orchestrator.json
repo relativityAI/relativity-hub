@@ -1,0 +1,51 @@
+{
+  "id": "tradermonty/claude-trading-skills/edge-pipeline-orchestrator",
+  "name": "edge-pipeline-orchestrator",
+  "path": "skills/tradermonty/claude-trading-skills/edge-pipeline-orchestrator",
+  "digest": "sha256:effa1ebaa63ffcb5211fdb4d1d341df88fba794072ab88547291e7a6e8b99972",
+  "bytes": 118435,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "601a0db855e1f6fc56d71936956f122e7708c15575a6d93237ff37f9765953e9",
+      "bytes": 5039
+    },
+    {
+      "path": "references/pipeline_flow.md",
+      "sha256": "a90e1cc08d41ccb0eb8da29d1ba95de191198b921bd638978eef03fc3af01436",
+      "bytes": 3381
+    },
+    {
+      "path": "references/revision_loop_rules.md",
+      "sha256": "a9331d1e3a0dfa14e19bea67b65ed308eca2daa2b882c4603ad9e8535a6fa99b",
+      "bytes": 2939
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "71ec7989f88a466d6dd6217a88a055e968c81bd98d9a386ba69d04ddf256e78b",
+      "bytes": 123
+    },
+    {
+      "path": "scripts/orchestrate_edge_pipeline.py",
+      "sha256": "16c749e63c81df92a56d39c7400354f3f45c6b28368ea25a00fc32e4fe1c10a0",
+      "bytes": 26771
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "bdd63dfb2a8c7c6735dc3042bd695fd7a843a98bf980ec0b6830302879b8c067",
+      "bytes": 10638
+    },
+    {
+      "path": "scripts/tests/test_orchestrate_edge_pipeline.py",
+      "sha256": "0e17186b2a6c0a20e69d06d23775da63ff09d27a24a7ac9a7b0c2e2c80775d25",
+      "bytes": 69544
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "market_summary.json",
+    "anomalies.json"
+  ]
+}

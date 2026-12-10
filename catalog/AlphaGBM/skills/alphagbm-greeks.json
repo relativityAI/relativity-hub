@@ -1,0 +1,21 @@
+{
+  "id": "AlphaGBM/skills/alphagbm-greeks",
+  "name": "alphagbm-greeks",
+  "path": "skills/AlphaGBM/skills/options/alphagbm-greeks",
+  "digest": "sha256:342ca1587857fc53ebf355c49d38b296bd58f86d873508fa3387ddacb88c13b6",
+  "bytes": 11439,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "69652bc61b27747b208d0120f2b0faec08ad410ec549de402a5221ffc5682bf0",
+      "bytes": 5664
+    },
+    {
+      "path": "references/legacy.md",
+      "sha256": "32e0bcc5634c20559abdc279a16803c422aa864cf92fdee07accdfc62306a35e",
+      "bytes": 5775
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

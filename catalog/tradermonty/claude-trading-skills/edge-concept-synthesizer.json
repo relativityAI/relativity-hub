@@ -1,0 +1,53 @@
+{
+  "id": "tradermonty/claude-trading-skills/edge-concept-synthesizer",
+  "name": "edge-concept-synthesizer",
+  "path": "skills/tradermonty/claude-trading-skills/edge-concept-synthesizer",
+  "digest": "sha256:8377de1316f2c7b2c5f99677ddb12944b71c90209e7078a79616e997c4f04431",
+  "bytes": 65365,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "886f8d94353fc7b6a5b41059b9cd6db912ead85ff43e2aacf8a095a955a32deb",
+      "bytes": 2472
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "7fd0b72e2c3397a2dd45f116305039866140d7f51a48a434598c15f3e4cfcb48",
+      "bytes": 248
+    },
+    {
+      "path": "references/concept_schema.md",
+      "sha256": "5893578096d4c73d89252aa5cbedda5080808b8445a1c7d4c2ceaa97d2228e22",
+      "bytes": 2000
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "71ec7989f88a466d6dd6217a88a055e968c81bd98d9a386ba69d04ddf256e78b",
+      "bytes": 123
+    },
+    {
+      "path": "scripts/synthesize_edge_concepts.py",
+      "sha256": "e10afa6e197f0e4ac447fa1673a4ecaa933660383c787de69fa4c6c8358468c3",
+      "bytes": 31041
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "52124833ecafb09b55ad2aab46ade33359cf17575698f018d0d92101784c2da4",
+      "bytes": 152
+    },
+    {
+      "path": "scripts/tests/test_synthesize_edge_concepts.py",
+      "sha256": "5b39849ea29ee6e583a4fdf10a0ab27c301c273c2fc53ff175725c4132eac1fa",
+      "bytes": 29329
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "edge_concepts.yaml",
+    "tickets/exportable",
+    "tickets/research_only",
+    "hints.yaml"
+  ]
+}

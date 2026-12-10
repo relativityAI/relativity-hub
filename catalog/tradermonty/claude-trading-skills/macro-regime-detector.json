@@ -1,0 +1,176 @@
+{
+  "id": "tradermonty/claude-trading-skills/macro-regime-detector",
+  "name": "macro-regime-detector",
+  "path": "skills/tradermonty/claude-trading-skills/macro-regime-detector",
+  "digest": "sha256:0249d1ca2c9968c0d8bb5898c26dcf5c4f1d15641e2b47bef03ca2f05ef8dd22",
+  "bytes": 240665,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "46a19fdf3b718a51cdc869ac6d04cf63a3e77e31e6db85ff8650a3d19670b2a1",
+      "bytes": 4839
+    },
+    {
+      "path": "references/historical_regimes.md",
+      "sha256": "2ae2139002f042e365641f99abfc4eae803c47cac499e678adecc447ca54a4fc",
+      "bytes": 4808
+    },
+    {
+      "path": "references/indicator_interpretation_guide.md",
+      "sha256": "bbf0e06f6e31442765d2f315d68e82af8536e6d32297accdf5ca51e706249dfe",
+      "bytes": 6311
+    },
+    {
+      "path": "references/regime_detection_methodology.md",
+      "sha256": "0553e046eea56fb5e235074c07be07056b0c5d040348acf5cc0aaac9ba1e5d7e",
+      "bytes": 6835
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "9d26bfd5639febdd01bce4d287ed386d17934db7a9506c3717b51dd6335f8b84",
+      "bytes": 33
+    },
+    {
+      "path": "scripts/calculators/__init__.py",
+      "sha256": "bfda19a3cc7d0f59650edb8fd1eb0bc779c078f11f39931cc52b915c7c9cfec5",
+      "bytes": 49
+    },
+    {
+      "path": "scripts/calculators/concentration_calculator.py",
+      "sha256": "97547b646ef459bebf43f33138fd1abbb4850fdb87042d008c970453be3f1909",
+      "bytes": 6043
+    },
+    {
+      "path": "scripts/calculators/credit_conditions_calculator.py",
+      "sha256": "8ad1416af0785b1504941c882b6b5451a1b2c2d05a925edaf9d97f185fdbe1c9",
+      "bytes": 4006
+    },
+    {
+      "path": "scripts/calculators/equity_bond_calculator.py",
+      "sha256": "8796ad43a7ad662873199a95d9d08712684d62fc7fa6942bc176f90b73ac4568",
+      "bytes": 6829
+    },
+    {
+      "path": "scripts/calculators/sector_rotation_calculator.py",
+      "sha256": "cd6112413e65cb80830853faf573beb9a2aaa4908db3328699a5789fc48ef81e",
+      "bytes": 3965
+    },
+    {
+      "path": "scripts/calculators/size_factor_calculator.py",
+      "sha256": "faf6771ae4be9f3fb109ebf9ee59748b50e2a34ad1567a08df6dbb37d8a4a349",
+      "bytes": 4247
+    },
+    {
+      "path": "scripts/calculators/utils.py",
+      "sha256": "fbbe0ef8910f8423f0edcd11f6bbfd9382e341cfbde3031f024a05082ad784b2",
+      "bytes": 14193
+    },
+    {
+      "path": "scripts/calculators/yield_curve_calculator.py",
+      "sha256": "ded547e1dd566ce15aade2acef322fe4bae8be62703fff27bc15e511aff4634c",
+      "bytes": 11181
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "7c668efe1bcb2985fb405d096f14e065db80c2189f6b70e0d7b47889a1ec9c3a",
+      "bytes": 17957
+    },
+    {
+      "path": "scripts/macro_regime_detector.py",
+      "sha256": "96393cb95ce3e3df198f989676c4d94fdd27e6cb4f60ba5b9df80bbc0c187347",
+      "bytes": 12203
+    },
+    {
+      "path": "scripts/report_generator.py",
+      "sha256": "52a1197308dcdc0559f9b01605a7bed654ce6140632e6531a0602ff1db608bab",
+      "bytes": 20569
+    },
+    {
+      "path": "scripts/scorer.py",
+      "sha256": "6215d012b7e3d3385f649eafdf5006412473d1958281c0ef5d56a66c59e16c25",
+      "bytes": 20865
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "4a953a138514847f6a2e8dd5f195e59968fe6ede1e2995d24b6ef226a9b4fb2e",
+      "bytes": 314
+    },
+    {
+      "path": "scripts/tests/test_concentration.py",
+      "sha256": "e4a08c4228e234bfdf0ba65ffccf0dd8a39358268eabc8612d6a355e885e8cff",
+      "bytes": 3530
+    },
+    {
+      "path": "scripts/tests/test_credit_conditions.py",
+      "sha256": "1b4c21dcf65112a9cb06e3a4aac9038d5d675a825cb132a8055cc1b5d407ba8d",
+      "bytes": 2267
+    },
+    {
+      "path": "scripts/tests/test_equity_bond.py",
+      "sha256": "0861550b0aa0f2f9d0a41ed1ec4b5e9b93e59e39bf21f632f44c7881996aa322",
+      "bytes": 2786
+    },
+    {
+      "path": "scripts/tests/test_fmp_client.py",
+      "sha256": "751f7d036250b12285ee622ebd665981e60dec352c5f159c88a609e905801d1b",
+      "bytes": 10522
+    },
+    {
+      "path": "scripts/tests/test_helpers.py",
+      "sha256": "73121b001cf9813d640cdc69c87f122c607b67c97e36b39615c379a46c603f19",
+      "bytes": 2592
+    },
+    {
+      "path": "scripts/tests/test_main_cli.py",
+      "sha256": "9fa27213601392bf7421cc58a8bd88b0078914ca903ab0acb5ef0d8667cbe9ab",
+      "bytes": 4768
+    },
+    {
+      "path": "scripts/tests/test_packaged_deps.py",
+      "sha256": "90184f9db383c3f025ec381ee1b323694ce2340a263c00ee90c3b1bf66864104",
+      "bytes": 4387
+    },
+    {
+      "path": "scripts/tests/test_price_bar_gaps.py",
+      "sha256": "20273c36aae6fa444385b83e033e03f2ed99ad83f39b9ba5f4ffa5a5e5cf122c",
+      "bytes": 1910
+    },
+    {
+      "path": "scripts/tests/test_report_generator.py",
+      "sha256": "99a6e1f1b5690909be66dcaa4175e9aa197e5cfe0caae3cae2c4b1e312324778",
+      "bytes": 11902
+    },
+    {
+      "path": "scripts/tests/test_scorer.py",
+      "sha256": "372a34fc9f41b10da44dc85677e8f1cfc6da21cf8f5a98635820f5437d919e37",
+      "bytes": 23759
+    },
+    {
+      "path": "scripts/tests/test_sector_rotation.py",
+      "sha256": "9e2274da83fcfd13b0e0abc1fec4c54491202351866c7d53dd7c361e0f2d742d",
+      "bytes": 3326
+    },
+    {
+      "path": "scripts/tests/test_size_factor.py",
+      "sha256": "c8860cb87511363074b69273ac2b20f2849cbf647d3a15569a8e708aa462c5b8",
+      "bytes": 2262
+    },
+    {
+      "path": "scripts/tests/test_utils.py",
+      "sha256": "e2fb9f736e19fa770b4723e1bb25c648ad45612ae2d633da20b0b45524e04b05",
+      "bytes": 8351
+    },
+    {
+      "path": "scripts/tests/test_yield_curve.py",
+      "sha256": "ae0a913a0cfb7513c73385a434e00344818bd0430f0ce096ce430a06e572f641",
+      "bytes": 13056
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "macro_regime_YYYY-MM-DD_HHMMSS.json",
+    "macro_regime_YYYY-MM-DD_HHMMSS.md"
+  ]
+}

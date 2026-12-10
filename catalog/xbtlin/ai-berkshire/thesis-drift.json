@@ -1,0 +1,22 @@
+{
+  "id": "xbtlin/ai-berkshire/thesis-drift",
+  "name": "thesis-drift",
+  "path": "skills/xbtlin/ai-berkshire/thesis-drift",
+  "digest": "sha256:e96bd81188ee738f46feb8884290a489232842669056a3dbe97c274ecc4e5f62",
+  "bytes": 10735,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "28363374d4b03714bdc9f6b44a9aef0ebf6db0c45562f7d02a939249cf722a79",
+      "bytes": 10735
+    }
+  ],
+  "closure": [
+    "tools"
+  ],
+  "upstreamUnresolved": [
+    "skills/thesis-drift.md",
+    "AGENTS.md",
+    "reports/"
+  ]
+}

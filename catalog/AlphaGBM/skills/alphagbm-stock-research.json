@@ -1,0 +1,51 @@
+{
+  "id": "AlphaGBM/skills/alphagbm-stock-research",
+  "name": "alphagbm-stock-research",
+  "path": "skills/AlphaGBM/skills/core/alphagbm-stock-research",
+  "digest": "sha256:a2df2d0e22b6abf32584e3c66dc77462d9ec54ec08b98c5a91050b3f71293e90",
+  "bytes": 77516,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "250321ab237f219acf1435d20d92cb8e8638ae371a6ad5fb6d2bc800900176f7",
+      "bytes": 8668
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "910bcca5471cec30b34695180a09d68f1445c1d943fa900e95d68f2e2c85196c",
+      "bytes": 270
+    },
+    {
+      "path": "assets/stock-split-basis.json",
+      "sha256": "57717f3ec7c389dd5e56570a8a536e120c50b91d9d568bc307bf8e53940089f7",
+      "bytes": 2850
+    },
+    {
+      "path": "references/access.md",
+      "sha256": "82b808c359c670edca09dccf1281e56c5164dedce2bc4ea2b20adb2dbd47d5cf",
+      "bytes": 2461
+    },
+    {
+      "path": "references/investment-review.md",
+      "sha256": "84cdf0197c50f159af847d09cda23fd13355bb271211c73ff0734562127a05b9",
+      "bytes": 3620
+    },
+    {
+      "path": "scripts/demo.py",
+      "sha256": "268e8996079c52ff9b66d06a220da56257fe227e3d9f0e5b2711aae12305a3e0",
+      "bytes": 4229
+    },
+    {
+      "path": "scripts/review_engine.py",
+      "sha256": "9a2d167ca5ef7e6e284091c36701ce75ff8bc429228daa2ba1910dc1f9f9c062",
+      "bytes": 16028
+    },
+    {
+      "path": "scripts/run.py",
+      "sha256": "9e01df32d7fbc632bf16673fd7fb029d2e2c9a950a91045e271d92207de1d24a",
+      "bytes": 39390
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

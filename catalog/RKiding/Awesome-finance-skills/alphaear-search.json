@@ -1,0 +1,76 @@
+{
+  "id": "RKiding/Awesome-finance-skills/alphaear-search",
+  "name": "alphaear-search",
+  "path": "skills/RKiding/Awesome-finance-skills/alphaear-search",
+  "digest": "sha256:17a657fb65369eab31e91b6fce3727bcf476033fa2bf3d77d40b39bd96be6f78",
+  "bytes": 63362,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "979d1d6887d8847e1ae1cf1ecb999e99cdde2a8185a57a4f970c9260707e15b6",
+      "bytes": 1178
+    },
+    {
+      "path": "references/PROMPTS.md",
+      "sha256": "5d9b19b7c0255878e94df7c431fd19fce4d064ba7b025b32ac7c5d3546048199",
+      "bytes": 679
+    },
+    {
+      "path": "scripts/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/content_extractor.py",
+      "sha256": "4a363c22dd62440a8bd25c9793008d5d7c37148a641933b223fd21ba13462a6e",
+      "bytes": 4858
+    },
+    {
+      "path": "scripts/database_manager.py",
+      "sha256": "24cae76958a23de206843b1d4abfde9f53560eca4cd789653083b144c31efeff",
+      "bytes": 5930
+    },
+    {
+      "path": "scripts/hybrid_search.py",
+      "sha256": "b2771655e6d54e526586b2c0bc2d12e6e332e452832d23382d012892116998a6",
+      "bytes": 8207
+    },
+    {
+      "path": "scripts/llm/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/llm/capability.py",
+      "sha256": "2d95da4db1d0b824e1f28a732a55967905a60fc825c4e8ffed855ce898c5edc0",
+      "bytes": 2858
+    },
+    {
+      "path": "scripts/llm/factory.py",
+      "sha256": "85065ea8a843075f86a2532d455e64dca2207b657b758196d89cff9fad9e67b0",
+      "bytes": 3717
+    },
+    {
+      "path": "scripts/llm/router.py",
+      "sha256": "02131e6c310766dce628858129eb5953cc0f325263a1b9a694ca29e685819d4c",
+      "bytes": 2865
+    },
+    {
+      "path": "scripts/search_tools.py",
+      "sha256": "b29907d616ee9f77dbb5cf75f9c7f24c5f31e73e2caed38edf9de170ef0fff9e",
+      "bytes": 22110
+    },
+    {
+      "path": "scripts/sentiment_tools.py",
+      "sha256": "2a4221712b70b2034b1da71b9b711519a4e70a67d5fe5899ee7e0081ae1b2977",
+      "bytes": 10099
+    },
+    {
+      "path": "tests/test_search.py",
+      "sha256": "2e657871f6471ab277e06abfded4ac4ec36fa1facd6b4eb2819b4da5d97c8a10",
+      "bytes": 861
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

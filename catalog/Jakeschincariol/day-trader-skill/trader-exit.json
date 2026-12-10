@@ -1,0 +1,28 @@
+{
+  "id": "Jakeschincariol/day-trader-skill/trader-exit",
+  "name": "trader-exit",
+  "path": "skills/Jakeschincariol/day-trader-skill/trader-exit",
+  "digest": "sha256:9abe9bb672405dd95887ce4ba3a103e8029f063cb05c4e687eb289a03bda5508",
+  "bytes": 38094,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "4bccdfff09c8414eee3a486e239bff9602b219d8439e9b0f8bce4743a5999841",
+      "bytes": 6987
+    },
+    {
+      "path": "exit.py",
+      "sha256": "8183a2cc5c71cecef33d7ae6a401416a5d042aeb7d130a1f8d5e8a51642447fc",
+      "bytes": 31107
+    }
+  ],
+  "closure": [
+    "tests/fixtures/trader-scanner"
+  ],
+  "upstreamUnresolved": [
+    "trader/entry.json",
+    "trader/config.json",
+    "trader/plan.json",
+    "1.5R"
+  ]
+}

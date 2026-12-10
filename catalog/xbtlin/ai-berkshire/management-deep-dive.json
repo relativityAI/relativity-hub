@@ -1,0 +1,22 @@
+{
+  "id": "xbtlin/ai-berkshire/management-deep-dive",
+  "name": "management-deep-dive",
+  "path": "skills/xbtlin/ai-berkshire/management-deep-dive",
+  "digest": "sha256:13acfa1913896cdb1103ebf0458476ca8dceb4f2e9802fb6e0e7b877957dc066",
+  "bytes": 11697,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "77cd31f1fa8184ca8a0eb6b3573d9107d7cede0a9a78ba4dcb4dda4063024787",
+      "bytes": 11697
+    }
+  ],
+  "closure": [
+    "tools"
+  ],
+  "upstreamUnresolved": [
+    "skills/management-deep-dive.md",
+    "AGENTS.md",
+    "reports/美团-management-20260409.md"
+  ]
+}

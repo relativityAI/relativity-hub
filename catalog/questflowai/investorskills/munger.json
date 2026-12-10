@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/munger",
+  "name": "munger",
+  "path": "skills/questflowai/investorskills/munger",
+  "digest": "sha256:555082ae62a3f21495a7ec024c83d3ceb7c4cb036b6aa74e09430ccb44056047",
+  "bytes": 10632,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "df3e7ff3bae7d4891dca0cb4ba9f29c06458ed2b94de3b7f6e4ec20885d3e5c7",
+      "bytes": 2469
+    },
+    {
+      "path": "invest.md",
+      "sha256": "177b7eebfa40efb30ad86d94ac0d3727b00a2c006521c8a876d5baeed13cdccd",
+      "bytes": 8163
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

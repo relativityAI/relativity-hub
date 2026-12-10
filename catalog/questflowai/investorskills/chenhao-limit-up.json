@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/chenhao-limit-up",
+  "name": "chenhao-limit-up",
+  "path": "skills/questflowai/investorskills/chenhao-limit-up",
+  "digest": "sha256:62843bf0276677d3c688093e39fd24762214093a95a1421f867dfad9712b587e",
+  "bytes": 7629,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "775095f484f148f4dc7560f038be3b10f36524604e966a5886a0af0d87686b82",
+      "bytes": 1864
+    },
+    {
+      "path": "invest.md",
+      "sha256": "51a04c14bcc4ac43ae522ddb8d7a4c6a012aceb3bfe2218432c82cfe3aa3e6c9",
+      "bytes": 5765
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

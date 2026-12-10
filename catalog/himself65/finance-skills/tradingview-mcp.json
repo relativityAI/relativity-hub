@@ -1,0 +1,29 @@
+{
+  "id": "himself65/finance-skills/tradingview-mcp",
+  "name": "tradingview-mcp",
+  "path": "skills/himself65/finance-skills/data-providers/skills/tradingview-mcp",
+  "digest": "sha256:23e5912c3bd04047733145b9b103f1af2259f3c129d3b1ac378bf4aaf17f610d",
+  "bytes": 11895,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "3edfe4f73076a982a2333287414720b6704a8a3507d4ddce43b53905d3de2853",
+      "bytes": 2089
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "157deb5e7199f7c9930a15bd8800c978f7a24dab9ab72ea9375376423b9f206f",
+      "bytes": 9806
+    }
+  ],
+  "closure": [
+    "opencli-plugins/tradingview",
+    "opencli-plugins/hyperliquid"
+  ],
+  "upstreamUnresolved": [
+    "mcp.json",
+    ".mcp.json",
+    "THYAO.IS",
+    ".CA"
+  ]
+}

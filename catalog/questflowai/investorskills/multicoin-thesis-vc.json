@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/multicoin-thesis-vc",
+  "name": "multicoin-thesis-vc",
+  "path": "skills/questflowai/investorskills/multicoin-thesis-vc",
+  "digest": "sha256:286880de9b515c6732998885d1e18e7846ed55e9daeef551ce0a06e2b8102f95",
+  "bytes": 7459,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "a5bdd2f05d6cf1eca3a9f38295073a444682e70db7f4951515e755b9a1850475",
+      "bytes": 1772
+    },
+    {
+      "path": "invest.md",
+      "sha256": "b3b235b7d62d249bf15cc72497eea47b2abe3b8cbc855ec235fbda299bd847cf",
+      "bytes": 5687
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

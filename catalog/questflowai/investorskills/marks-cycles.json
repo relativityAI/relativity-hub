@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/marks-cycles",
+  "name": "marks-cycles",
+  "path": "skills/questflowai/investorskills/marks-cycles",
+  "digest": "sha256:b12ff18ba68d75c06091123fcdd5ed2bc2628269775f6ad3568f1a0afb0ee4bd",
+  "bytes": 11532,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "fe75cc9df0e26fc974ebe34b08a4796dcce85f24f6232f84f2fcbbca3b0e2dca",
+      "bytes": 2470
+    },
+    {
+      "path": "invest.md",
+      "sha256": "31355f57e74e4ec83eeabb3ff55ed969990b7a0b0cbb22a64b400412bc11d79b",
+      "bytes": 9062
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

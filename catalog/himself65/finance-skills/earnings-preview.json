@@ -1,0 +1,29 @@
+{
+  "id": "himself65/finance-skills/earnings-preview",
+  "name": "earnings-preview",
+  "path": "skills/himself65/finance-skills/market-analysis/skills/earnings-preview",
+  "digest": "sha256:f44db4d4e98a22209f2e76bd871adc2e759278cc3ca4a1232d05af51d80755af",
+  "bytes": 12000,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "0e3e1435e6a71d8930d78ece790faf300fab60cff2a04b209f80846d43c7722a",
+      "bytes": 1142
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "d8776e32aab42ef689d36a0deac3915c526465b31e7e577a54a703be8ff586e8",
+      "bytes": 6063
+    },
+    {
+      "path": "references/api_reference.md",
+      "sha256": "9a5feb45fec2580f530ded1e542aa1fcad5f0bd824c3fd9768babc5c35f9df71",
+      "bytes": 4795
+    }
+  ],
+  "closure": [
+    "opencli-plugins/tradingview",
+    "opencli-plugins/hyperliquid"
+  ],
+  "upstreamUnresolved": []
+}

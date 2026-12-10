@@ -1,0 +1,119 @@
+{
+  "id": "tradermonty/claude-trading-skills/stockbee-setup-fluency-trainer",
+  "name": "stockbee-setup-fluency-trainer",
+  "path": "skills/tradermonty/claude-trading-skills/stockbee-setup-fluency-trainer",
+  "digest": "sha256:49792849d8799a6eb21d5c3f7ab336eff0b4efedc4e8de351c25f9b50a98d517",
+  "bytes": 314948,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "b87edfe418555f01d2cf569e39162fe86755af9c936c87983d7f0bae82e39af2",
+      "bytes": 8851
+    },
+    {
+      "path": "references/decision_replay.md",
+      "sha256": "6857f17ff4b84a440e4e31e0f06f1f041fbbbbc96fdb0d69ef0bba25881a3a99",
+      "bytes": 18113
+    },
+    {
+      "path": "references/model_book_schema.md",
+      "sha256": "c2e292a2664db26a0d7dbe653cae7607475662bc6403c5dc097afa0246049a2d",
+      "bytes": 2518
+    },
+    {
+      "path": "references/outcome_tags.md",
+      "sha256": "da87fb35792c1ec2df11c764bc19d80a828930d2f07835f826e37f9612f2797a",
+      "bytes": 1669
+    },
+    {
+      "path": "references/review_workflow.md",
+      "sha256": "ac66c8655bc1cc6c2d6980a008073d511919a1a3f8ce3c976bd3f585fa823de2",
+      "bytes": 2332
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "18b5cfdab437ba11fe037dff1efa4e25c2df2c991e2d07c3490b216ef8bb7b7c",
+      "bytes": 128
+    },
+    {
+      "path": "scripts/build_model_book.py",
+      "sha256": "dc8ac37308eda57acb532f6ef739cfd840d85bd5f358d5a109bdeb8dc268a436",
+      "bytes": 40018
+    },
+    {
+      "path": "scripts/decision_replay.py",
+      "sha256": "b74e28450141aa00ed1e40c94264e0dd011427ed93bd8b309fade909d41cb7ac",
+      "bytes": 59486
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "70fe350bc16b54a54f9522f44e14b8dbe341fb864be93cbd2a2d65010549d7a8",
+      "bytes": 23083
+    },
+    {
+      "path": "scripts/tests/fixtures/decision_replay/decisions_full.json",
+      "sha256": "7a21b1ee92b2c05e790e20f913fa4a5fff77a3a62ffedac7b12bb99e8877f346",
+      "bytes": 485
+    },
+    {
+      "path": "scripts/tests/fixtures/decision_replay/decisions_quadrants.json",
+      "sha256": "d3ac625eddc0e64c930c58b3fd027f9865d7d1c3d8af0f7960ffc62122ed9afb",
+      "bytes": 393
+    },
+    {
+      "path": "scripts/tests/fixtures/decision_replay/prices_bear.json",
+      "sha256": "de916ad18dfa5cc08b47eac60ed88e7898f23b02c82288fcf930924c0b5b53e6",
+      "bytes": 6586
+    },
+    {
+      "path": "scripts/tests/fixtures/decision_replay/prices_bull.json",
+      "sha256": "8b65afbd74856f4305b53d5d68eea3e90a7e56bb433b6f535273d481cb61346d",
+      "bytes": 6656
+    },
+    {
+      "path": "scripts/tests/fixtures/decision_replay/prices_mixed.json",
+      "sha256": "413779cca3700454d91e5fca8fbbe5694acd9752022911a5c191ef0334ae75eb",
+      "bytes": 6642
+    },
+    {
+      "path": "scripts/tests/fixtures/decision_replay/vcp_report_fictional.json",
+      "sha256": "686fedaff655f6ba64850755fb144df6e8f55d19ba69e382af52d6814effb491",
+      "bytes": 10161
+    },
+    {
+      "path": "scripts/tests/test_build_model_book.py",
+      "sha256": "c1e26eebcafc636df47d905d454a4b6d3ec21d40a24915a2e7931123be994af9",
+      "bytes": 6864
+    },
+    {
+      "path": "scripts/tests/test_build_model_book_coverage.py",
+      "sha256": "4a51f753a8663e3090c19b2154eee49bdb650e1c2283e067dbab08ac50f17ea1",
+      "bytes": 44833
+    },
+    {
+      "path": "scripts/tests/test_decision_replay.py",
+      "sha256": "e15a526a963141272c543c124c8b0fb46166e8ea57097b8af882d0752dd20a82",
+      "bytes": 75058
+    },
+    {
+      "path": "scripts/tests/test_missing_dependency_exit.py",
+      "sha256": "3c5e3089f5b85e6522077fd2c2070c57125b1d510a33152f23a9ca7b6835f6da",
+      "bytes": 1072
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "state/stockbee/model_book.jsonl",
+    "decision_replay.py",
+    "answers.json",
+    "outcomes.3d",
+    "outcomes.5d",
+    "stockbee_setup_fluency_ingest_YYYY-MM-DD_HHMMSS.json/md",
+    "stockbee_setup_fluency_update_YYYY-MM-DD_HHMMSS.json/md",
+    "stockbee_setup_fluency_summary_YYYY-MM-DD_HHMMSS.json/md",
+    "state/decision_replay/",
+    "stockbee_setup_fluency_replay_reveal_YYYY-MM-DD_HHMMSS.json/md"
+  ]
+}

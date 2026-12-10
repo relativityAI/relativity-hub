@@ -1,0 +1,34 @@
+{
+  "id": "himself65/finance-skills/twitter-reader",
+  "name": "twitter-reader",
+  "path": "skills/himself65/finance-skills/social-readers/skills/twitter-reader",
+  "digest": "sha256:1f84859eb261203a5d7db6f8b249fb446fbf1ac1e5f4e8bc9f669930a136c1d2",
+  "bytes": 23011,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "b53660aafc210e056d40ed0b29beff2a1cae0aad662978fe42d8e24bd166abe8",
+      "bytes": 2336
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "6a5285541131cf98fcfaa20abbaca30753d4756280ba9343bf69293e3cbe6505",
+      "bytes": 7747
+    },
+    {
+      "path": "references/commands.md",
+      "sha256": "308b9668aba33dad252e532e3f8798217ee0604e89f38d21520d7b704b617a9e",
+      "bytes": 8629
+    },
+    {
+      "path": "references/schema.md",
+      "sha256": "0909edbf7f65688519c1ba6adf10e97334092b3f5e78be7076a7b0631a7e61a5",
+      "bytes": 4299
+    }
+  ],
+  "closure": [
+    "opencli-plugins/tradingview",
+    "opencli-plugins/hyperliquid"
+  ],
+  "upstreamUnresolved": []
+}

@@ -1,0 +1,21 @@
+{
+  "id": "xbtlin/ai-berkshire/investment-checklist",
+  "name": "investment-checklist",
+  "path": "skills/xbtlin/ai-berkshire/investment-checklist",
+  "digest": "sha256:047e5b3237c6895e06adb3b58644f34f30422e0c049f7110e74b9d6a55435cd6",
+  "bytes": 11092,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "109f9df7f7264571f597bda5da7f26ddafaec34f364138476bc1e229ffd56a0b",
+      "bytes": 11092
+    }
+  ],
+  "closure": [
+    "tools"
+  ],
+  "upstreamUnresolved": [
+    "skills/investment-checklist.md",
+    "AGENTS.md"
+  ]
+}

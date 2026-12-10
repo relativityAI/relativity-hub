@@ -1,0 +1,56 @@
+{
+  "id": "tradermonty/claude-trading-skills/exit-manager",
+  "name": "exit-manager",
+  "path": "skills/tradermonty/claude-trading-skills/exit-manager",
+  "digest": "sha256:3c616e8bade2eb4b1866c20e09ee3fc36564433bb3ef9b5c13a3382675e79cc1",
+  "bytes": 27613,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "72a02313b142b275ab985daf1a0c866cc17208aeb4171edabc51bca3aa9d1a9f",
+      "bytes": 6093
+    },
+    {
+      "path": "references/exit_rules.md",
+      "sha256": "be55ed37f801701672e08422bac448f08f5e7563b5c863cadc0cb38f503528f6",
+      "bytes": 1878
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "ae668dd0cea2724470a42fc130eff1d73977ed2a36c6dfddbb7a2faf83250537",
+      "bytes": 14
+    },
+    {
+      "path": "scripts/exit_manager.py",
+      "sha256": "a01a67140b90523be58e5053ba103d8f350a8c66b7739230f798b18852a11926",
+      "bytes": 9138
+    },
+    {
+      "path": "scripts/tests/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/tests/test_decision_contract.py",
+      "sha256": "f472056346026e3dab87e1a9d7f503f70f20b574f5902c66b3c7b2b5037714a4",
+      "bytes": 3889
+    },
+    {
+      "path": "scripts/tests/test_exit_manager.py",
+      "sha256": "a9c52dd5015e1612988a8a18dff61908191295caa4db8bfc7034c27d81ddb42f",
+      "bytes": 2518
+    },
+    {
+      "path": "scripts/tests/test_input_validation.py",
+      "sha256": "4cacea0bc9bb6e13c6e9577e2adde75e54361eb0980b279373e71080b07360fa",
+      "bytes": 4083
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "positions_state.json",
+    "0.02"
+  ]
+}

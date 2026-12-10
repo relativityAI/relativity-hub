@@ -1,0 +1,178 @@
+{
+  "id": "tradermonty/claude-trading-skills/exposure-coach",
+  "name": "exposure-coach",
+  "path": "skills/tradermonty/claude-trading-skills/exposure-coach",
+  "digest": "sha256:530b26b44b562233899e6c3b2704dcfc79058b3b36639550ae5528e8cb356536",
+  "bytes": 248584,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "4ed84e8432944d94aa82ae68d405666449f6df485b0f08ce0b9ae8f33e584a76",
+      "bytes": 13135
+    },
+    {
+      "path": "references/exposure_framework.md",
+      "sha256": "3db41dfbbc3e6117c5390b0f00a42fdde84d0ae388869c04643272ab1b74264d",
+      "bytes": 15045
+    },
+    {
+      "path": "references/regime_exposure_map.md",
+      "sha256": "7d177e2ebb66592bb2e0c1f2b0d1456e970f88c64dafd5231d2c6869d18d76a7",
+      "bytes": 5092
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "73634381ea0c101acafd6fe5bcea1a7a111af65b6c0cab4ad8a998476db095ec",
+      "bytes": 70
+    },
+    {
+      "path": "scripts/calculate_exposure.py",
+      "sha256": "77dfbe2edfce38086046b5eba06bcab5c44c6620f7de68f257a1ec9d968a8f07",
+      "bytes": 43223
+    },
+    {
+      "path": "scripts/evaluation_coverage.py",
+      "sha256": "2a0b1bcefa5068d4343bc05a1108b36156a24743e80ee6eff7356582e6db9ac2",
+      "bytes": 2826
+    },
+    {
+      "path": "scripts/provenance_contract.py",
+      "sha256": "613c6c6bc5b61b488b9b7521099496dc577c42bd84b98e651188e350810f0c72",
+      "bytes": 7607
+    },
+    {
+      "path": "scripts/sector_contract.py",
+      "sha256": "ef138fe3e6911abb97285cf35f186eda125daf53f6e50edbeaa11d19fdb45310",
+      "bytes": 12524
+    },
+    {
+      "path": "scripts/tests/build_ftd_fixtures.py",
+      "sha256": "1739b0005998c31cfaca62155e5f5c79f4e1e2c0ff1486759f66c74528a4d860",
+      "bytes": 5527
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "4143d7859e94b39a09e8c506d412922427fd3685ed78638cd0d5f11b4a295852",
+      "bytes": 263
+    },
+    {
+      "path": "scripts/tests/fixtures/ftd_real_shape/correction_rally_attempt_day3.json",
+      "sha256": "c2eeb78802be9a4fff45592c5edf7f6abe642b50946e2140ef88262e9e8272bc",
+      "bytes": 4324
+    },
+    {
+      "path": "scripts/tests/fixtures/ftd_real_shape/correction_rally_failed.json",
+      "sha256": "1187a26aa6059d0ed1b8e58b04daf9ad585bcad84394a984785dfe872fdc4c8c",
+      "bytes": 4511
+    },
+    {
+      "path": "scripts/tests/fixtures/ftd_real_shape/ftd_confirmed_age_16.json",
+      "sha256": "4f4ebc9ca59a2c2d8c0ba29be70e8a4e993e136cce34211f206112d7bbe1fb98",
+      "bytes": 6279
+    },
+    {
+      "path": "scripts/tests/fixtures/ftd_real_shape/ftd_confirmed_age_6.json",
+      "sha256": "a88514912c794b86905b465e472e10a2b0fffed95a699f6b645f18b6894b50ab",
+      "bytes": 6274
+    },
+    {
+      "path": "scripts/tests/fixtures/ftd_real_shape/ftd_confirmed_fresh.json",
+      "sha256": "293ecb7ac20298492eeaba5b6dfe055b98c103a89a69be5a48af8d888eb4fb8b",
+      "bytes": 6266
+    },
+    {
+      "path": "scripts/tests/fixtures/ftd_real_shape/uptrend_resumed.json",
+      "sha256": "8ecf6cf2795e29611cf8ef3a06d2fb16796fe0f54012024329a3807aac49ec51",
+      "bytes": 4709
+    },
+    {
+      "path": "scripts/tests/fixtures/ftd_real_shape/uptrend_under_pressure.json",
+      "sha256": "7e7d4fc329497297b8faf01eb1054afbc674db38a739e88119ef69e0385a0fe5",
+      "bytes": 7612
+    },
+    {
+      "path": "scripts/tests/fixtures/legacy_baseline/breadth.json",
+      "sha256": "200b0e9fadafc9935058ff37027945c6c5dc993b2da278598787540082740e9c",
+      "bytes": 24
+    },
+    {
+      "path": "scripts/tests/fixtures/legacy_baseline/expected_outputs.json",
+      "sha256": "cacbe93e8eeef07aa5835c24b6c9ee3cac72a705ec494b190d5edcf0be96f7b0",
+      "bytes": 4410
+    },
+    {
+      "path": "scripts/tests/fixtures/legacy_baseline/ftd_legacy.json",
+      "sha256": "4c1fab697f5a6d8d7fdbd1f4db9de92d4ca6f34845a235dd133db71ddc13d57e",
+      "bytes": 39
+    },
+    {
+      "path": "scripts/tests/fixtures/legacy_baseline/ftd_null_status.json",
+      "sha256": "beaac02aa9e62b90b2b324155afee807ca2fea7d9b01a48df428b43d6f79ec6a",
+      "bytes": 165
+    },
+    {
+      "path": "scripts/tests/fixtures/legacy_baseline/regime.json",
+      "sha256": "d7360857d579c4096b1337edd77321e1a00c48e7572f132cae01d5014566e480",
+      "bytes": 153
+    },
+    {
+      "path": "scripts/tests/fixtures/legacy_baseline/top_risk.json",
+      "sha256": "e4a952f1294744e16058f2ab5ea2533b308a37c422241d15fa38fbe805416f89",
+      "bytes": 39
+    },
+    {
+      "path": "scripts/tests/fixtures/sector_rotation_2026-11-21.json",
+      "sha256": "e621395e7bd26ccdfe7ffe990a9df3c9d8c7b49cb48250efea7e04f9cef6289d",
+      "bytes": 4424
+    },
+    {
+      "path": "scripts/tests/test_calculate_exposure.py",
+      "sha256": "aace2668b6b05ed42373283337605a15a771af7d31f8e97ac53e97653c64d3f7",
+      "bytes": 29561
+    },
+    {
+      "path": "scripts/tests/test_evaluation_coverage.py",
+      "sha256": "e345ea41201f50bbfce8bb3c1a866a59602f0c92618b6d6d91c55cddd285e987",
+      "bytes": 1590
+    },
+    {
+      "path": "scripts/tests/test_market_status_overlay.py",
+      "sha256": "b93e5cbfaa217ea02d74624c40904fe3657dbe8b09b14fd531c44cefb0d039ce",
+      "bytes": 17094
+    },
+    {
+      "path": "scripts/tests/test_market_top_unavailable.py",
+      "sha256": "474c902245154d869e90f1b31345e48b266e2c7af6a5bf3fa189fba39b16dca4",
+      "bytes": 721
+    },
+    {
+      "path": "scripts/tests/test_provenance_contract.py",
+      "sha256": "1b1d941e6febfbd3f6f1956cd5cfd3abf5bb9e1b2dbca88981b69fe517de0ccd",
+      "bytes": 6077
+    },
+    {
+      "path": "scripts/tests/test_sector_contract.py",
+      "sha256": "cb68abe3502b62925bc59540c08019d5e2c6ab6395fe858f5e35f8982c38f68e",
+      "bytes": 20900
+    },
+    {
+      "path": "scripts/tests/test_sector_freshness_gate.py",
+      "sha256": "132b59dd0990982dd666ded9b93b9fae722bac7dda70c5e6e14899c10ada70d6",
+      "bytes": 10385
+    },
+    {
+      "path": "scripts/tests/test_theme_contract.py",
+      "sha256": "814f85ab20126781ed6a948a9b822ed613bd9376c80cb83e4d04b55d7f0faeb5",
+      "bytes": 7715
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "themes.all",
+    "groups.score",
+    "meta.freshness.date",
+    "reports/"
+  ]
+}

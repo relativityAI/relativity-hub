@@ -1,0 +1,59 @@
+name: sync
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["sources.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # Engine: clone changed sources → mirror → verify → hash → index → README
+      - name: Sync from upstream
+        run: node scripts/sync.mjs
+
+      # Gate — frontmatter, safety, digests, README↔index drift
+      - name: Validate
+        run: node scripts/validate.mjs
+
+      - name: Commit if changed
+        run: |
+          if [ -f .sync-commit-msg ]; then
+            git add index.json catalog sources skills .claude-plugin README.md
+            git commit -F .sync-commit-msg
+            git push
+          else
+            echo "No changes — nothing to commit"
+          fi
+
+      # Per-skill tarballs → GitHub Release (assets never enter git history)
+      - name: Package skill tarballs
+        run: node scripts/package.mjs
+
+      - name: Upload release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="sync-$(date -u +%Y%m%d)"
+          gh release create "$TAG" .release-staging/* \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "$TAG" \
+            --notes "Automated skill sync — one \`.tar.gz\` per skill (skill dir + closure) plus SHA256SUMS." \
+            || gh release upload "$TAG" .release-staging/* --repo "$GITHUB_REPOSITORY" --clobber

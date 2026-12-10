@@ -1,0 +1,289 @@
+{
+  "id": "tradermonty/claude-trading-skills/vcp-screener",
+  "name": "vcp-screener",
+  "path": "skills/tradermonty/claude-trading-skills/vcp-screener",
+  "digest": "sha256:89642de9cdd3d2aa71c68fbc41d45be3a56d333ca667c82288b1daa4aea92221",
+  "bytes": 612154,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "7ff49f5af52c1b1054d7d22ed9ac726573f36ad29937e20eb8effe68b505c28c",
+      "bytes": 17593
+    },
+    {
+      "path": "references/fmp_api_endpoints.md",
+      "sha256": "c3ac06fbc3c226264b3762fb07b555fb0bae244cad2988b0d98f2ac67f792bda",
+      "bytes": 1829
+    },
+    {
+      "path": "references/minervini_2021_usic_entries.csv",
+      "sha256": "5eef525f231bbaad9d3193e2e70b9511114bb0ec99a1297ce2d9325c900d8dd2",
+      "bytes": 890
+    },
+    {
+      "path": "references/minervini_setup_taxonomy.md",
+      "sha256": "56d88979f1019929c1ce1bc44a2d04111c139f7105903c48ce85f8438617c71f",
+      "bytes": 4490
+    },
+    {
+      "path": "references/scoring_system.md",
+      "sha256": "520b10246497e2ff8b66df4ecdbe9bb3ee39561805de0023966d737c5497cd8c",
+      "bytes": 9953
+    },
+    {
+      "path": "references/vcp_methodology.md",
+      "sha256": "9e69a318bca62719033103ba0e7b244d43f64e6c7728e745e4c45f9d580bb19b",
+      "bytes": 4735
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "18b5cfdab437ba11fe037dff1efa4e25c2df2c991e2d07c3490b216ef8bb7b7c",
+      "bytes": 128
+    },
+    {
+      "path": "scripts/_fmp_compat.py",
+      "sha256": "c549cf54f9a620577b01af2707aa5832543586616c975cf08265966a677f5b67",
+      "bytes": 5935
+    },
+    {
+      "path": "scripts/_price_bars.py",
+      "sha256": "311bab8b5067edd93e4e396a06802e33a2ce593f4e5afd6e391e727695d3c46e",
+      "bytes": 3577
+    },
+    {
+      "path": "scripts/calculators/__init__.py",
+      "sha256": "914199c5f9dbd3b0585a265bed2ed803a581792672ec10cc0b224b6381fee9f8",
+      "bytes": 27
+    },
+    {
+      "path": "scripts/calculators/breakout_today_calculator.py",
+      "sha256": "c37b1fea8239fb30759207b30cd6856b76542b5532ee283baa0744e8f39095d8",
+      "bytes": 4325
+    },
+    {
+      "path": "scripts/calculators/execution_state.py",
+      "sha256": "111f4b4ee5820dda907c7d22966f85377e0d9fa5bf544734d5a3920c59dd8dad",
+      "bytes": 6645
+    },
+    {
+      "path": "scripts/calculators/forward_outcome.py",
+      "sha256": "cf49d00651ea3eb5be1c30b0de4190bacf5371c0a243cdfac2bb39641f05d065",
+      "bytes": 4607
+    },
+    {
+      "path": "scripts/calculators/pattern_classifier.py",
+      "sha256": "a3e7172fdf5aa64a198c8224f98678b7f53d8ed379ca5ee806b2c88585460b86",
+      "bytes": 3318
+    },
+    {
+      "path": "scripts/calculators/pivot_proximity_calculator.py",
+      "sha256": "6d0beba692fff18db9a862648a757f3c6eddec15da9353176d8abe3020e942cb",
+      "bytes": 4546
+    },
+    {
+      "path": "scripts/calculators/relative_strength_calculator.py",
+      "sha256": "30bd138bc89f168b886dac09704f762376fc0228d3e2c525427bde2d3c970c9f",
+      "bytes": 9434
+    },
+    {
+      "path": "scripts/calculators/setup_candidate_calculator.py",
+      "sha256": "108c98bda265877c92f365f90b078fdc0809108eb9c0094d9095b9b94716fcec",
+      "bytes": 14760
+    },
+    {
+      "path": "scripts/calculators/setup_rank_calculator.py",
+      "sha256": "1b09fa34b8c25adfc4161dbb942c0b06a87956e86775baac1b7a7460c220f4ef",
+      "bytes": 11427
+    },
+    {
+      "path": "scripts/calculators/trend_template_calculator.py",
+      "sha256": "d66c15efbf4c81dc9d995056f1fdcc74a80f23a2b5b3ae5df235ef96f399bddd",
+      "bytes": 10337
+    },
+    {
+      "path": "scripts/calculators/vcp_pattern_calculator.py",
+      "sha256": "03c00a011a5715a3a2411423fcaaa47640abb898337c319f88b5f46c40c27166",
+      "bytes": 23522
+    },
+    {
+      "path": "scripts/calculators/volume_pattern_calculator.py",
+      "sha256": "0da62ce8ccf1899c6e7b3be63508125d4e58526da160731108d701b514c87ef7",
+      "bytes": 10343
+    },
+    {
+      "path": "scripts/coverage_client.py",
+      "sha256": "df130912d1f4f5f0bf4905ac43a8dcfc2a24a237aad6a6ebc43376c31383d0e7",
+      "bytes": 5239
+    },
+    {
+      "path": "scripts/eval_minervini_recall.py",
+      "sha256": "841320caa9f555642a2bacbfe9e26d82cfef3b94c615926fe2f0ab2de9f697a9",
+      "bytes": 10812
+    },
+    {
+      "path": "scripts/evaluation_coverage.py",
+      "sha256": "2a0b1bcefa5068d4343bc05a1108b36156a24743e80ee6eff7356582e6db9ac2",
+      "bytes": 2826
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "c395d04757c5a819f86dd673543aa42eca32101ac5884332767cc63138d5e9a3",
+      "bytes": 25549
+    },
+    {
+      "path": "scripts/historical_report.py",
+      "sha256": "9b347cf6121d42fc6406e571249bf62ffa161da9093d5b05005ebb20cd4d0f23",
+      "bytes": 7443
+    },
+    {
+      "path": "scripts/historical_scanner.py",
+      "sha256": "b45d16ef9fd6e5b4d67ea7d52831a254ee38f143064453d5f94987e9f45525dc",
+      "bytes": 8622
+    },
+    {
+      "path": "scripts/price_bar_utils.py",
+      "sha256": "d7c8c55bdc0ac4e27473ccc4da76dbbc2f4d9133834db862f5ca363206e9f091",
+      "bytes": 804
+    },
+    {
+      "path": "scripts/report_generator.py",
+      "sha256": "981663e57aced43012ed04c1ef7c55c723d2b1e2642313a9fd5b96d8208b0243",
+      "bytes": 23659
+    },
+    {
+      "path": "scripts/scorer.py",
+      "sha256": "fcb555252f83004611fb537752359f2fb61deb3199022a9f47bdb90445fd0854",
+      "bytes": 8655
+    },
+    {
+      "path": "scripts/screen_vcp.py",
+      "sha256": "59fe9d90744e4dee14bb03df606c8275f1f96041d32e5cc252828bf1f05bb9d6",
+      "bytes": 51294
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "54b1bc8053b66aa8276eb0d23d54b59d3b9ce7ff4cfd7bda753dbd33d205fdbf",
+      "bytes": 296
+    },
+    {
+      "path": "scripts/tests/healthy_remaining_reports.json",
+      "sha256": "3ea3ac9eff0d7650db34ded7c7f6b4683f35d902a5dd6b506fdfe2c0f2a22a67",
+      "bytes": 13455
+    },
+    {
+      "path": "scripts/tests/healthy_short_history.json",
+      "sha256": "d2374925ec7fdc30fcb56398ca9ce39aadb839224680010b2cd142fc88b23a4b",
+      "bytes": 18854
+    },
+    {
+      "path": "scripts/tests/test_breakout_today.py",
+      "sha256": "833388013ff331a624ac0b2948f8cabd662a0a6d1f555d47b7b1e88eff9a89a6",
+      "bytes": 6825
+    },
+    {
+      "path": "scripts/tests/test_eval_minervini_recall.py",
+      "sha256": "d11ba4243f4da4b399c623d4e98ff3eb16d0f279a9101e15a00fcee0a9c15235",
+      "bytes": 8659
+    },
+    {
+      "path": "scripts/tests/test_evaluation_coverage.py",
+      "sha256": "7e35cfb0833268bb213743d94c5f1b84019c8802e8155f924ec771cc56550e31",
+      "bytes": 17008
+    },
+    {
+      "path": "scripts/tests/test_fmp_client_historical.py",
+      "sha256": "90438a5ff38798c7b245475b88906db20571f841951f9ecca02e2f9666522386",
+      "bytes": 4989
+    },
+    {
+      "path": "scripts/tests/test_fmp_stable_migration.py",
+      "sha256": "1472dea6b884ef6873cec58251356a6ac90357396eaff48bfe093f8c0d4c7395",
+      "bytes": 2281
+    },
+    {
+      "path": "scripts/tests/test_focus.py",
+      "sha256": "3dff95cc6e2d9d5581f174a25fa671a2540031a7a96bea3c69944709b5858743",
+      "bytes": 6893
+    },
+    {
+      "path": "scripts/tests/test_historical_vcp.py",
+      "sha256": "bfa25dbdb94893922ad2eb12410ad1baf8c0d06b4ec4b05a976e21f07b3c78ea",
+      "bytes": 26315
+    },
+    {
+      "path": "scripts/tests/test_history_problem.py",
+      "sha256": "5428ba29b92219340c13aaa45415c05fec375eecdd4acbe8c9160b2d3514279e",
+      "bytes": 2716
+    },
+    {
+      "path": "scripts/tests/test_plan_gated_message.py",
+      "sha256": "f8f0572807e93c85ca0a27b6e8fe97a02a20cd5072795c6b87f74e55ae845991",
+      "bytes": 2392
+    },
+    {
+      "path": "scripts/tests/test_price_bars_contract.py",
+      "sha256": "37292c0276c804ec8729891dfd55aa88cfb00b9c4dbbfd8420065807370f26da",
+      "bytes": 1461
+    },
+    {
+      "path": "scripts/tests/test_price_gap_review_compatibility.py",
+      "sha256": "e86f7e9b82ebec18229ec47f50d2b7aa2324f24289d2df8db768e2933a4c8262",
+      "bytes": 4792
+    },
+    {
+      "path": "scripts/tests/test_remaining_price_gaps.py",
+      "sha256": "bd8798334a0b90d56e5a96876f11bde51d2ecddbc2610ffff9de0ed419cdd23f",
+      "bytes": 16646
+    },
+    {
+      "path": "scripts/tests/test_setup_candidate_calculator.py",
+      "sha256": "5893f0549d610b429858eed4bb5c6609263c2310b4df1cbeeaabb2832310791d",
+      "bytes": 6045
+    },
+    {
+      "path": "scripts/tests/test_setup_candidate_integration.py",
+      "sha256": "547a3850768eb13c4d347e55b3eb5c7ab77c2789b2e21a749fe1b0c563ff7065",
+      "bytes": 2512
+    },
+    {
+      "path": "scripts/tests/test_setup_rank.py",
+      "sha256": "22ba871e405a7efc9787a2e90249a1fe84e9d35dfd856e97c1ca83132c4b1af5",
+      "bytes": 8544
+    },
+    {
+      "path": "scripts/tests/test_short_base.py",
+      "sha256": "574ffb345655daeb90ab5a5bf34f7215c84481b735f43a0f8cbe0b4cceabb31c",
+      "bytes": 3969
+    },
+    {
+      "path": "scripts/tests/test_us_universe.py",
+      "sha256": "4b793094215d527f89533cda3745a31948d6397f053990e1e4165c3c9ebfb535",
+      "bytes": 12871
+    },
+    {
+      "path": "scripts/tests/test_vcp_price_gaps.py",
+      "sha256": "845c5c41a5aec347c3a95935562c666f1c7d896d71261c55d9f1a0b427e5eceb",
+      "bytes": 4748
+    },
+    {
+      "path": "scripts/tests/test_vcp_screener.py",
+      "sha256": "adb6a6991251d5a465361d531207564e02828518f8fb5fed1cf8f3d24d230bf3",
+      "bytes": 138916
+    },
+    {
+      "path": "scripts/us_universe.py",
+      "sha256": "a5b838900071a3e441e8a7a3834097fcbc2654536f80334c9ab4ff4d6804a965",
+      "bytes": 3643
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "docs/en/getting-started.md#fmp-plans",
+    "stable/company-screener",
+    "docs/dev/provider-contracts.md",
+    "vcp_screener_YYYY-MM-DD_HHMMSS.json",
+    "vcp_screener_YYYY-MM-DD_HHMMSS.md"
+  ]
+}

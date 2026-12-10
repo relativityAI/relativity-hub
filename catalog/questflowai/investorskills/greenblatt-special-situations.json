@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/greenblatt-special-situations",
+  "name": "greenblatt-special-situations",
+  "path": "skills/questflowai/investorskills/greenblatt-special-situations",
+  "digest": "sha256:753ac8d6682d1cffc367ae2046ad235adf72c28da2264a54ae1b2e585ab8b9eb",
+  "bytes": 9367,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "d4e8bb2d9d067a32f6875ec2b019aef288fa5f4ba9fdab494fd120b95c162f67",
+      "bytes": 1679
+    },
+    {
+      "path": "invest.md",
+      "sha256": "a47ee3d78b2b4e97c59d54809cab535a0ad62c12ee3e7a2cff039cd177c676bc",
+      "bytes": 7688
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

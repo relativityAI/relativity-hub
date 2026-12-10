@@ -1,0 +1,121 @@
+{
+  "id": "tradermonty/claude-trading-skills/institutional-flow-tracker",
+  "name": "institutional-flow-tracker",
+  "path": "skills/tradermonty/claude-trading-skills/institutional-flow-tracker",
+  "digest": "sha256:94d5a2a60ac1a8b32b550584e4953268a60ee62b53e6257c30b7b1c4f898cfbf",
+  "bytes": 216526,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "6af77970d5a192a392c156681a8519137cd9198e3e5b14e57760140e054cd8fe",
+      "bytes": 12226
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "ea65dc83635220232f432459503f17f274c97b1fb94d36b73d0d2df4302b7da7",
+      "bytes": 16462
+    },
+    {
+      "path": "references/13f_filings_guide.md",
+      "sha256": "3856a8617f36e564a12075e504abfce8008540915c979bc10cc020702e8dd2c8",
+      "bytes": 12294
+    },
+    {
+      "path": "references/institutional_investor_types.md",
+      "sha256": "65d016c6251bd8be9a4f45ecd39f40f6eed71ed627638a6cca4d9fdf74f1b382",
+      "bytes": 18968
+    },
+    {
+      "path": "references/interpretation_framework.md",
+      "sha256": "17277b1939103df2fcc5865a53dc94fc254a7dfa4a5c50a7c00e926d5fddc473",
+      "bytes": 20957
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "18b5cfdab437ba11fe037dff1efa4e25c2df2c991e2d07c3490b216ef8bb7b7c",
+      "bytes": 128
+    },
+    {
+      "path": "scripts/analyze_single_stock.py",
+      "sha256": "77e2fd48bc8f2072abbdf1bdc8f75aeefbc1b2deeca119911df5c20ac2f1e9e4",
+      "bytes": 22909
+    },
+    {
+      "path": "scripts/data_quality.py",
+      "sha256": "64c572de8422d356917249a78035dae5d0f90d1a48ad2c7cf3586de22516b93a",
+      "bytes": 6723
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "d22dc6af710513cab363b0b199027e497298585e41641075da9e6fe5fdaa477d",
+      "bytes": 23333
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "5cd3f7a2c1d460a867d16b310f947771063d71eed2c909ce677fbc8833bf1923",
+      "bytes": 310
+    },
+    {
+      "path": "scripts/tests/test_cli_outputs.py",
+      "sha256": "be296e10c3630295d370eb01361e544be8f435a1dd3b28f8d2fc50c38ad35d25",
+      "bytes": 9320
+    },
+    {
+      "path": "scripts/tests/test_data_quality_stable.py",
+      "sha256": "4edf95286e991035e00f011ee87d8b1bba605509cdbc823eb4e314d8be59b8f2",
+      "bytes": 3484
+    },
+    {
+      "path": "scripts/tests/test_filters.py",
+      "sha256": "b5223dd054913cb9d2b892414900a924123295dca198d30081df752909e97811",
+      "bytes": 5691
+    },
+    {
+      "path": "scripts/tests/test_fmp_client_transport.py",
+      "sha256": "c2aab75a6020f01658a05099220c470130d44990cf93c66e1fb003fbf6b6efc4",
+      "bytes": 3397
+    },
+    {
+      "path": "scripts/tests/test_single_stock.py",
+      "sha256": "f1b4da788d721da2f1a970a97a02a17bbfbd33efda44aaf63e857b75459e5b4b",
+      "bytes": 8607
+    },
+    {
+      "path": "scripts/tests/test_track_institution_portfolio.py",
+      "sha256": "7889fa1e45189989583d1ddf018f10dab83e8816a7f709a2c3cc8d22a3fcffd9",
+      "bytes": 923
+    },
+    {
+      "path": "scripts/tests/test_tracker_integration.py",
+      "sha256": "010f87d42ab2093829d50c69b3b78e1c78182bf87258f7abf392f13839d1a7c4",
+      "bytes": 11971
+    },
+    {
+      "path": "scripts/tests/test_zero_result_reasons.py",
+      "sha256": "388003b47771ffac8d2d57360c178e3759fe21c792998bc70d328c50cc5f4620",
+      "bytes": 8406
+    },
+    {
+      "path": "scripts/track_institution_portfolio.py",
+      "sha256": "b3276a25d5cf9713130746d101a0d8290cdbdd1a97c212fc496d3054e6f2c213",
+      "bytes": 4083
+    },
+    {
+      "path": "scripts/track_institutional_flow.py",
+      "sha256": "ad5926bec51b8549f82f2a0ef2eaf734e4ada7f531fbc00c99d218877a67e6d0",
+      "bytes": 26334
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "docs/en/getting-started.md#fmp-plans",
+    "track_institution_portfolio.py",
+    "analyze_single_stock.py",
+    "track_institutional_flow.py",
+    "institutional-ownership/symbol-positions-summary",
+    "docs/dev/provider-contracts.md",
+    "extract-analytics/holder"
+  ]
+}

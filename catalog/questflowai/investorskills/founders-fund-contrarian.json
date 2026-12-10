@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/founders-fund-contrarian",
+  "name": "founders-fund-contrarian",
+  "path": "skills/questflowai/investorskills/founders-fund-contrarian",
+  "digest": "sha256:66a8677b80894094fb3a58cfbe13035f314f5a6b6c5ed5cdc3d9ef10e7ee0c5c",
+  "bytes": 8079,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "9c5934dd312b04632572a6d3d6d63c9709dd20cc8ded158c8ab20ebf5c23660d",
+      "bytes": 1993
+    },
+    {
+      "path": "invest.md",
+      "sha256": "7e39dca2598df1a55c5686946f521ab53b5f78857a8cce3a4df0ba8287a26e6d",
+      "bytes": 6086
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

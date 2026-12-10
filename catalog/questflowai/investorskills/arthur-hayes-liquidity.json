@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/arthur-hayes-liquidity",
+  "name": "arthur-hayes-liquidity",
+  "path": "skills/questflowai/investorskills/arthur-hayes-liquidity",
+  "digest": "sha256:dcf01be4a99b93bffb5ba44c91fdff07ea1d968ce16a7fd629c9cdce009b5f7f",
+  "bytes": 7770,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "e5c9f0004d6d631d463d99d97fcb4a644e13ac245ce6457e61cc935739ad0646",
+      "bytes": 1794
+    },
+    {
+      "path": "invest.md",
+      "sha256": "f7bfd3347a33367866431f19b573890dbe2d3a4c12545daadc77347de9eb8ac3",
+      "bytes": 5976
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

@@ -1,0 +1,21 @@
+{
+  "id": "RKiding/Awesome-finance-skills/alphaear-deepear-lite",
+  "name": "alphaear-deepear-lite",
+  "path": "skills/RKiding/Awesome-finance-skills/alphaear-deepear-lite",
+  "digest": "sha256:ec2162d76986eefe75e9c6b41b0b716e5838921329a19734da66993fe20677bf",
+  "bytes": 3738,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "032ce1e42aed57b55c910ff268503ca1125044b11754d1b3e3f2952da72b96f5",
+      "bytes": 1051
+    },
+    {
+      "path": "scripts/deepear_lite.py",
+      "sha256": "2851bee5c13582b5e78b3abc635550810d6d4d09698fe1a04644fdd933a4f851",
+      "bytes": 2687
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

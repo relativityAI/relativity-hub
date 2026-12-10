@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/lynch-growth",
+  "name": "lynch-growth",
+  "path": "skills/questflowai/investorskills/lynch-growth",
+  "digest": "sha256:c425ee4eac845a47d935d77628ad4ac2e62dfd58c692708c9051b7d0ba8965e0",
+  "bytes": 9047,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "83bef3efe0a7ec6bc5ea0cd5a65112a65180b32f5958cd227387b4c6298e7a3b",
+      "bytes": 1741
+    },
+    {
+      "path": "invest.md",
+      "sha256": "d1bd08e7155e10cacfb20dc063c5c9f9c6dc244739f419c351e2b2af69900ce5",
+      "bytes": 7306
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

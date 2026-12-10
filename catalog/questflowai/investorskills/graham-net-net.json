@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/graham-net-net",
+  "name": "graham-net-net",
+  "path": "skills/questflowai/investorskills/graham-net-net",
+  "digest": "sha256:f50823c7b02dd485e5f3c69a34ec9dc2b7dcdf5e5dbc2c59c2b11a03f2acf79d",
+  "bytes": 7808,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "084638ca6135686130333f9ff32ef3f3f7a933578e4a2361543fbc15f3da8eae",
+      "bytes": 1909
+    },
+    {
+      "path": "invest.md",
+      "sha256": "c0b2e28d396ae096dac448d96e5a19570a4eed99ab2d386c517f83a07c132d22",
+      "bytes": 5899
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

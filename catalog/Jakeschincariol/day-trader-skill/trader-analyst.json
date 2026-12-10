@@ -1,0 +1,32 @@
+{
+  "id": "Jakeschincariol/day-trader-skill/trader-analyst",
+  "name": "trader-analyst",
+  "path": "skills/Jakeschincariol/day-trader-skill/trader-analyst",
+  "digest": "sha256:fc8bea8873b921538c278bcef8369eb36d4b4353a0efb868dbd955f4944a4dec",
+  "bytes": 32256,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "884edfcfcfe0c8c3392093e5eb25da5f37a3fed89ec15f8a968e3c782c8eb8d3",
+      "bytes": 5943
+    },
+    {
+      "path": "facts.py",
+      "sha256": "6cd7e24588e7389268cd6af6315768bd9c292032773fe1a7364e07696d7ac6b9",
+      "bytes": 23996
+    },
+    {
+      "path": "metrics.example.json",
+      "sha256": "e7929dd849a072cf444a085f26a7c32aaa99dcf23beac6ef8c81d39335767c7d",
+      "bytes": 2317
+    }
+  ],
+  "closure": [
+    "tests/fixtures/trader-scanner"
+  ],
+  "upstreamUnresolved": [
+    "trader/config.json",
+    "trader/metrics.json",
+    "trader/watchlist.json"
+  ]
+}

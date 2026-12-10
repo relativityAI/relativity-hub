@@ -1,0 +1,84 @@
+{
+  "id": "tradermonty/claude-trading-skills/stockbee-exhaustion-hammer-screener",
+  "name": "stockbee-exhaustion-hammer-screener",
+  "path": "skills/tradermonty/claude-trading-skills/stockbee-exhaustion-hammer-screener",
+  "digest": "sha256:8a18e6486e2d90923c4d58d4820f1a2c4a275f49b719d8c1f9a4bf5bd2568252",
+  "bytes": 173609,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "d85f196994ce53a060510b4b9f3b8cff051cf350ed1778d01dfd25bc5b667384",
+      "bytes": 7459
+    },
+    {
+      "path": "references/exhaustion_hammer_methodology.md",
+      "sha256": "78def088172b454713eeb8998c271a4e551818b9b4077c3c630ff4f614a2a48e",
+      "bytes": 1835
+    },
+    {
+      "path": "references/near_close_operations.md",
+      "sha256": "c86135c9bf0a77e64abf58e8417f99e42ce34ba7358a8c4e583b32c149af9c1e",
+      "bytes": 1519
+    },
+    {
+      "path": "references/scoring_system.md",
+      "sha256": "e063671c57425a6e460eec8006952656f4ed9baff3c4b76e967c523cba25cda1",
+      "bytes": 2359
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "18b5cfdab437ba11fe037dff1efa4e25c2df2c991e2d07c3490b216ef8bb7b7c",
+      "bytes": 128
+    },
+    {
+      "path": "scripts/evaluation_coverage.py",
+      "sha256": "2a0b1bcefa5068d4343bc05a1108b36156a24743e80ee6eff7356582e6db9ac2",
+      "bytes": 2826
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "350efad9549f7d0e345ce75a123290a51deb201ea120a6ef383a7a10612bd1ac",
+      "bytes": 23090
+    },
+    {
+      "path": "scripts/screen_exhaustion_hammer.py",
+      "sha256": "2f48e889dad0b00fffee74224c3fc51d6485642c91f31c6136c176e9cdbcfcc4",
+      "bytes": 61185
+    },
+    {
+      "path": "scripts/tests/test_evaluation_coverage.py",
+      "sha256": "178110c16f403006f3a98513754ff2203f36c7190cf50006442f9c7c7448c738",
+      "bytes": 16383
+    },
+    {
+      "path": "scripts/tests/test_fmp_universe_plan_gate.py",
+      "sha256": "b2811c58459e76ecee88c529322fac9b51893c6094455d7c9a51785525b51a85",
+      "bytes": 2079
+    },
+    {
+      "path": "scripts/tests/test_screen_exhaustion_hammer.py",
+      "sha256": "f3611f7762af4e9408e86a095a260a14367d71262ea3e2e91ac5ddd795fbe1f7",
+      "bytes": 12497
+    },
+    {
+      "path": "scripts/tests/test_screen_exhaustion_hammer_coverage.py",
+      "sha256": "528c78530c495bc89d1c3b3635c84927b4417e75d7e778895de28e94f8c426e2",
+      "bytes": 35700
+    },
+    {
+      "path": "scripts/tests/test_zero_result_reasons.py",
+      "sha256": "0fce1353ad76ac69631eb1bdaf53441e74c115e521e23219e6fe750eab065d4d",
+      "bytes": 6549
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "docs/en/getting-started.md#fmp-plans",
+    "stockbee_exhaustion_hammer_YYYY-MM-DD_HHMMSS.json",
+    "stockbee_exhaustion_hammer_YYYY-MM-DD_HHMMSS.md",
+    "docs/dev/evaluation-coverage-contract.md",
+    "docs/dev/provider-contracts.md"
+  ]
+}

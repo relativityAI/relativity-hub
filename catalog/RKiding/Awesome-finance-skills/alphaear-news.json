@@ -1,0 +1,46 @@
+{
+  "id": "RKiding/Awesome-finance-skills/alphaear-news",
+  "name": "alphaear-news",
+  "path": "skills/RKiding/Awesome-finance-skills/alphaear-news",
+  "digest": "sha256:9b189be51186f2a6245a11ff846966fa8673a6113553da5c5373f742d7877161",
+  "bytes": 22693,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "692716ecabc30205ab5f53b3bf53891b50493628686363ba53c94628b73ff3e7",
+      "bytes": 1076
+    },
+    {
+      "path": "references/sources.md",
+      "sha256": "3381ae19dace584da120d4ea491524fd140f8d9ad37ef1df1a083b244ab268d1",
+      "bytes": 1463
+    },
+    {
+      "path": "scripts/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/content_extractor.py",
+      "sha256": "4a363c22dd62440a8bd25c9793008d5d7c37148a641933b223fd21ba13462a6e",
+      "bytes": 4858
+    },
+    {
+      "path": "scripts/database_manager.py",
+      "sha256": "de70d295ac2c98e791302050d25387f4fcda4fd8f8e4f81c2228866b4d7ae26f",
+      "bytes": 4546
+    },
+    {
+      "path": "scripts/news_tools.py",
+      "sha256": "85e5b0a3a57f1cb5ed9105404fbb2de527639a4bda9d433af42a3a48ff1f71eb",
+      "bytes": 10109
+    },
+    {
+      "path": "tests/test_news.py",
+      "sha256": "9d15a47a498f3a96122db3552c6967c267a89d87ec6d532388e073e069605696",
+      "bytes": 641
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

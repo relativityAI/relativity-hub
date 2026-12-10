@@ -1,0 +1,16 @@
+# sync engine temp clones (never committed)
+.sync-tmp/
+.sync-*/
+.tmp/
+*.pinned.bak
+.sync-commit-msg
+
+# release packaging staging (tarballs live in GitHub Releases only, never in git)
+.release-staging/
+*.tar.gz
+SHA256SUMS
+
+# local scratch
+node_modules/
+.DS_Store
+*.log

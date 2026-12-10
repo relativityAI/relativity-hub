@@ -1,0 +1,56 @@
+{
+  "id": "himself65/finance-skills/skill-creator",
+  "name": "skill-creator",
+  "path": "skills/himself65/finance-skills/skill-creator/skills/skill-creator",
+  "digest": "sha256:f35b83941726379bd02868acef0661e65dcff6cb38f63cd8c04df54fd65efacc",
+  "bytes": 77700,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "2891af0893e0c6153c2fc7ddb53c25fea8120d5e43a3617edb96437ea706a740",
+      "bytes": 3038
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "25e03bbb869d1300f851471d4873fb01110ab19234259e644b28586ab4195eaf",
+      "bytes": 15442
+    },
+    {
+      "path": "references/architecture-patterns.md",
+      "sha256": "bd4c0f39ccf5b73143b0f7e6f8da8f605d8cbc6fc84e019fbba3b11cae82fec7",
+      "bytes": 8600
+    },
+    {
+      "path": "references/dynamic-calling.md",
+      "sha256": "dc7939feccef63dbf7c3c918b95c3f96572279b424990e7c5c4be19db8a7f788",
+      "bytes": 12359
+    },
+    {
+      "path": "references/frontmatter-guide.md",
+      "sha256": "d1c000ad3ca699e823cdb36bbfab0e5bacb4c1be3b66bb09924b814bc7ffaca8",
+      "bytes": 5542
+    },
+    {
+      "path": "references/quality-rubric.md",
+      "sha256": "d43ca387004d62807c318beb5d2a6ddc804a37e2c51cec3179a554a92bd0b7f6",
+      "bytes": 9708
+    },
+    {
+      "path": "references/skill-examples.md",
+      "sha256": "b49a5d09f89180884cd26a13e4e7a52d87da20c21535f12d82d232b16051dfd8",
+      "bytes": 13127
+    },
+    {
+      "path": "references/writing-guide.md",
+      "sha256": "025ca6a90329e2d9c42d69e1a852dda9c8cc4ee0639f396a87242376e5bdc9a9",
+      "bytes": 9884
+    }
+  ],
+  "closure": [
+    "opencli-plugins/tradingview",
+    "opencli-plugins/hyperliquid"
+  ],
+  "upstreamUnresolved": [
+    "lowercase-hyphenated.md"
+  ]
+}

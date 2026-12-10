@@ -1,0 +1,36 @@
+{
+  "id": "RKiding/Awesome-finance-skills/alphaear-stock",
+  "name": "alphaear-stock",
+  "path": "skills/RKiding/Awesome-finance-skills/alphaear-stock",
+  "digest": "sha256:caf496455055438b02992f7707ce8f2c355ee783f9dfa91e4ad0214faf19c1d3",
+  "bytes": 26174,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "c7ac3825c2c98c72994d8c73513d70db4079fc2274c9a05274ddff9dba936361",
+      "bytes": 1532
+    },
+    {
+      "path": "scripts/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/database_manager.py",
+      "sha256": "bbeb03f924d6739f4d6c58f90c398e13df5f22d07085f41e731b002b2729d6fd",
+      "bytes": 4184
+    },
+    {
+      "path": "scripts/stock_tools.py",
+      "sha256": "2d0d22e18bd343e8fcad07eb189e194eff7bcf1885ec77ce4a6736f204f764b5",
+      "bytes": 19824
+    },
+    {
+      "path": "tests/test_stock.py",
+      "sha256": "8ce14eed6e6b2ae04c2ba9482c245be353bfef180cdde39ad04391ebe20df496",
+      "bytes": 634
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

@@ -1,0 +1,110 @@
+{
+  "id": "tradermonty/claude-trading-skills/earnings-calendar",
+  "name": "earnings-calendar",
+  "path": "skills/tradermonty/claude-trading-skills/earnings-calendar",
+  "digest": "sha256:97e2eda3e9ba78aa5ee01b2c3a9f0bf62228d539d0c629e8cd20d28be9d9b6e3",
+  "bytes": 143254,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "7a96c303de715cdfbf67a35c89b3916232747533b8ac1459daa24406561a7f2a",
+      "bytes": 12822
+    },
+    {
+      "path": "assets/earnings_report_template.md",
+      "sha256": "e810618ebe0c3443a968e30fcddc3d22ddc8547a76b55067a8e08dff892f1506",
+      "bytes": 3617
+    },
+    {
+      "path": "references/api_key_setup_flow.md",
+      "sha256": "14f6b69c569a918d4f839680e7b8940b2d485802e64fbb5f3540ad385d5af604",
+      "bytes": 1900
+    },
+    {
+      "path": "references/best_practices_and_security.md",
+      "sha256": "1cd6e716520643a960b1ada0845911c4fc941c9545ba2ba3c48cc9843e08b6bc",
+      "bytes": 1952
+    },
+    {
+      "path": "references/data_processing_steps.md",
+      "sha256": "1b8a5844cbf11edb0b324618bde20eded71d47dbaec7afe1ff25036bdc463440",
+      "bytes": 1711
+    },
+    {
+      "path": "references/fmp_api_guide.md",
+      "sha256": "97deca0918118d58bac62e7fe185ea719f03fdd14141f98ce75d808e1bf14141",
+      "bytes": 17868
+    },
+    {
+      "path": "references/report_template.md",
+      "sha256": "45a87cf2cdf1e0ae966b03ce1ef0a715684e32da8d7db0326b0ca102e941b6d2",
+      "bytes": 3349
+    },
+    {
+      "path": "references/resource_links.md",
+      "sha256": "d07a93a87ade646b3b171f49dc86d1e32f78da533692fe1f9ba160b435e8431a",
+      "bytes": 1241
+    },
+    {
+      "path": "references/use_cases.md",
+      "sha256": "b4957d0c1fa380d34f30eb49bc5dc21baf432b0d893465880eaf8e609b1c117b",
+      "bytes": 1885
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "18b5cfdab437ba11fe037dff1efa4e25c2df2c991e2d07c3490b216ef8bb7b7c",
+      "bytes": 128
+    },
+    {
+      "path": "scripts/_fmp_compat.py",
+      "sha256": "c549cf54f9a620577b01af2707aa5832543586616c975cf08265966a677f5b67",
+      "bytes": 5935
+    },
+    {
+      "path": "scripts/fetch_earnings_fmp.py",
+      "sha256": "8f1ca80b505653bcc2307ee0b163b6b9504721368eb28d238a2299ed262c184c",
+      "bytes": 18336
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "702979fbcce1b8a82aa23a09cac0dd098b234f866894fb99cb4489bba9494b2e",
+      "bytes": 26057
+    },
+    {
+      "path": "scripts/generate_report.py",
+      "sha256": "174354d5611112bb7f7cf0f8e3ed98a0375e836316bb89205e599e65dfcf1c69",
+      "bytes": 12628
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "ccb728b3b74572937baa8841fcd15a7a222bf2fcf07b01004e3fb5b85c70a9e4",
+      "bytes": 301
+    },
+    {
+      "path": "scripts/tests/test_earnings_calendar.py",
+      "sha256": "cf4c41dff8299c127aafef7c9491e087b265a730da8fdd7bbe5c471dac4a4380",
+      "bytes": 12577
+    },
+    {
+      "path": "scripts/tests/test_earnings_cli_contract.py",
+      "sha256": "629d553c00059d3d86145e971a9a9680d4966b04aafe3d1e67ffbd565c1cf2a8",
+      "bytes": 10971
+    },
+    {
+      "path": "scripts/tests/test_fmp_client_transport.py",
+      "sha256": "c2aab75a6020f01658a05099220c470130d44990cf93c66e1fb003fbf6b6efc4",
+      "bytes": 3397
+    },
+    {
+      "path": "scripts/tests/test_zero_result_reasons.py",
+      "sha256": "9111d2311746caf54e87dfb205cd6bdfc3ac8c119ff1363a3d81ea8085f0f0b5",
+      "bytes": 6579
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "earnings_calendar_2025-11-02.md"
+  ]
+}

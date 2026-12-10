@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/ptj-macro-trend",
+  "name": "ptj-macro-trend",
+  "path": "skills/questflowai/investorskills/ptj-macro-trend",
+  "digest": "sha256:072fe4ab1ab96aaec57164465a0d110509d86583b7d646b8ce01d3b40917a69d",
+  "bytes": 8294,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "9c7be2ff5f0cd32d3f90efe8f9557c4e44f02ece6e12d41457a522fdf18e2165",
+      "bytes": 1428
+    },
+    {
+      "path": "invest.md",
+      "sha256": "961e9bf98c83dbb4f3d0af8b880a1762cf9aec9655ea17bff21147ac5ac1181b",
+      "bytes": 6866
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

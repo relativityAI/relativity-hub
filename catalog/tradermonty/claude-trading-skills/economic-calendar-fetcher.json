@@ -1,0 +1,52 @@
+{
+  "id": "tradermonty/claude-trading-skills/economic-calendar-fetcher",
+  "name": "economic-calendar-fetcher",
+  "path": "skills/tradermonty/claude-trading-skills/economic-calendar-fetcher",
+  "digest": "sha256:e75727d02728115061fe24cc7ced378afcc7b458537e4e637b80f332acbdefba",
+  "bytes": 85557,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "a0bd09849ba198a176adf444a039869de2629744195773bef70768c0c2fd9af6",
+      "bytes": 16992
+    },
+    {
+      "path": "references/fmp_api_documentation.md",
+      "sha256": "3c4c65227298430b1c7200a2b61f8f7e1a6c5ee30ae7e760f9680811a7c5305a",
+      "bytes": 11613
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "18b5cfdab437ba11fe037dff1efa4e25c2df2c991e2d07c3490b216ef8bb7b7c",
+      "bytes": 128
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "75e0a1d1210cf51eee61fd78d02659062ae9df48374f7e7e41fcfa8ba4a8bf3e",
+      "bytes": 23078
+    },
+    {
+      "path": "scripts/get_economic_calendar.py",
+      "sha256": "c762511014713555536c79477c31606ce858941b308afa8b3b1914a51b20cab1",
+      "bytes": 11209
+    },
+    {
+      "path": "scripts/tests/test_fmp_client_contract.py",
+      "sha256": "54e63dacf5240dfb732fd7a5fc5eec3f305597c395d3362fae0d2e4d9f224277",
+      "bytes": 4688
+    },
+    {
+      "path": "scripts/tests/test_get_economic_calendar.py",
+      "sha256": "1a55dbc6131110e4c506a4537e1a03b830cb54b28d341a583bb199800f4ee4a1",
+      "bytes": 17849
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "api/v3/economic_calendar",
+    "docs/en/getting-started.md#fmp-plans",
+    "reports/"
+  ]
+}

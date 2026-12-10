@@ -1,0 +1,217 @@
+{
+  "id": "tradermonty/claude-trading-skills/ftd-detector",
+  "name": "ftd-detector",
+  "path": "skills/tradermonty/claude-trading-skills/ftd-detector",
+  "digest": "sha256:8a6d8c082c772ee56224b71d0192b04b92977dc8098f8dbba8d5e0952c24104f",
+  "bytes": 508606,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "023e21ea37f91bdd3a01af2d26bfb4edd8712d52df95523e01520dabcc275acc",
+      "bytes": 19251
+    },
+    {
+      "path": "references/ftd_methodology.md",
+      "sha256": "31dd862966a91ae117a8c23fb2a1fadf7eab7127761e51b5c410973b12edb79c",
+      "bytes": 21110
+    },
+    {
+      "path": "references/offline_snapshot.md",
+      "sha256": "5a272fd58a6dadb055e6612d7d79806acdb937952b6acb905e994679bebc7f8b",
+      "bytes": 4247
+    },
+    {
+      "path": "references/post_ftd_guide.md",
+      "sha256": "c7b7d6a7d7c7ef1c5eb0178e9eba84300b353b45892c3e05fae09779af486dca",
+      "bytes": 7886
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "fcce2073eb679a2c13b4a9ade9659ace52a7e99110f1676b1d8437a2b60390d9",
+      "bytes": 204
+    },
+    {
+      "path": "scripts/_market_calendar.py",
+      "sha256": "766c86dc5bbb56b8a9a7467e39aa8cc45e26e1364ba25a8d65e4053ee8813274",
+      "bytes": 15728
+    },
+    {
+      "path": "scripts/_price_bars.py",
+      "sha256": "311bab8b5067edd93e4e396a06802e33a2ce593f4e5afd6e391e727695d3c46e",
+      "bytes": 3577
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "710e31da8971698fcf1447e820a5b3bdbd778dbcba28f773a4929be623cac733",
+      "bytes": 23424
+    },
+    {
+      "path": "scripts/ftd_detector.py",
+      "sha256": "6f654ff7fbe1f0a3087dd5b66683d97c519e754fe670d1381a46242f7226f1ef",
+      "bytes": 17105
+    },
+    {
+      "path": "scripts/ftd_lifecycle.py",
+      "sha256": "e8254c0004042e384b7a70992273da6e5a6f11ae5643126d893f3e83fa512965",
+      "bytes": 2725
+    },
+    {
+      "path": "scripts/post_ftd_monitor.py",
+      "sha256": "09c7decab91a2a94bfcbad6e3d427adf6c7c21c6b081d21f68c8e87a7e56a1dc",
+      "bytes": 25524
+    },
+    {
+      "path": "scripts/rally_tracker.py",
+      "sha256": "bb172a7b708e90cd39f18172cda49abe0deb6cf8d01a8ebfaa04fdf6cf3ab133",
+      "bytes": 46340
+    },
+    {
+      "path": "scripts/report_generator.py",
+      "sha256": "e0cdd3912d3a8cb69c0e253039f80a570e9bce728b422695036932c868fc38c4",
+      "bytes": 22500
+    },
+    {
+      "path": "scripts/session_sequence.py",
+      "sha256": "70dd1750d51f28dffd4b413aec0e6062aa409a521e188c18464f742af9d5e307",
+      "bytes": 3833
+    },
+    {
+      "path": "scripts/snapshot_client.py",
+      "sha256": "a1a541d205f59e48ee5ff1b37eea29b4a6ab33801875cd71996146869214671d",
+      "bytes": 12907
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "652bb9e3d74174a0c8be050e772f4c93971a839cb371beaa4cf0a98f43c0c5ee",
+      "bytes": 296
+    },
+    {
+      "path": "scripts/tests/fixtures/golden_clean_history.json",
+      "sha256": "929664f50d83557f732a3bfa83e9b4c065ff276293a440d3e7f9d77312d41071",
+      "bytes": 28078
+    },
+    {
+      "path": "scripts/tests/fixtures/golden_expected.json",
+      "sha256": "314973eb1536f655731fbd7bba1327a926f8b7e3a9a4a4d6e7ba48a6b28edc7d",
+      "bytes": 7203
+    },
+    {
+      "path": "scripts/tests/fixtures/golden_expected.md",
+      "sha256": "dded8df4303716e45ebdc20bd8a968a804b65367a681fae5113ea6439096901c",
+      "bytes": 4446
+    },
+    {
+      "path": "scripts/tests/helpers.py",
+      "sha256": "f61734ff1e31088f2762e0465fb78540b6f758eb7824c9c12ac4d03465f02156",
+      "bytes": 4905
+    },
+    {
+      "path": "scripts/tests/test_additional_review.py",
+      "sha256": "3348a3fc6bf977db8821d9984ca4b4c8dfdb46e8c52cfab205c764495c59b4a8",
+      "bytes": 4285
+    },
+    {
+      "path": "scripts/tests/test_correction_parameters.py",
+      "sha256": "2725d89615ca359049d815ac5168cc026e1056d16cef00481607fc0e6bef8b85",
+      "bytes": 4907
+    },
+    {
+      "path": "scripts/tests/test_data_gap_reports.py",
+      "sha256": "b886d45da3a81309b032fd8fcafe9f7e816763d30dd79a9cb27bdc935e662bc3",
+      "bytes": 10147
+    },
+    {
+      "path": "scripts/tests/test_early_close_volume.py",
+      "sha256": "4365910870a489baa9a29e1020a72b02cfd62818619876a7fb5e1c05d204a0d3",
+      "bytes": 8615
+    },
+    {
+      "path": "scripts/tests/test_fmp_client.py",
+      "sha256": "b95cf54be34e6d5af6511c3584446b6b199b7a6ace61cde910ca0d70bc090c67",
+      "bytes": 15530
+    },
+    {
+      "path": "scripts/tests/test_ftd_detector.py",
+      "sha256": "0c3a48a1f1ea99da8a7966515e28a317ad750d7544bada80c04880913cc9b090",
+      "bytes": 12830
+    },
+    {
+      "path": "scripts/tests/test_ftd_lifecycle.py",
+      "sha256": "c7a5c0869af5b3dc365dd4b19f5d5a34a8b4ceae4849a3c21d50903fe3bd8b58",
+      "bytes": 3491
+    },
+    {
+      "path": "scripts/tests/test_golden_report.py",
+      "sha256": "5bb1c557c55011bb8d3d528b1589864567387bd290468f949e5a59556f6ba142",
+      "bytes": 2814
+    },
+    {
+      "path": "scripts/tests/test_history_dates.py",
+      "sha256": "d5830c022782672ed19951cfbeea2da6f84e4d0615b355c7b865642038d427a5",
+      "bytes": 4156
+    },
+    {
+      "path": "scripts/tests/test_market_calendar_contract.py",
+      "sha256": "8465cfddadb5ba32adb6ab75351309a7ca7bba7b6c8e1d1fcc7b29512f4bf0f0",
+      "bytes": 6484
+    },
+    {
+      "path": "scripts/tests/test_post_ftd_monitor.py",
+      "sha256": "5d3145eb3bb6acaa8ac3a069513e0906a81c21f93457f8a612f1a13f98350066",
+      "bytes": 18306
+    },
+    {
+      "path": "scripts/tests/test_price_bar_gaps.py",
+      "sha256": "d2b103ea12ae6ca67fd6ffa79d56453a4d1f618c52c700e07dff04ff09ecdf14",
+      "bytes": 25155
+    },
+    {
+      "path": "scripts/tests/test_price_bars_contract.py",
+      "sha256": "37292c0276c804ec8729891dfd55aa88cfb00b9c4dbbfd8420065807370f26da",
+      "bytes": 1461
+    },
+    {
+      "path": "scripts/tests/test_rally_tracker.py",
+      "sha256": "c201af3dcf194f95fdf90d2d1e39242a91041c648304f5f4143de4c6a7f5832d",
+      "bytes": 14211
+    },
+    {
+      "path": "scripts/tests/test_report_generator.py",
+      "sha256": "645bdb71eb553ddb4f6ca47dc2575f816ff9974b2fda596398458f3cc1e6d50c",
+      "bytes": 8819
+    },
+    {
+      "path": "scripts/tests/test_review_regressions.py",
+      "sha256": "3704137bab8d00be1446984bfcdfbe16dee9faba0a6260bb521335ce0cf04ed2",
+      "bytes": 2908
+    },
+    {
+      "path": "scripts/tests/test_session_sequence.py",
+      "sha256": "01f25cf120155057cd89099eac5cd20264b236f63cd3c3dc2cb84f804518541f",
+      "bytes": 5055
+    },
+    {
+      "path": "scripts/tests/test_snapshot_client.py",
+      "sha256": "b2f2698aa3f4267d61a606c659efdb2a6db1e14707cd42e38655226f0f6c6c56",
+      "bytes": 16444
+    },
+    {
+      "path": "scripts/tests/test_stateful_replay.py",
+      "sha256": "11b3fd7a3b78df7bac62a2df7a1e116f3135e408cc8ffc10bacf995f8b262595",
+      "bytes": 51639
+    },
+    {
+      "path": "scripts/tests/test_uptrend_resumed.py",
+      "sha256": "c8fb116d843ecb590be49012cf8986e754236c95812d4292199f7c8b3068216c",
+      "bytes": 20060
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "ftd_detector_YYYY-MM-DD_HHMMSS.json",
+    "ftd_detector_YYYY-MM-DD_HHMMSS.md",
+    "calculators/distribution_day_calculator.py:_count_distribution_days"
+  ]
+}

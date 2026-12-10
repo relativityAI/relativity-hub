@@ -1,0 +1,37 @@
+{
+  "id": "Jakeschincariol/day-trader-skill/trader-broker",
+  "name": "trader-broker",
+  "path": "skills/Jakeschincariol/day-trader-skill/trader-broker",
+  "digest": "sha256:70cfa7fad0139411679a54749c1404854d08f49bda50912b24d55d1477e0981f",
+  "bytes": 44219,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "d1a34683814cce09c8074a978ac817c1e9f4e4790ad6804ad395c227d50b91b8",
+      "bytes": 11451
+    },
+    {
+      "path": "claude_desktop_config.example.json",
+      "sha256": "012ccc622a02dc818448a285651a875bef241a162341d12ba63dcc63d1d77b65",
+      "bytes": 378
+    },
+    {
+      "path": "ticket.py",
+      "sha256": "9500300b3ceba93c1423c0e022654bc6283cbed9084c81b324778f062a5f6559",
+      "bytes": 32390
+    }
+  ],
+  "closure": [
+    "tests/fixtures/trader-scanner"
+  ],
+  "upstreamUnresolved": [
+    "trader/state/broker.json",
+    "trader/orders.json",
+    "trader/state/risk.json",
+    "trader/portfolio.json",
+    "trader/plan.json",
+    "claude_desktop_config.json",
+    ".claude/settings.json",
+    "trader/config.json"
+  ]
+}

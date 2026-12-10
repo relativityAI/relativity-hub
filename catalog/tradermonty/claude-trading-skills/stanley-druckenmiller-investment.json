@@ -1,0 +1,126 @@
+{
+  "id": "tradermonty/claude-trading-skills/stanley-druckenmiller-investment",
+  "name": "stanley-druckenmiller-investment",
+  "path": "skills/tradermonty/claude-trading-skills/stanley-druckenmiller-investment",
+  "digest": "sha256:5b103a8c0a054bf12b0164030b7650231728a2951925595d5c9a096759e3edc7",
+  "bytes": 162396,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "bf029940c5b76903d376050a609e23e53c405bbb4196136e252a2376bb332283",
+      "bytes": 9821
+    },
+    {
+      "path": "assets/strategy_report_template.md",
+      "sha256": "3bcc6b4f7ad0698eb7d7fa588cc71ca3f37d06f91e3807af57e554af1aa4317d",
+      "bytes": 3613
+    },
+    {
+      "path": "references/case-studies.md",
+      "sha256": "d86070bf12b14b92f63de327649de1354bd1bd8a7b040a275bc71df5dec43cbd",
+      "bytes": 6069
+    },
+    {
+      "path": "references/conviction_matrix.md",
+      "sha256": "23f841996df87095b3c7349ad63cccda0dfb6a63fdc9d3c2a4fe015ffafd201c",
+      "bytes": 4395
+    },
+    {
+      "path": "references/investment-philosophy.md",
+      "sha256": "a97a3305d4c7ec1601a47b847377b22d298e67ff85a86293b5ff81b01891547a",
+      "bytes": 5400
+    },
+    {
+      "path": "references/market-analysis-guide.md",
+      "sha256": "ec7ad31bc3d98927b7952302521e8d35c38d7292a06887fde4a22b3c667529ae",
+      "bytes": 6039
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "73634381ea0c101acafd6fe5bcea1a7a111af65b6c0cab4ad8a998476db095ec",
+      "bytes": 70
+    },
+    {
+      "path": "scripts/allocation_engine.py",
+      "sha256": "ecba22609fef16fc82a793487ba7b442c280565a738aea0969c49b3447726c1d",
+      "bytes": 5141
+    },
+    {
+      "path": "scripts/report_generator.py",
+      "sha256": "d0112fd346695eb6ca33b0dca79d742418510f72833d68d5884e727b68485c4c",
+      "bytes": 15032
+    },
+    {
+      "path": "scripts/report_loader.py",
+      "sha256": "139c5e244fb179f1176f9f0d04dcff5536f78f324c3efefd61941e746a372779",
+      "bytes": 13349
+    },
+    {
+      "path": "scripts/scorer.py",
+      "sha256": "2f2322ec209a82b4b304556d5c2f2ea0940299b53f8cfd0a044e5639560e1065",
+      "bytes": 19532
+    },
+    {
+      "path": "scripts/strategy_synthesizer.py",
+      "sha256": "e8a04be10fb9cad737a9a82bcd038415ffdeccb9aeec65f6e7b2eb1e5c93c99c",
+      "bytes": 7682
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "3047c2fd0c873d79bf0c0e82d0517fba6f1049e92fcd68dccf5fb1e817083cc7",
+      "bytes": 7058
+    },
+    {
+      "path": "scripts/tests/test_allocation_engine.py",
+      "sha256": "e48793c6d531f4c545b60efac4dd8cf20b8a9580271cab919b96f4da108de17d",
+      "bytes": 6148
+    },
+    {
+      "path": "scripts/tests/test_ftd_age.py",
+      "sha256": "2188b10a7453c86dcdc466eb2a38d18d9191a22361e94e2ffc9e549bf6c2c8c4",
+      "bytes": 5414
+    },
+    {
+      "path": "scripts/tests/test_ftd_data_gap.py",
+      "sha256": "77b170a1ef5e94504e49afc38f751de2873e504ebad29edb2d7a88274b083ae9",
+      "bytes": 4069
+    },
+    {
+      "path": "scripts/tests/test_market_top_unavailable.py",
+      "sha256": "caa906bb9ea82aa9da3ec64e1636ee011f49b8042a6cf782918020263a372334",
+      "bytes": 1421
+    },
+    {
+      "path": "scripts/tests/test_report_generator.py",
+      "sha256": "1c13b3899af0bb99280a9b70645ac57e93a87e263b25221c071b30fef11baf32",
+      "bytes": 9887
+    },
+    {
+      "path": "scripts/tests/test_report_loader.py",
+      "sha256": "64ef9b3101980d1b8a5c42ac32850a2b8d13d652ce5149cac7754937536969c2",
+      "bytes": 8040
+    },
+    {
+      "path": "scripts/tests/test_scorer.py",
+      "sha256": "dece6d0c1dc8dcc05f2f74dfff4d81eca40f776b851ae6090ea0cd243a0fabc7",
+      "bytes": 19689
+    },
+    {
+      "path": "scripts/tests/test_strategy_synthesizer.py",
+      "sha256": "de5248331cfa7f890c0d271c64f71353dd7984cb12a6dd5d8c3ffbb40784b14b",
+      "bytes": 4527
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "reports/",
+    "druckenmiller_strategy_YYYY-MM-DD_HHMMSS.json",
+    "druckenmiller_strategy_YYYY-MM-DD_HHMMSS.md",
+    "investment-philosophy.md",
+    "market-analysis-guide.md",
+    "conviction_matrix.md",
+    "case-studies.md"
+  ]
+}

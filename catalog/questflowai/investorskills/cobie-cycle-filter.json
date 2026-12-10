@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/cobie-cycle-filter",
+  "name": "cobie-cycle-filter",
+  "path": "skills/questflowai/investorskills/cobie-cycle-filter",
+  "digest": "sha256:d7b69baa5060d74101f839809fe7eb93e68b1c198781a17fb593e0086ce3f47c",
+  "bytes": 7139,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "4e99c9d0b960b1a90d57e4fbb68db4e2286643043c7d0389d005de9ccb01a746",
+      "bytes": 1679
+    },
+    {
+      "path": "invest.md",
+      "sha256": "adfa0971ef4dd3dc5c60ab18da1f4e91fd56ceb0b5d51b02bca0590ba3a070e3",
+      "bytes": 5460
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

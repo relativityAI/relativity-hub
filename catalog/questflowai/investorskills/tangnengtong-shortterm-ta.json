@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/tangnengtong-shortterm-ta",
+  "name": "tangnengtong-shortterm-ta",
+  "path": "skills/questflowai/investorskills/tangnengtong-shortterm-ta",
+  "digest": "sha256:a2e2cd25fb2a25f1d98ec27fca7f3455a25170b350d14d707ceb05ef13f4925d",
+  "bytes": 7349,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "476e1718be355de7d7e72eb79c5cd1bd17e778f3f38d6ff8e55692dbcaaefdfa",
+      "bytes": 1863
+    },
+    {
+      "path": "invest.md",
+      "sha256": "bce3ac3324d617d10a372e283d437765095deb2b468c2c6ddbf6e1a1900827d1",
+      "bytes": 5486
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

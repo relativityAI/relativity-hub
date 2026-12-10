@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/klarman-deep-value",
+  "name": "klarman-deep-value",
+  "path": "skills/questflowai/investorskills/klarman-deep-value",
+  "digest": "sha256:b831c5820ddd189ee8baabd785252bd8ce31c2431f6ac36e9e6ab8c2c9b03081",
+  "bytes": 9038,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "d8ed1d105a49457b73313a3287262dfe1b1a0588fca3fc79b7c6cdb84182a14f",
+      "bytes": 1636
+    },
+    {
+      "path": "invest.md",
+      "sha256": "f50faeaf8d5e7d7185e2af67cffa39cfba826a89c840c7af7ff1a1c6b92d9f93",
+      "bytes": 7402
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/cathie-wood-innovation",
+  "name": "cathie-wood-innovation",
+  "path": "skills/questflowai/investorskills/cathie-wood-innovation",
+  "digest": "sha256:0430084b591d881b8ed9b62134d90fffe36b3fba2d31ac3e2ef53da7c0cf7100",
+  "bytes": 8109,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "dd957691b034ac5d5d2fd55064166b4cd09a33bee1b11958aaec650e4d2c41db",
+      "bytes": 2011
+    },
+    {
+      "path": "invest.md",
+      "sha256": "c156d7de70f6880f0b2a1abc35a4d920eb8ebf6cca5ca94585d15488e26e3506",
+      "bytes": 6098
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

@@ -1,0 +1,66 @@
+{
+  "id": "tradermonty/claude-trading-skills/market-news-analyst",
+  "name": "market-news-analyst",
+  "path": "skills/tradermonty/claude-trading-skills/market-news-analyst",
+  "digest": "sha256:e4ce8fb484259df5622f2a48c603a3da3031517b1bd14abd5227397ec17d60b9",
+  "bytes": 78567,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "a86d8f24c3c4609907995822dd579451a2b53c0d634340aecbf082213684ee0f",
+      "bytes": 13820
+    },
+    {
+      "path": "references/corporate_news_impact.md",
+      "sha256": "e2d0c3727c7072efeebb68e20b7968b58a54419c6d189cef49b59f9aa6c8e569",
+      "bytes": 12420
+    },
+    {
+      "path": "references/correlation_causation_assessment.md",
+      "sha256": "4ada3d827381f925c7ced3d2e1c101b31e17eda484efc06d6d43ebb471e65859",
+      "bytes": 2273
+    },
+    {
+      "path": "references/geopolitical_commodity_correlations.md",
+      "sha256": "b404fb71fffec998a1df04aa5dedd9e88d7e5cbebc44766fb43207f45ec16d67",
+      "bytes": 13476
+    },
+    {
+      "path": "references/impact_assessment_framework.md",
+      "sha256": "8906404f2c6d4c16a7dc62bfda9f4a017591306683ce9e0d112bae40b93cddbe",
+      "bytes": 3363
+    },
+    {
+      "path": "references/market_event_patterns.md",
+      "sha256": "9b835e76407cbd847c96c6744a65f2a1e7836094e74e95f15d2f0a8b29cccbb6",
+      "bytes": 11547
+    },
+    {
+      "path": "references/reference_index.md",
+      "sha256": "3a6530e2e5d98179941f8ef5e2d57726fb655137a4e26bd71185757f31674d88",
+      "bytes": 2391
+    },
+    {
+      "path": "references/report_template.md",
+      "sha256": "8803609a7a0bd6e49d798ee77b4d16c674471a53e2ad82bca1c72f94e99fac7b",
+      "bytes": 6445
+    },
+    {
+      "path": "references/trusted_news_sources.md",
+      "sha256": "49e1cc93c8f7c2d2a6eb14a1f8797a88b7f790724cadf872a856ddc9737a03af",
+      "bytes": 11375
+    },
+    {
+      "path": "scripts/tests/test_skill_contract.py",
+      "sha256": "1fc1d20c25a5f7b265f60c5a5363937849995a49179f5f479204f32386b3d3b4",
+      "bytes": 1457
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "reports/",
+    "market_news_analysis_2024-10-25_to_2024-11-03.md"
+  ]
+}

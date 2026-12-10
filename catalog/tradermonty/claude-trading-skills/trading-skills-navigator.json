@@ -1,0 +1,84 @@
+{
+  "id": "tradermonty/claude-trading-skills/trading-skills-navigator",
+  "name": "trading-skills-navigator",
+  "path": "skills/tradermonty/claude-trading-skills/trading-skills-navigator",
+  "digest": "sha256:cc87b49566f9bd2092065cb5a61e8472172c62df463dbb2b4681330f70a49f4c",
+  "bytes": 459231,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "c433233cfced3edfdb56357c2692e9373a5f1a929c5a2ce5750a1483d06e085a",
+      "bytes": 12455
+    },
+    {
+      "path": "assets/intent_benchmark_v1.json",
+      "sha256": "1cec342fe1bc912ae9688fb31a589e15251bec661f1afade14446b0d952da0f9",
+      "bytes": 173709
+    },
+    {
+      "path": "assets/metadata_snapshot.json",
+      "sha256": "af28a049ce1e42a073d89d10c135aade3b20079aec29092c8e90fad5434a42f8",
+      "bytes": 68861
+    },
+    {
+      "path": "references/intent_routing.md",
+      "sha256": "c3e837fe2eb4c5aa9da085c1c69198fdfd94181a6d8bdbc84d27fd1ddd758c28",
+      "bytes": 17559
+    },
+    {
+      "path": "references/setup_paths.md",
+      "sha256": "345779c2d97db7bce067aa08c535c373b10d8f7af8248cd946ea28b1f79d266e",
+      "bytes": 4916
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "71ec7989f88a466d6dd6217a88a055e968c81bd98d9a386ba69d04ddf256e78b",
+      "bytes": 123
+    },
+    {
+      "path": "scripts/build_snapshot.py",
+      "sha256": "37d0ef6f3e0059065b79bd2eb175c60c93f5323d292d7ab1f4b3a4128a108633",
+      "bytes": 3598
+    },
+    {
+      "path": "scripts/intent_benchmark.py",
+      "sha256": "1bc5b51db181931ae4728c17a8132a1512e88731c8a850f0fd919d94b46adbcd",
+      "bytes": 23564
+    },
+    {
+      "path": "scripts/recommend.py",
+      "sha256": "0abbedf9a5694b996a0c3ef13011aa725b9a9416687e064bf9b86ceeb92aad3b",
+      "bytes": 70662
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "59d3c7ebff89c2e80c22a120593cb4b3de52aae7eb341d5caf4fc798c8a69a1d",
+      "bytes": 3425
+    },
+    {
+      "path": "scripts/tests/test_intent_benchmark.py",
+      "sha256": "66e389716e30ec15d0a30c52e6600db963cddc5adced5f350a75214135147fc3",
+      "bytes": 8892
+    },
+    {
+      "path": "scripts/tests/test_recommend.py",
+      "sha256": "8e7a7b59c1bea2c91e6135c45f22c0358ccc8da023823886870e7b4c342af75a",
+      "bytes": 68891
+    },
+    {
+      "path": "scripts/tests/test_setup_paths.py",
+      "sha256": "c8cd7206f85881461ea7413b133ddf4090d3c5968dadb3cc74a87889c90b70c9",
+      "bytes": 2576
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "skills-index.yaml",
+    "routing_diagnostics.status",
+    "skillset.id",
+    ".skill",
+    "build_snapshot.py"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "tradermonty/claude-trading-skills/stockbee-episodic-pivot-analyzer",
+  "name": "stockbee-episodic-pivot-analyzer",
+  "path": "skills/tradermonty/claude-trading-skills/stockbee-episodic-pivot-analyzer",
+  "digest": "sha256:832150b1ef9885234e89137eea8c934b83e435eaaed28d39c788cc4104858acd",
+  "bytes": 119777,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "70b59bd244d42ed5b3b00609b2e4764fefefc2aceacd063bcda68a7eb4d756cd",
+      "bytes": 5270
+    },
+    {
+      "path": "references/catalyst_quality.md",
+      "sha256": "bcc6eb80ac392aa1183d30ed6738d0c2e273757bcb6265e45fa26e4b33e7fb35",
+      "bytes": 1869
+    },
+    {
+      "path": "references/ep_methodology.md",
+      "sha256": "4b19ecab4e9f87e64c739708109693372a6bb22ec88e6aff97e8a779bd9176a9",
+      "bytes": 2716
+    },
+    {
+      "path": "references/handoff_rules.md",
+      "sha256": "182bd14775140c985dad43a7ed8ad18f779a405314a5ea1c75e27da0e2f02247",
+      "bytes": 1600
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "18b5cfdab437ba11fe037dff1efa4e25c2df2c991e2d07c3490b216ef8bb7b7c",
+      "bytes": 128
+    },
+    {
+      "path": "scripts/analyze_ep.py",
+      "sha256": "9a5890db914da787561ebc44440191c946dcefd77f2f36a260d7968cca9b2159",
+      "bytes": 45094
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "9702723774fbc2407c42b528f7ab641fcc8bbbfbbd67545dec5fc88023557f88",
+      "bytes": 23085
+    },
+    {
+      "path": "scripts/tests/test_analyze_ep.py",
+      "sha256": "da7f4000e7cd95d28419325f52d68d0965ed680b08c29173a226a14545770a8f",
+      "bytes": 5780
+    },
+    {
+      "path": "scripts/tests/test_analyze_ep_coverage.py",
+      "sha256": "e5e36ec876acbf3ca3199cdbb0ef66fb46255907937444ef5692ce3f94eec287",
+      "bytes": 34235
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "stockbee_episodic_pivot_YYYY-MM-DD_HHMMSS.json",
+    "stockbee_episodic_pivot_YYYY-MM-DD_HHMMSS.md"
+  ]
+}

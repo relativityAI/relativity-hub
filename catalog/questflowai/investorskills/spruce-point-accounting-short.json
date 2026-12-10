@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/spruce-point-accounting-short",
+  "name": "spruce-point-accounting-short",
+  "path": "skills/questflowai/investorskills/spruce-point-accounting-short",
+  "digest": "sha256:e7863870514e3fd0b59c74e9884c69d23803c8d399d56c0b55c8d9c8f8ba829d",
+  "bytes": 7693,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "a4e4e6a25da755fa1492ac709cc9ede258afa32b61343addcf17bb6a4a68e784",
+      "bytes": 2062
+    },
+    {
+      "path": "invest.md",
+      "sha256": "3171993867fa947ddea8cc6865f84541c474e4c28a745e1babd02f3f98ae1ff2",
+      "bytes": 5631
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

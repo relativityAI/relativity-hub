@@ -1,0 +1,21 @@
+{
+  "id": "xbtlin/ai-berkshire/dyp-ask",
+  "name": "dyp-ask",
+  "path": "skills/xbtlin/ai-berkshire/dyp-ask",
+  "digest": "sha256:1402e0552d6da24f7d0e17c938e8a01a0358aaa82d2279b8ad44dc7c0e3a7e33",
+  "bytes": 9754,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "409e20ccfb114da5f0ecfe24d4e3f68ed951c5c2a97c0e067b0d1b97acc03d67",
+      "bytes": 9754
+    }
+  ],
+  "closure": [
+    "tools"
+  ],
+  "upstreamUnresolved": [
+    "skills/dyp-ask.md",
+    "AGENTS.md"
+  ]
+}

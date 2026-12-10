@@ -1,0 +1,45 @@
+{
+  "id": "tradermonty/claude-trading-skills/us-stock-analysis",
+  "name": "us-stock-analysis",
+  "path": "skills/tradermonty/claude-trading-skills/us-stock-analysis",
+  "digest": "sha256:29b577319b97b77540c1fec38a700a66bff4929668ebcecf5e9d87274c0521e0",
+  "bytes": 27339,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "19678412efc9b050c5b53ead505b57c156a3d705493ae945277e45974b7fab5a",
+      "bytes": 10145
+    },
+    {
+      "path": "references/financial-metrics.md",
+      "sha256": "8324f69a0fb3af7b8cd49b0879de75ef9d6feee9155385d0a85d40b4685b314a",
+      "bytes": 5073
+    },
+    {
+      "path": "references/fundamental-analysis.md",
+      "sha256": "2d0ee6d4530443a0fa613075febd32fc19329096a43599e09a6ae2162ab470ed",
+      "bytes": 3153
+    },
+    {
+      "path": "references/report-template.md",
+      "sha256": "8b1c7c76bb1b2fbcceb9b6dd472927def8b79ea07b06d11f95f1061f33795f79",
+      "bytes": 4874
+    },
+    {
+      "path": "references/technical-analysis.md",
+      "sha256": "b72fd0b987a4ce2b6c17f7869e438d4f1e29ee8ee3cb0a0a3ab05d90489463ac",
+      "bytes": 2614
+    },
+    {
+      "path": "scripts/tests/test_skill_contract.py",
+      "sha256": "53f9289a722a34674700305003471ce28439974ef469f30ec734e3cb555cd517",
+      "bytes": 1480
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "requirements.txt"
+  ]
+}

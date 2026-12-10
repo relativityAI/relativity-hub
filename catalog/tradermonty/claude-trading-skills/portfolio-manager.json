@@ -1,0 +1,165 @@
+{
+  "id": "tradermonty/claude-trading-skills/portfolio-manager",
+  "name": "portfolio-manager",
+  "path": "skills/tradermonty/claude-trading-skills/portfolio-manager",
+  "digest": "sha256:ba4bb0261ea904e13b08e55663ead68fe8f3ad42cd43ab17d1d4a7a0d2b3e923",
+  "bytes": 293673,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "060c56235ead073ed6df862598a8488945fa3771e2eb51fb65aa006b87c3dd5d",
+      "bytes": 12572
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "0f3fb83ae18bce6eae090624d122a5b3425634e647016eead1ee586cc3ab75fb",
+      "bytes": 18631
+    },
+    {
+      "path": "assets/fictional_alpaca_positions.json",
+      "sha256": "371e8835db784edb0c3159c0ee6eaee83503891b05b5d4947871bec86d804ac5",
+      "bytes": 317
+    },
+    {
+      "path": "assets/fictional_holdings.csv",
+      "sha256": "04b78842a6c5b79ab72ad1e6ed8bd3059e269a5c03f25c5a4e6939d4c9c58238",
+      "bytes": 126
+    },
+    {
+      "path": "assets/holdings-review.schema.json",
+      "sha256": "a006dc8df2c410326560f1423f9561828dd8700128021cc26de5711f3b47c807",
+      "bytes": 3605
+    },
+    {
+      "path": "references/alpaca-data-fetch.md",
+      "sha256": "9724d85e3d1fc533ad1a739afc6d9dc4a9a32f8f3e6bfd850d9d037049dabafe",
+      "bytes": 1224
+    },
+    {
+      "path": "references/alpaca-mcp-setup.md",
+      "sha256": "5d49816c54a1712195e753c28fee674164cc01eeb5a7c9fe11501984dc5b1888",
+      "bytes": 9897
+    },
+    {
+      "path": "references/asset-allocation.md",
+      "sha256": "afb273db65d056fac899e2536abcbe3b7dfb09e24898ab00138624f02fe58bd1",
+      "bytes": 17249
+    },
+    {
+      "path": "references/csv-holdings-review.md",
+      "sha256": "188bff50afbb64957802085338ffc6fbe27a70e1e8c6c302e4fd8a9ca8cc53ba",
+      "bytes": 8556
+    },
+    {
+      "path": "references/diversification-principles.md",
+      "sha256": "246880e1cd4625936c1056b00019aa7aa4d1c92c6cbeb67ef714f4d3bfe425a2",
+      "bytes": 18785
+    },
+    {
+      "path": "references/follow-up-and-advanced.md",
+      "sha256": "9e7afafc8271b95de993dae44752bba6958e6a0617226d9ec38a0aedde76b4b8",
+      "bytes": 2898
+    },
+    {
+      "path": "references/portfolio-risk-metrics.md",
+      "sha256": "aeec1fb1090fb0ec4f1870d5ed84fa12f31f3053be60b1c57dfaef0bf824f790",
+      "bytes": 17129
+    },
+    {
+      "path": "references/position-evaluation.md",
+      "sha256": "274428e8671f17d1a0d7ab4430ba98080b078f273a75c905758770077757750c",
+      "bytes": 16464
+    },
+    {
+      "path": "references/position-reconciliation.md",
+      "sha256": "49b51562af4fbc020105c63f031009aec822306079f48511400b1c7f1afdc262",
+      "bytes": 10673
+    },
+    {
+      "path": "references/rebalancing-strategies.md",
+      "sha256": "9adf61ffad079d225205c8b9f061c728fc17853080a14a4bb87d756fdc89e06f",
+      "bytes": 19565
+    },
+    {
+      "path": "references/report-section-templates.md",
+      "sha256": "68fb04c28b9b6c12e213a31c0b1f1dbcc3e65e5114f1a6a86e8d3971b29c94e4",
+      "bytes": 5572
+    },
+    {
+      "path": "references/resource-index.md",
+      "sha256": "bcb5e7ee3ccdc3ac557e1aed67f91026ab63d72a5c7cb0d85c7880c54d6d2c71",
+      "bytes": 1933
+    },
+    {
+      "path": "references/risk-profile-questionnaire.md",
+      "sha256": "2043a448b719313de1ae10c3dfaa2d920f63854bbbc0e00bff7b68129b486ff8",
+      "bytes": 19546
+    },
+    {
+      "path": "references/target-allocations.md",
+      "sha256": "c3896338cc09f998427bb46ae243d7a951d44ea4dabb625519e9b293ca063309",
+      "bytes": 18956
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "18b5cfdab437ba11fe037dff1efa4e25c2df2c991e2d07c3490b216ef8bb7b7c",
+      "bytes": 128
+    },
+    {
+      "path": "scripts/check_alpaca_connection.py",
+      "sha256": "ea2ec83e392ccd59f871db1ff14386ac916c77d447f0748861dd96a8a939b4a7",
+      "bytes": 13012
+    },
+    {
+      "path": "scripts/normalize_alpaca_positions.py",
+      "sha256": "777a2506bf2be32502b6e6e1322f029b2965dbed0c74e7af08fbc8f0022fa9e2",
+      "bytes": 5512
+    },
+    {
+      "path": "scripts/reconcile_positions.py",
+      "sha256": "47526e931b2d1c5734796349f03c7e0ba1684574478e2316fb0a1d81733122f7",
+      "bytes": 10931
+    },
+    {
+      "path": "scripts/review_csv.py",
+      "sha256": "37c764d006243072da4ab4c92ad6e4d0a88a8caf1e7f347d59807ff2078e368b",
+      "bytes": 12737
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "cf7948524a71e8eb58c725909ab2b1ff59ef3646899170787508eaac34cda680",
+      "bytes": 301
+    },
+    {
+      "path": "scripts/tests/test_check_alpaca_connection.py",
+      "sha256": "2f1e39a5a40bb4b0d8aa28a706341ed4809bfa98b0e43dbda981ea7573b4111e",
+      "bytes": 10766
+    },
+    {
+      "path": "scripts/tests/test_normalize_alpaca_positions.py",
+      "sha256": "f0e339fbfc698869698c266f51f7c5ce1fd4a7e83261681daaf55e61ab93dac1",
+      "bytes": 11170
+    },
+    {
+      "path": "scripts/tests/test_reconcile_positions.py",
+      "sha256": "1984e7df721e884f4701962ebca49c6618a4d5ce6e37480a2a59c6aa5bd46ccf",
+      "bytes": 11789
+    },
+    {
+      "path": "scripts/tests/test_review_alpaca.py",
+      "sha256": "5db56eb493484233ab31c5604743175230359e4b1804aefa3567e66c11f91251",
+      "bytes": 7972
+    },
+    {
+      "path": "scripts/tests/test_review_csv.py",
+      "sha256": "50e9a0ae4eb4db9b6f33a7fc14b70a92575b40cfba25c9dbd2564ee200e8ee4d",
+      "bytes": 5657
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "portfolio_analysis_YYYY-MM-DD.md"
+  ]
+}

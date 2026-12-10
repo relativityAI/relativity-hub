@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/coleman-tiger-growth",
+  "name": "coleman-tiger-growth",
+  "path": "skills/questflowai/investorskills/coleman-tiger-growth",
+  "digest": "sha256:39b2f0a576faa6da3f81d89b0191ef57c7c14df40a1342880ad7fc2b38dc117f",
+  "bytes": 8098,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "740ab11d4a19a1cf3a7b572fa2807b56f5535adbd8476acfcb89fd3b18f19a5d",
+      "bytes": 1984
+    },
+    {
+      "path": "invest.md",
+      "sha256": "23c4234b4c7572cd25032c646cdbab68f405ffe255645ccb0d2447b59a8e73b1",
+      "bytes": 6114
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/muddy-waters-forensic",
+  "name": "muddy-waters-forensic",
+  "path": "skills/questflowai/investorskills/muddy-waters-forensic",
+  "digest": "sha256:d32b8b60b920fdc7856996f08d80409f52d4ff773b186dabbce8238361571cf3",
+  "bytes": 8465,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "aed3217474c28739659b2cdcfed62048e4cd5848d6b447158b83c66858706048",
+      "bytes": 2108
+    },
+    {
+      "path": "invest.md",
+      "sha256": "2c22c1ca23370507b4b9d167fd1e381dfc4893c713948b1fe9e5f02018fec0f6",
+      "bytes": 6357
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

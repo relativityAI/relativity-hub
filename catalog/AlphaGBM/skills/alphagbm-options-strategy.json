@@ -1,0 +1,21 @@
+{
+  "id": "AlphaGBM/skills/alphagbm-options-strategy",
+  "name": "alphagbm-options-strategy",
+  "path": "skills/AlphaGBM/skills/options/alphagbm-options-strategy",
+  "digest": "sha256:580b7018507c02a313f6f69e6a006ed1021ccea8bbfd6dc21f9ab97635804db1",
+  "bytes": 11618,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "6c127f6da52f27c86ee991dd34502942edbf5d40739e52896ae72e80ede345e7",
+      "bytes": 5720
+    },
+    {
+      "path": "references/legacy.md",
+      "sha256": "3b5ea4fbe1b000ae03b6ef60e6a795822d73c808f80c2e854f1ee782957ba9ab",
+      "bytes": 5898
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

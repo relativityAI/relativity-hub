@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/dengxiaofeng-cycle-industry",
+  "name": "dengxiaofeng-cycle-industry",
+  "path": "skills/questflowai/investorskills/dengxiaofeng-cycle-industry",
+  "digest": "sha256:0f04b4a9e6cfb422339162ef3f402b1d88673bfb66cac41832c87efcb3f364bf",
+  "bytes": 7714,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "26b25b9329875f52d37c3bdead09a757e098bdeca17728315a0962a41231f117",
+      "bytes": 1925
+    },
+    {
+      "path": "invest.md",
+      "sha256": "3d0dbee9320c251b74f352198ddb08ace289e6e8a0912070b8edba29db503a23",
+      "bytes": 5789
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

@@ -1,0 +1,57 @@
+{
+  "id": "tradermonty/claude-trading-skills/edge-strategy-designer",
+  "name": "edge-strategy-designer",
+  "path": "skills/tradermonty/claude-trading-skills/edge-strategy-designer",
+  "digest": "sha256:9483e5acfd2ebd7b0960a2661bd1de6f681813e2cafda517ce2cccfc4986b3e0",
+  "bytes": 52237,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "f73918b3935d8b83caed48ef914d2bf126ea2f7f5cfff85b34d28351abc163eb",
+      "bytes": 2157
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "b7a78ed9a7977d56436313ca48ea2403e7bc2f53e3f847908ef0ea7583c2a465",
+      "bytes": 249
+    },
+    {
+      "path": "references/strategy_draft_schema.md",
+      "sha256": "60c710b724544d97d58758e4592e1ae716f2420a8ff6b5f5e7e4258df7b048c8",
+      "bytes": 1115
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "71ec7989f88a466d6dd6217a88a055e968c81bd98d9a386ba69d04ddf256e78b",
+      "bytes": 123
+    },
+    {
+      "path": "scripts/design_strategy_drafts.py",
+      "sha256": "efe8c98b9b1599761affa87a1640154936ec84a5e21e4b90f4552cbdf1fee7f3",
+      "bytes": 16537
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "c5b02ce5fb1630b6e8d5a7e40cd0049f23eaadf7be11d03d92ff3187a585d4ee",
+      "bytes": 150
+    },
+    {
+      "path": "scripts/tests/test_design_strategy_drafts.py",
+      "sha256": "2966702d6ef80ce7dd0aac2a375ce34a7b0f45e9c542341730a41153d9d3765a",
+      "bytes": 8376
+    },
+    {
+      "path": "scripts/tests/test_design_strategy_drafts_coverage.py",
+      "sha256": "4346b2ef65df6929fb0f1c73634757a1996074ad66ea48985a13d26822a4d764",
+      "bytes": 23530
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "edge_concepts.yaml",
+    "strategy_drafts/run_manifest.json",
+    "export_candidate.py"
+  ]
+}

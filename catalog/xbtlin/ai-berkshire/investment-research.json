@@ -1,0 +1,24 @@
+{
+  "id": "xbtlin/ai-berkshire/investment-research",
+  "name": "investment-research",
+  "path": "skills/xbtlin/ai-berkshire/investment-research",
+  "digest": "sha256:71b6130595c661055cd7dc76f61ebaa286366b369227f3e78504e897abcdccd4",
+  "bytes": 24407,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "a0b31e80ae454e6387c7ec853cabcf0ee4d4779f96602eb4a689a5ad9ac1fe17",
+      "bytes": 24407
+    }
+  ],
+  "closure": [
+    "tools"
+  ],
+  "upstreamUnresolved": [
+    "skills/investment-research.md",
+    "AGENTS.md",
+    "skills/financial-data.md",
+    "terminal_value.py",
+    "reports/7公司10年投资价值横评-确定性调整后回报-20260814.md"
+  ]
+}

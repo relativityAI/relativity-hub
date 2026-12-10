@@ -1,0 +1,53 @@
+relativity-hub
+Copyright (c) 2026 relativityAI
+
+This repository is a curated aggregation of third-party agent skills. The hub
+code, scripts and metadata are licensed under the MIT License (see LICENSE).
+Each mirrored skill under skills/ remains the work of its upstream authors and
+is redistributed under the upstream license recorded per skill in index.json.
+
+Upstream attributions
+=====================
+
+1.  xbtlin/ai-berkshire
+    https://github.com/xbtlin/ai-berkshire
+    License: MIT
+    Mirrored skills: skills/xbtlin/ai-berkshire/
+
+2.  Jakeschincariol/day-trader-skill
+    https://github.com/Jakeschincariol/day-trader-skill
+    License: MIT
+    Mirrored skills: skills/Jakeschincariol/day-trader-skill/
+
+3.  tradermonty/claude-trading-skills
+    https://github.com/tradermonty/claude-trading-skills
+    License: MIT
+    Mirrored skills: skills/tradermonty/claude-trading-skills/
+
+4.  himself65/finance-skills
+    https://github.com/himself65/finance-skills
+    License: MIT
+    Mirrored skills: skills/himself65/finance-skills/
+
+5.  AlphaGBM/skills
+    https://github.com/AlphaGBM/skills
+    License: MIT
+    Mirrored skills: skills/AlphaGBM/skills/
+
+6.  RKiding/Awesome-finance-skills
+    https://github.com/RKiding/Awesome-finance-skills
+    License: Apache-2.0
+    Mirrored skills: skills/RKiding/Awesome-finance-skills/
+
+7.  questflowai/investorskills
+    https://github.com/questflowai/investorskills
+    License: MIT
+    Mirrored skills: skills/questflowai/investorskills/
+
+No warranty
+===========
+
+The mirrored skills are provided "as is" by their upstream authors, without
+warranty of any kind. This repository vendors skill content for convenience;
+refer to each upstream repository for the authoritative source and license
+text.

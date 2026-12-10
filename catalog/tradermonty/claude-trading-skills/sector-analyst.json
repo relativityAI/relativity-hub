@@ -1,0 +1,72 @@
+{
+  "id": "tradermonty/claude-trading-skills/sector-analyst",
+  "name": "sector-analyst",
+  "path": "skills/tradermonty/claude-trading-skills/sector-analyst",
+  "digest": "sha256:d5bfb2118ebd2cad132b63136088731571a191041c93a8579d7da6d0773517d0",
+  "bytes": 1690659,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "762961b5ee2bf42885cb1414e8ee33f8cb1f7e01c653997e9fe43398b818d9c7",
+      "bytes": 9034
+    },
+    {
+      "path": "assets/industory_performance_1.jpeg",
+      "sha256": "f76669b99e37e2b69d1bef22c1ec6deffbf36459e0a59557e4ed4b164cf743c0",
+      "bytes": 467153
+    },
+    {
+      "path": "assets/industory_performance_2.jpeg",
+      "sha256": "f833d007acbf3802526513a531ab59484dccf7950bc6f71def7f6bbbadbe57b2",
+      "bytes": 795118
+    },
+    {
+      "path": "assets/sector_performance.jpeg",
+      "sha256": "c312418d5d31bc24a47212f6c9e3f9b8fa71c49710f0d5d5d1470675ee62dd85",
+      "bytes": 364231
+    },
+    {
+      "path": "references/sector_rotation.md",
+      "sha256": "9179d38c968205e0ad9ca69618c88652e2c6471fdc89920d6424978bae41fde7",
+      "bytes": 6527
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "73634381ea0c101acafd6fe5bcea1a7a111af65b6c0cab4ad8a998476db095ec",
+      "bytes": 70
+    },
+    {
+      "path": "scripts/analyze_sector_rotation.py",
+      "sha256": "9afd71f49142f248a048b8e6ab42c855ccef317bdd12f2cc70401b7778e7a864",
+      "bytes": 26552
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "a2a5c30e194bae189a208bbbb8968b1616fa50a5ed004371b8a2c4fdbc1b21bc",
+      "bytes": 358
+    },
+    {
+      "path": "scripts/tests/helpers.py",
+      "sha256": "248fb2fbd30fb2e970d2e5114b33b60a31102f198a4c3553e2e995ea02fe9530",
+      "bytes": 2574
+    },
+    {
+      "path": "scripts/tests/test_analyze_sector_rotation.py",
+      "sha256": "06b45add21393370a434f44636f7fbf2bf092aba761d612fc0cb535c40d1955f",
+      "bytes": 19042
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "sector_summary.csv",
+    "uptrend_ratio_timeseries.csv",
+    "sector_analysis_YYYY-MM-DD.md",
+    "analyze_sector_rotation.py",
+    "sector_rotation.md",
+    "sector_performance.jpeg",
+    "industory_performance_1.jpeg",
+    "industory_performance_2.jpeg"
+  ]
+}

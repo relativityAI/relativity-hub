@@ -1,0 +1,23 @@
+{
+  "id": "xbtlin/ai-berkshire/news-pulse",
+  "name": "news-pulse",
+  "path": "skills/xbtlin/ai-berkshire/news-pulse",
+  "digest": "sha256:6125c71d4845571759d4ac986f27b38cfbe33a97c5f49e9d366a4d2871dbefd5",
+  "bytes": 13217,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "53d8c0301d5ddd828e1cbbe803acd0ba87e610e820384d5738d8409adbf1395b",
+      "bytes": 13217
+    }
+  ],
+  "closure": [
+    "tools"
+  ],
+  "upstreamUnresolved": [
+    "skills/news-pulse.md",
+    "AGENTS.md",
+    "investment-team.md",
+    "CLAUDE.md"
+  ]
+}

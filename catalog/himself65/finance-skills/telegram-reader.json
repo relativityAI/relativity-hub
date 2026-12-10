@@ -1,0 +1,29 @@
+{
+  "id": "himself65/finance-skills/telegram-reader",
+  "name": "telegram-reader",
+  "path": "skills/himself65/finance-skills/social-readers/skills/telegram-reader",
+  "digest": "sha256:d2761cd1219efcf6769b0d831b5494e11316bbe4c94d2a696a52abf3520af6a5",
+  "bytes": 14497,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "b8a40b3a0e99293786569af16a022c14cf0e476979883b3e706ee934bf85a3aa",
+      "bytes": 1945
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "16cd91e47b4cac2685928f3866926997fdf950a0d65b0b415cabba8d46b67419",
+      "bytes": 7897
+    },
+    {
+      "path": "references/commands.md",
+      "sha256": "c9e64fbaca29349104f957db581fc2c05086cb7e535e37611cee43bad450dac3",
+      "bytes": 4655
+    }
+  ],
+  "closure": [
+    "opencli-plugins/tradingview",
+    "opencli-plugins/hyperliquid"
+  ],
+  "upstreamUnresolved": []
+}

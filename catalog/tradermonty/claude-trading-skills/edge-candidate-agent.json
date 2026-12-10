@@ -1,0 +1,144 @@
+{
+  "id": "tradermonty/claude-trading-skills/edge-candidate-agent",
+  "name": "edge-candidate-agent",
+  "path": "skills/tradermonty/claude-trading-skills/edge-candidate-agent",
+  "digest": "sha256:0872c8442326da927d76c3120da92278a5d9bb1a61d2ccfa21ba4aefb372e107",
+  "bytes": 221586,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "6c9545ce9662a487ac7b151a75af515e6ae76f35c1db8a3f4502149dc5b82cc6",
+      "bytes": 5813
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "a597e6fca5f8eb37b7d6b5246dc8dfd494e259755f93ba535142e28417dc3064",
+      "bytes": 282
+    },
+    {
+      "path": "references/ideation_loop.md",
+      "sha256": "f690df08e1c13dba3054a54caa09f525c19f4ae416f11223f67bb7ca6c2c75f3",
+      "bytes": 1281
+    },
+    {
+      "path": "references/pipeline_if_v1.md",
+      "sha256": "190b7f52b68bac49ae57dc141360aa2eea9a392666028ec52cf0c43dfa1eb189",
+      "bytes": 1589
+    },
+    {
+      "path": "references/research_ticket_schema.md",
+      "sha256": "74d8dba01236e366c5b92046b03668ed3616cf09a1e7fe8a9bb3c7c3723df742",
+      "bytes": 1274
+    },
+    {
+      "path": "references/signal_mapping.md",
+      "sha256": "b6b275af0752ec3d454df5e726204e5a2d132c9895d4adef42129cf6b2da0a79",
+      "bytes": 1208
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "58dacad1f8ae7531dbcbaebd9b3a0407bb5d375bd2ff7f58e074aee7fccf93c4",
+      "bytes": 238
+    },
+    {
+      "path": "scripts/_price_bars.py",
+      "sha256": "311bab8b5067edd93e4e396a06802e33a2ce593f4e5afd6e391e727695d3c46e",
+      "bytes": 3577
+    },
+    {
+      "path": "scripts/auto_detect_candidates.py",
+      "sha256": "20626e9ac8afd428de830d10f50a39686d1586698ee878c65f0572a24fe7e81f",
+      "bytes": 71009
+    },
+    {
+      "path": "scripts/candidate_contract.py",
+      "sha256": "2c02041b5fbae433dfb0f2d8cc0b5ea313bf0a2594fc931186b98e896a56eb63",
+      "bytes": 7974
+    },
+    {
+      "path": "scripts/export_candidate.py",
+      "sha256": "add12a2b06645daa57c98b6ebefa2882cc38f4f1efb90947edbe8e1b1ac253f6",
+      "bytes": 11778
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "7cc8a9c6cf8e6e3d3a75bbdb7e96682e7edffa02ea8e1efd030ff954a5205029",
+      "bytes": 148
+    },
+    {
+      "path": "scripts/tests/synthetic_ohlcv.py",
+      "sha256": "6946bea38e75ca92ab20da9ac54fcb0b24305910fb21e4cd8aa2d57d7db1eb1e",
+      "bytes": 4394
+    },
+    {
+      "path": "scripts/tests/test_auto_detect_candidates.py",
+      "sha256": "c8ed6bd4118ba1a2363a44eea0f44abac1daba49f69083eeab67f3c6d184a248",
+      "bytes": 8593
+    },
+    {
+      "path": "scripts/tests/test_auto_detect_dataframes.py",
+      "sha256": "a271b7c7cc25ae52a119ac14007787ef92ba011b9f9b747d1a84b2216caf188b",
+      "bytes": 25392
+    },
+    {
+      "path": "scripts/tests/test_auto_detect_main.py",
+      "sha256": "b749f2c83d0ea064a9030b108525b71347629ae90345e2dca0c4a463963cc404",
+      "bytes": 16732
+    },
+    {
+      "path": "scripts/tests/test_auto_detect_units.py",
+      "sha256": "6fd40d9e5cffa2242c040652270546c0ba96d578dc68f8f87c4439bff2bc002d",
+      "bytes": 15534
+    },
+    {
+      "path": "scripts/tests/test_candidate_contract.py",
+      "sha256": "26c8f04f012d5840ea538bea1130a26c1e8e65bea10d4dbce827e6216a2c907b",
+      "bytes": 7203
+    },
+    {
+      "path": "scripts/tests/test_contract_export_validate_edges.py",
+      "sha256": "fa8d3a4e668a2f32345b7e8ab9704c3b53387fe5a47c511cfc73abacdd269713",
+      "bytes": 14726
+    },
+    {
+      "path": "scripts/tests/test_export_candidate.py",
+      "sha256": "54a736bf89b43b4d9a30c181c5464da882017a4ba27ed84af07380e4354637c2",
+      "bytes": 7698
+    },
+    {
+      "path": "scripts/tests/test_missing_dependency_exit.py",
+      "sha256": "3822d21c1a71c17a0ea2cdcbc7598aa63be17d75e3fb644efa577c94f8d40d86",
+      "bytes": 946
+    },
+    {
+      "path": "scripts/tests/test_price_bars_contract.py",
+      "sha256": "37292c0276c804ec8729891dfd55aa88cfb00b9c4dbbfd8420065807370f26da",
+      "bytes": 1461
+    },
+    {
+      "path": "scripts/tests/test_validate_candidate.py",
+      "sha256": "6464200ca71ffdcb94f173014ef25782d1a58affc7c41284f7317cc7228dd9e7",
+      "bytes": 7589
+    },
+    {
+      "path": "scripts/validate_candidate.py",
+      "sha256": "f7a7ffbdcf75eb22dee1953eeafe4da8ce88a848ddc1f2f5680a6e33b2cb1f9b",
+      "bytes": 5147
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "strategy.yaml",
+    "metadata.json",
+    "edge-finder-candidate/v1",
+    "daily_report.md",
+    "market_summary.json",
+    "anomalies.json",
+    "watchlist.csv",
+    "hints.yaml",
+    "edge_concepts.yaml",
+    "export_candidate.py"
+  ]
+}

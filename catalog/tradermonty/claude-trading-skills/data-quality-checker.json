@@ -1,0 +1,59 @@
+{
+  "id": "tradermonty/claude-trading-skills/data-quality-checker",
+  "name": "data-quality-checker",
+  "path": "skills/tradermonty/claude-trading-skills/data-quality-checker",
+  "digest": "sha256:ff4909c1b979d0bf1655e0f1a30ff72168c51fd5a2e22f0fbf2a949494b0cc0c",
+  "bytes": 86711,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "df1916be857c8495d55f5f904c6add447cb3fedd679f4698d94484048508f0e1",
+      "bytes": 7195
+    },
+    {
+      "path": "references/common_data_errors.md",
+      "sha256": "315bb5bb414633e138ebe8451d20c968d8cd8cea51991ddd185787afb0cba815",
+      "bytes": 8096
+    },
+    {
+      "path": "references/instrument_notation_standard.md",
+      "sha256": "b025ff7437291a6ef2142241099d2c1919ad5fd9aad5980bc95d67cf8a6c24c8",
+      "bytes": 4079
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "73634381ea0c101acafd6fe5bcea1a7a111af65b6c0cab4ad8a998476db095ec",
+      "bytes": 70
+    },
+    {
+      "path": "scripts/check_data_quality.py",
+      "sha256": "6a9490b20334fbf3870ab82df687db42fa8b90fb0c7dc1df211f963c31b48951",
+      "bytes": 30957
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "7f8b3b6c7ff3928f6ec6e8aab701b51078aba4c03cd6b700f88a1a5adbf591a6",
+      "bytes": 304
+    },
+    {
+      "path": "scripts/tests/test_check_data_quality.py",
+      "sha256": "9784711c383f5325db08456ad30ac55343e3364e12c6b6d1e0499608294e84b2",
+      "bytes": 24590
+    },
+    {
+      "path": "scripts/tests/test_numeric_weekdays.py",
+      "sha256": "ae5cd628f2b1c495537479b246bed3aa06f568b9da75e061a715c1a1b5803a87",
+      "bytes": 11420
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "reports/",
+    "data_quality_YYYY-MM-DD_HHMMSS.json",
+    "data_quality_YYYY-MM-DD_HHMMSS.md",
+    "YYYY/MM/DD",
+    "M/D"
+  ]
+}

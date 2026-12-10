@@ -1,0 +1,65 @@
+{
+  "id": "tradermonty/claude-trading-skills/kanchi-dividend-us-tax-accounting",
+  "name": "kanchi-dividend-us-tax-accounting",
+  "path": "skills/tradermonty/claude-trading-skills/kanchi-dividend-us-tax-accounting",
+  "digest": "sha256:527e33b076faf1f847299bae715edc5e22e98f1d17beb96f8eba587642ac8613",
+  "bytes": 27119,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "084d3ada6b4af792de2e8347252445506879f538d1cf4875537fe14b3d03da03",
+      "bytes": 4437
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "e821dff5de3037e01d7ac77b1a77b267c4b46c77ba4ff7dacd4a61e64f70a048",
+      "bytes": 136
+    },
+    {
+      "path": "references/account-location-matrix.md",
+      "sha256": "236c2aaade2f65e646db66e65beace96220b8c3ebf0fe52a7c2f8953030f2849",
+      "bytes": 1327
+    },
+    {
+      "path": "references/annual-tax-memo-template.md",
+      "sha256": "0724576c87981eebf6ae315ea1714d2c0bd465ac037be6204702a3d0b8928c5c",
+      "bytes": 843
+    },
+    {
+      "path": "references/input-schema.md",
+      "sha256": "577f683f3a8f09e1108e038e2316088bf94c60a506db78a36952c44b15f602a1",
+      "bytes": 1262
+    },
+    {
+      "path": "references/qualified-dividend-checklist.md",
+      "sha256": "5bdc67ac60363ba78609cd90ed8b6942c07d93a8e1b7e20c4cf49972adda1159",
+      "bytes": 3501
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "73634381ea0c101acafd6fe5bcea1a7a111af65b6c0cab4ad8a998476db095ec",
+      "bytes": 70
+    },
+    {
+      "path": "scripts/build_tax_planning_sheet.py",
+      "sha256": "371db32c4137fe990cf6761cc0cfdd727e57de1a18d856a21e392e08e74d4f24",
+      "bytes": 6314
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "b71ba083ed459330a39f50c476ffb02b7b4d67473b68876e85a119673d14b773",
+      "bytes": 154
+    },
+    {
+      "path": "scripts/tests/test_build_tax_planning_sheet.py",
+      "sha256": "7ae7cea9080a661f9036427de70995bef8eb798f075a54a3ecfcdcc77d35f116",
+      "bytes": 9075
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "WARN/REVIEW"
+  ]
+}

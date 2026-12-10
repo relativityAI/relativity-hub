@@ -1,0 +1,269 @@
+{
+  "id": "tradermonty/claude-trading-skills/market-top-detector",
+  "name": "market-top-detector",
+  "path": "skills/tradermonty/claude-trading-skills/market-top-detector",
+  "digest": "sha256:6d59df1389f0c3dcd55c0c64b9cefdd41bff74fb07cdded2427d9d4976228bb0",
+  "bytes": 359663,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "ec374c1fc9d62f79230a0a0d05967d14f05b20952cde2f7a633d437a588812fc",
+      "bytes": 11314
+    },
+    {
+      "path": "references/distribution_day_guide.md",
+      "sha256": "6f806e4705b87d4429372888b2a1c93e4c3378a2f18a51aab166d9b0c75de039",
+      "bytes": 4408
+    },
+    {
+      "path": "references/historical_tops.md",
+      "sha256": "57075390a44e9a9e435256dcc0a99ea31703072ee9ddb6cf1905c6a505f8cc92",
+      "bytes": 7236
+    },
+    {
+      "path": "references/market_top_methodology.md",
+      "sha256": "e86c41e900df62ed09af1429b56530a026b2d03d5e66b53b3c81ebaae31901a9",
+      "bytes": 7356
+    },
+    {
+      "path": "references/point_in_time_evaluation.md",
+      "sha256": "7b8a3cbadb7f98001d3763f71f2183be425b58748e485ce41ffce6eede452e68",
+      "bytes": 5122
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "13b3958640e21deb9cdcce6d573388d4491f64cb70a0ca0332d0409951e2e839",
+      "bytes": 293
+    },
+    {
+      "path": "scripts/_market_calendar.py",
+      "sha256": "766c86dc5bbb56b8a9a7467e39aa8cc45e26e1364ba25a8d65e4053ee8813274",
+      "bytes": 15728
+    },
+    {
+      "path": "scripts/_price_bars.py",
+      "sha256": "311bab8b5067edd93e4e396a06802e33a2ce593f4e5afd6e391e727695d3c46e",
+      "bytes": 3577
+    },
+    {
+      "path": "scripts/breadth_csv_client.py",
+      "sha256": "8e36599ea5c1b87a0574cdd64554f57bf444ce5d2cc82494ad0895580033eb0e",
+      "bytes": 5700
+    },
+    {
+      "path": "scripts/calculators/__init__.py",
+      "sha256": "987f192bb49bfc2b35cc39c9a11c54a458608daeb9f408edce3aa1f552deaed3",
+      "bytes": 732
+    },
+    {
+      "path": "scripts/calculators/breadth_calculator.py",
+      "sha256": "d94544b606421abab1fffa185c3b1cad78af87eecbec9a4c32f807bd83ac7997",
+      "bytes": 3883
+    },
+    {
+      "path": "scripts/calculators/defensive_rotation_calculator.py",
+      "sha256": "789bcb23420897bbcbbe233c6cd921f561fd31223b0ce6b9090f504c962e433b",
+      "bytes": 7902
+    },
+    {
+      "path": "scripts/calculators/distribution_day_calculator.py",
+      "sha256": "cb81cf3fa354cefc095adbae7e4958d1e9903c66758e5b57f45b96fb6259bae7",
+      "bytes": 9068
+    },
+    {
+      "path": "scripts/calculators/index_technical_calculator.py",
+      "sha256": "540268aece5233c72b7d5db0423c5f481ae8842b80e8465b14a586f29cac5146",
+      "bytes": 8616
+    },
+    {
+      "path": "scripts/calculators/leading_stock_calculator.py",
+      "sha256": "d4561c6f1271709f9a3a6a8d654f6df8f457e029ad1f8d8f826bffe40246a659",
+      "bytes": 10345
+    },
+    {
+      "path": "scripts/calculators/math_utils.py",
+      "sha256": "cf9252b55cc02250079a8ee159536d9ab830b369df901a53635e6229bd174d8a",
+      "bytes": 1616
+    },
+    {
+      "path": "scripts/calculators/sentiment_calculator.py",
+      "sha256": "3722d519a563573d2f38a9539656d4b65875c30f39d324090581b5593afa955e",
+      "bytes": 7046
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "7bbde6bf471fddb89485523b4ff838944bdf43a334090a2d0e4c6db4be2f471e",
+      "bytes": 22371
+    },
+    {
+      "path": "scripts/historical_comparator.py",
+      "sha256": "847fbadcc4627186e408512b63e968d61e33176062773a8c6adb48ccd29677e4",
+      "bytes": 5573
+    },
+    {
+      "path": "scripts/market_top_detector.py",
+      "sha256": "22b56f38a4231f1eaf5810e680c787c77a844be3cf0c6c82f04cc7ee9881c79e",
+      "bytes": 27348
+    },
+    {
+      "path": "scripts/price_bar_utils.py",
+      "sha256": "d9e6bb3443227fdc8957c0632f5bc066df2f38afce9bae66a6804a3469c4dbff",
+      "bytes": 1145
+    },
+    {
+      "path": "scripts/report_generator.py",
+      "sha256": "b7d74c811120c331557da01ad2458e423352d0a438723d6e36a8fe3b150a2ba9",
+      "bytes": 20337
+    },
+    {
+      "path": "scripts/scenario_engine.py",
+      "sha256": "0dd52e68d7620fc8daeb84f4dc35370baab1cf601906491a3891667097464a9f",
+      "bytes": 4433
+    },
+    {
+      "path": "scripts/scorer.py",
+      "sha256": "02b06f84e11a05cb0c2166d0bb3d7883e626edbed401706e5f2eb9add18e24b0",
+      "bytes": 21612
+    },
+    {
+      "path": "scripts/session_sequence.py",
+      "sha256": "51b2c1a542de50b510049360ac26c69886fbde9f082bd2b9e608be02e10c6b3d",
+      "bytes": 3595
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "07870c6f20a14bd907081657510115aa12a00797d612992dc32b18a8cd55ea04",
+      "bytes": 307
+    },
+    {
+      "path": "scripts/tests/helpers.py",
+      "sha256": "6012d433a4eaa65c8b9e2b6da59011c9a6eac700ed708dfa34390a0581971c7d",
+      "bytes": 1400
+    },
+    {
+      "path": "scripts/tests/test_breadth.py",
+      "sha256": "08d245134de9d661e7c62856d0980dd220f35200460a66356cbb2e5ec26e0f79",
+      "bytes": 2572
+    },
+    {
+      "path": "scripts/tests/test_breadth_csv_client.py",
+      "sha256": "28c1e5e82aee644b314875ca8a5c796adfb3c31c3a0d3688573591a55d15d8df",
+      "bytes": 4576
+    },
+    {
+      "path": "scripts/tests/test_defensive_rotation.py",
+      "sha256": "d2282cc29ae1844b9ae95c637da52f6ba89a231e38c85e08fa4a8421042a30f3",
+      "bytes": 5181
+    },
+    {
+      "path": "scripts/tests/test_delta.py",
+      "sha256": "88b7ad4c899bb4ee3ed0a0f9d134d59e3949080f56f9342fad6169f3edc586c2",
+      "bytes": 4665
+    },
+    {
+      "path": "scripts/tests/test_distribution_day.py",
+      "sha256": "64ba346b1e098b3939d49c43f4f31fca5f86eade8a5baa61930ce2f6ec42aad8",
+      "bytes": 6511
+    },
+    {
+      "path": "scripts/tests/test_fmp_client.py",
+      "sha256": "53105cd8d246fd2c39bbbadfe579c9e1401952cdc7233d5a5cc8994449323e71",
+      "bytes": 27530
+    },
+    {
+      "path": "scripts/tests/test_freshness.py",
+      "sha256": "1787115f6be718e7b8151bf8ae161aa7a460f793932a72a3a544bad694b8fb65",
+      "bytes": 6587
+    },
+    {
+      "path": "scripts/tests/test_historical_comparator.py",
+      "sha256": "1487e0ea5692ba4170b0afef6ea1745269e47a48d2cd5a39c1fe3eee2d7565ce",
+      "bytes": 4104
+    },
+    {
+      "path": "scripts/tests/test_index_technical.py",
+      "sha256": "9c36db7bb9a914b0970ba1d08a639bc847458731675d628450c7061d92021f13",
+      "bytes": 3018
+    },
+    {
+      "path": "scripts/tests/test_leading_stock.py",
+      "sha256": "44d70b214c101ea6aabab659fb5afe1c3626a124be8b55d75eba19d900a8fbe7",
+      "bytes": 9471
+    },
+    {
+      "path": "scripts/tests/test_market_calendar_contract.py",
+      "sha256": "8465cfddadb5ba32adb6ab75351309a7ca7bba7b6c8e1d1fcc7b29512f4bf0f0",
+      "bytes": 6484
+    },
+    {
+      "path": "scripts/tests/test_math_utils.py",
+      "sha256": "ba69907cddd279a84cb8123d99b90b04666d5addde62723aff1a5df2715daf3e",
+      "bytes": 2786
+    },
+    {
+      "path": "scripts/tests/test_missing_calendar_dependency_exit.py",
+      "sha256": "eb74b4f1556a71fdc7ce3cf1fd6b9d4f4da0db64d7ab92eac81e067e1196534c",
+      "bytes": 1795
+    },
+    {
+      "path": "scripts/tests/test_price_bars_contract.py",
+      "sha256": "37292c0276c804ec8729891dfd55aa88cfb00b9c4dbbfd8420065807370f26da",
+      "bytes": 1461
+    },
+    {
+      "path": "scripts/tests/test_price_gaps.py",
+      "sha256": "461bfa891632f7737caf3bb0fe07463d15fa66359cc03ca83258c0321740e1c2",
+      "bytes": 10752
+    },
+    {
+      "path": "scripts/tests/test_report_generator.py",
+      "sha256": "9e39a850c70c187e1aa4615177216525c834fc45432d5c40faadc7c496e7c0d0",
+      "bytes": 7657
+    },
+    {
+      "path": "scripts/tests/test_risk_interpretation.py",
+      "sha256": "b25dbb4f03e981bf2b939b7374387f431528df3cb28f43ea7a3ed2c061c42b4d",
+      "bytes": 1253
+    },
+    {
+      "path": "scripts/tests/test_scenario_engine.py",
+      "sha256": "a40d6352c58a5dfcb1c9725db29561cfa7ea835143bff77aac58ca6528249f11",
+      "bytes": 3569
+    },
+    {
+      "path": "scripts/tests/test_scorer.py",
+      "sha256": "f742e356e9cfeb8e35ac9c5b245a6fe54ebeb7fc9305b5497d08f75f1a99d4b0",
+      "bytes": 17681
+    },
+    {
+      "path": "scripts/tests/test_sentiment.py",
+      "sha256": "9ae0b873eca56959ec9569bc0e2c9a37c8ba552aef914de9550f8c1094e5398b",
+      "bytes": 3637
+    },
+    {
+      "path": "scripts/tests/test_session_sequence.py",
+      "sha256": "7c88dd34a5c1e4eebd6a93b8703708342e1ea04f1155bd508a5efbb18df0cf3f",
+      "bytes": 8057
+    },
+    {
+      "path": "scripts/tests/test_utils.py",
+      "sha256": "d5a6042af964713914359c4912b84157d678ed1e3bdb4bc5c66f72c5b7972e09",
+      "bytes": 1645
+    },
+    {
+      "path": "scripts/utils.py",
+      "sha256": "c91237db510cb628d9d6485410a9ed6aa231b64252f969be8b34673704be0a5b",
+      "bytes": 608
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "market_top_YYYY-MM-DD_HHMMSS.json",
+    "market_top_YYYY-MM-DD_HHMMSS.md",
+    "market_top_methodology.md",
+    "distribution_day_guide.md",
+    "historical_tops.md"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "himself65/finance-skills/options-payoff",
+  "name": "options-payoff",
+  "path": "skills/himself65/finance-skills/market-analysis/skills/options-payoff",
+  "digest": "sha256:c7415f1e54064dcc5ece4a155221bb90d0d5959beff567b5ec974292ef44422e",
+  "bytes": 16978,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "2aa9fe011eb9bb72b04b0c2e0b22fe91ea28b743fe46fbc20c9ffd209ef21ce6",
+      "bytes": 2036
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "2501e5c0bd1ada259554f3fa7bf03cde01cc57e488b601ab234941791426370c",
+      "bytes": 7916
+    },
+    {
+      "path": "references/bs_code.md",
+      "sha256": "c40b2b1103706e704aa0e82f2cef8e154fe69ace4fb9ff56421cdab33b478f57",
+      "bytes": 2168
+    },
+    {
+      "path": "references/strategies.md",
+      "sha256": "2dbeae37e3cfedd72fb12cab77906cd6ac90aa8207c99264590497e4a59e1d0a",
+      "bytes": 4858
+    }
+  ],
+  "closure": [
+    "opencli-plugins/tradingview",
+    "opencli-plugins/hyperliquid"
+  ],
+  "upstreamUnresolved": []
+}

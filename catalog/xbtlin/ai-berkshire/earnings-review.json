@@ -1,0 +1,23 @@
+{
+  "id": "xbtlin/ai-berkshire/earnings-review",
+  "name": "earnings-review",
+  "path": "skills/xbtlin/ai-berkshire/earnings-review",
+  "digest": "sha256:10ead5d21a1dec3268b0d50c69dde1ab6c2189aaec39d7f8f0f5371671cbe744",
+  "bytes": 10197,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "2a5b59925606c5df03522d048f89ed8dee64dbd186a1bfa514d8d9f2fc2a1eec",
+      "bytes": 10197
+    }
+  ],
+  "closure": [
+    "tools"
+  ],
+  "upstreamUnresolved": [
+    "skills/earnings-review.md",
+    "AGENTS.md",
+    "skills/financial-data.md",
+    "reports/腾讯-earnings-2025Q4.md"
+  ]
+}

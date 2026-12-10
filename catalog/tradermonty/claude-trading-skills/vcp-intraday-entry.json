@@ -1,0 +1,78 @@
+{
+  "id": "tradermonty/claude-trading-skills/vcp-intraday-entry",
+  "name": "vcp-intraday-entry",
+  "path": "skills/tradermonty/claude-trading-skills/vcp-intraday-entry",
+  "digest": "sha256:17a16630a75a4e189f434dec7faee3de681933b8d80fdd31d4b67d7ef3220637",
+  "bytes": 78394,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "b63eed4212248c62d34001722e9e19d1423211dedc1b74d0341a754e9d9ea0b2",
+      "bytes": 4696
+    },
+    {
+      "path": "references/input-contract.md",
+      "sha256": "8db6dd457c58ed2a48df8eff71812dba2138fd1134a4e0af4b618dfb9d348840",
+      "bytes": 3379
+    },
+    {
+      "path": "references/live-monitor.md",
+      "sha256": "97f83db0770263a42acb9ed116ef1d442aec436fe0d4fb31c1cd7e57bc59a844",
+      "bytes": 3382
+    },
+    {
+      "path": "references/review-notes.md",
+      "sha256": "26fad424d105afca8005a69a3cc2246802bf073fb62203d483908dd2b586bffc",
+      "bytes": 3876
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "ce138b4332f79f6121beacaea7d87e6c6a68d981d597083b7385671eb3760692",
+      "bytes": 187
+    },
+    {
+      "path": "scripts/_market_calendar.py",
+      "sha256": "766c86dc5bbb56b8a9a7467e39aa8cc45e26e1364ba25a8d65e4053ee8813274",
+      "bytes": 15728
+    },
+    {
+      "path": "scripts/check_vcp_intraday_entry.py",
+      "sha256": "38df7a28d60b8633aa4543d579fbba82e820628efc95f04a4e160318c934fb12",
+      "bytes": 18431
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "d942b50e8b15c2dc7f5b10d3afb7e8421a4d161e972ea1c738bd63f54de08ee4",
+      "bytes": 431
+    },
+    {
+      "path": "scripts/tests/test_calendar_behavior.py",
+      "sha256": "108e5ad84807f289c1aede85e3da00471aeb43a37321cb1355162b4645505ef4",
+      "bytes": 8275
+    },
+    {
+      "path": "scripts/tests/test_live_monitor.py",
+      "sha256": "59cb458d1bd81ef722214d81ee2f02412a21572d680d0d1b90b195f42d9fe1e8",
+      "bytes": 5601
+    },
+    {
+      "path": "scripts/tests/test_market_calendar_contract.py",
+      "sha256": "8465cfddadb5ba32adb6ab75351309a7ca7bba7b6c8e1d1fcc7b29512f4bf0f0",
+      "bytes": 6484
+    },
+    {
+      "path": "scripts/tests/test_vcp_intraday_entry.py",
+      "sha256": "38e6bc9903bf3c0de71de531447a7e36344044d9c93ca4ec23ae2689c682db77",
+      "bytes": 5205
+    },
+    {
+      "path": "scripts/tests/vcpi_fixtures.py",
+      "sha256": "9bc8144b6c50a07633526cddb858169fd3b558a31e24810ccce259c2b27ac493",
+      "bytes": 2719
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": []
+}

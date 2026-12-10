@@ -1,0 +1,29 @@
+{
+  "id": "himself65/finance-skills/saas-valuation-compression",
+  "name": "saas-valuation-compression",
+  "path": "skills/himself65/finance-skills/market-analysis/skills/saas-valuation-compression",
+  "digest": "sha256:7b9bd4ece6701cc1a3165b99309b3d2ab0c6db6811f89980e4ebba423ec599be",
+  "bytes": 13053,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "7477293e27fb8ea2057fc19bf32569dca1576fcdb3c2a2c8cdacf1faac9f53a6",
+      "bytes": 1975
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "78df9bb1495ec9c2dbcbe2b58ae48bca7986ce335db3158bc0d8fbf551179454",
+      "bytes": 7297
+    },
+    {
+      "path": "references/benchmarks.md",
+      "sha256": "30191e6781926155d8bcec81f9707002c976ff62927673074d2122086fec1ee5",
+      "bytes": 3781
+    }
+  ],
+  "closure": [
+    "opencli-plugins/tradingview",
+    "opencli-plugins/hyperliquid"
+  ],
+  "upstreamUnresolved": []
+}

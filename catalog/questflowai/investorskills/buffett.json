@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/buffett",
+  "name": "buffett",
+  "path": "skills/questflowai/investorskills/buffett",
+  "digest": "sha256:b24b2f978c38e4424e2ad275a9f68da82af8e1a0caac5a39c48c39f2404febee",
+  "bytes": 11244,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "10016432c521e6ba41b87e67abc9d4fc3f7a475e926ad15e062e525fb18513b8",
+      "bytes": 2467
+    },
+    {
+      "path": "invest.md",
+      "sha256": "86f514fe1b029669dbea36ad24d12ceee3d0987e586801e0e668408552c2b717",
+      "bytes": 8777
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

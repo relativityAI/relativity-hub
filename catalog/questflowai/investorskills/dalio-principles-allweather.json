@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/dalio-principles-allweather",
+  "name": "dalio-principles-allweather",
+  "path": "skills/questflowai/investorskills/dalio-principles-allweather",
+  "digest": "sha256:05f327a3a88e6496d5cdaf108c12c1331ce92eac347f203b922810e65a6f0f57",
+  "bytes": 8176,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "d1e6597c2b9e2aa19e74786f85f9c69a187156e8baabe5074fbed4e29ed10818",
+      "bytes": 1945
+    },
+    {
+      "path": "invest.md",
+      "sha256": "9a9e1cdfade16571391d9349da624f0ff047847d61cf5be76bc30ba37d0657f9",
+      "bytes": 6231
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

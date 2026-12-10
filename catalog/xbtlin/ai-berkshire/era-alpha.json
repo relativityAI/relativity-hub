@@ -1,0 +1,21 @@
+{
+  "id": "xbtlin/ai-berkshire/era-alpha",
+  "name": "era-alpha",
+  "path": "skills/xbtlin/ai-berkshire/era-alpha",
+  "digest": "sha256:4ac1b318ff108c5bcaef17717a157a9a51da635671d21bcaacfb347f215a1081",
+  "bytes": 7844,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "707e310a0a0677d18557aaaf0b98f326a6409aa84c21799476592b909c697098",
+      "bytes": 7844
+    }
+  ],
+  "closure": [
+    "tools"
+  ],
+  "upstreamUnresolved": [
+    "skills/era-alpha.md",
+    "AGENTS.md"
+  ]
+}

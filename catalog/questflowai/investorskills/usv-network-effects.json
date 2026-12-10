@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/usv-network-effects",
+  "name": "usv-network-effects",
+  "path": "skills/questflowai/investorskills/usv-network-effects",
+  "digest": "sha256:ca41f8766c9a6ddb71c7d1ced0d0d7d88a546ce88b55462e944c4e788cd10721",
+  "bytes": 7875,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "6edca35f24f2a94f4bb56b533f3e663f910c503b480c08aa05f280dbe6e7ea91",
+      "bytes": 1994
+    },
+    {
+      "path": "invest.md",
+      "sha256": "472b2e43807f4ad0962254d4fc1ed64184a34033da1abb2b06f938cac50cb6c6",
+      "bytes": 5881
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

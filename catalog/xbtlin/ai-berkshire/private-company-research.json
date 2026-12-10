@@ -1,0 +1,21 @@
+{
+  "id": "xbtlin/ai-berkshire/private-company-research",
+  "name": "private-company-research",
+  "path": "skills/xbtlin/ai-berkshire/private-company-research",
+  "digest": "sha256:4d0e9ec09db3012bc6c6518d5593cf80bd54c7a19313752c50ee342c045f4096",
+  "bytes": 46675,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "2b708ce0544985b0a0fcf292a76007fd51a4defe9456d0ae252ff4ecb8b153ac",
+      "bytes": 46675
+    }
+  ],
+  "closure": [
+    "tools"
+  ],
+  "upstreamUnresolved": [
+    "skills/private-company-research.md",
+    "AGENTS.md"
+  ]
+}

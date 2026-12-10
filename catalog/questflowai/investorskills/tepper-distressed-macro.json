@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/tepper-distressed-macro",
+  "name": "tepper-distressed-macro",
+  "path": "skills/questflowai/investorskills/tepper-distressed-macro",
+  "digest": "sha256:87bef395572803df7fe9bf0095e6038f5c29755ef997460d0f2be53656d9fc03",
+  "bytes": 9379,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "d088a177ccd41de495d936658bbc606b8cf628c218efba1288bc7246a70ebc5d",
+      "bytes": 1604
+    },
+    {
+      "path": "invest.md",
+      "sha256": "a98c5f4a48fa4edd729c092423b63efa5dfbe1da5842fc2772be7c627e075457",
+      "bytes": 7775
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

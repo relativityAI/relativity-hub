@@ -1,0 +1,59 @@
+{
+  "id": "himself65/finance-skills/sepa-strategy",
+  "name": "sepa-strategy",
+  "path": "skills/himself65/finance-skills/market-analysis/skills/sepa-strategy",
+  "digest": "sha256:9da3e862fe56d24bdf603abbddf320889f8543e7af3f714135bcc832251bbbbf",
+  "bytes": 44505,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "212b2d9f1fe419dc52973eaeed39a0a20736efca314e76dd02bcd358fc351905",
+      "bytes": 2591
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "00ee8f4b473ca038b17fd5000f3691afcf3c3cc1781c6920b66cce4ec9920c4b",
+      "bytes": 12855
+    },
+    {
+      "path": "references/entry-rules.md",
+      "sha256": "7f682cc72d3afef2e645975676fc7eae36af36644a785d2f58e987ead85a3281",
+      "bytes": 3789
+    },
+    {
+      "path": "references/fundamentals.md",
+      "sha256": "b077e99aa1bbce347f10cfd4d9ba9a304dbe56cd2cd478ceb683899dc7b16340",
+      "bytes": 3703
+    },
+    {
+      "path": "references/market-environment.md",
+      "sha256": "0788217ee8f5c85ba2c9641a2f2a4ce81ae0e885675340ce94a92dcbebbb4e2e",
+      "bytes": 3437
+    },
+    {
+      "path": "references/patterns.md",
+      "sha256": "c29837ff797105ac210dc24591bf77133347548ce172c3e5b79d24cb15ebed3c",
+      "bytes": 5383
+    },
+    {
+      "path": "references/position-sizing.md",
+      "sha256": "09a9253c47762d3a795bebf088c6593ee7dfdb6fe5d49d4a412e61fd5b59c5c5",
+      "bytes": 6660
+    },
+    {
+      "path": "references/stage-analysis.md",
+      "sha256": "4bfa452168ef956b2eba4cd3ee91e929982869825e0b4e89d826b3f6dcb93e1a",
+      "bytes": 2768
+    },
+    {
+      "path": "references/trend-template.md",
+      "sha256": "9d0695c971cd34f3b550185697d68b77a54b110515460386e5136d46dcd8e64a",
+      "bytes": 3319
+    }
+  ],
+  "closure": [
+    "opencli-plugins/tradingview",
+    "opencli-plugins/hyperliquid"
+  ],
+  "upstreamUnresolved": []
+}

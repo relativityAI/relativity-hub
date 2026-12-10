@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/shihanbing-macro-interest-analysis",
+  "name": "shihanbing-macro-interest-analysis",
+  "path": "skills/questflowai/investorskills/shihanbing-macro-interest-analysis",
+  "digest": "sha256:4d9c81de11e4e7465407f7a9f54acd2480a4a01936aba335bd14fab4a9f4a566",
+  "bytes": 7900,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "126efb4d44e2dd74a0ca5409cb9d7ca916fd25abf6ee9bdd189b3f2dbdea05a9",
+      "bytes": 1965
+    },
+    {
+      "path": "invest.md",
+      "sha256": "e27545aa74a5a698f43b547f9deeb74b2b74206d8f81b8662021364b557e2e63",
+      "bytes": 5935
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

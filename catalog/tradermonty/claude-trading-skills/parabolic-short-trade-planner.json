@@ -1,0 +1,535 @@
+{
+  "id": "tradermonty/claude-trading-skills/parabolic-short-trade-planner",
+  "name": "parabolic-short-trade-planner",
+  "path": "skills/tradermonty/claude-trading-skills/parabolic-short-trade-planner",
+  "digest": "sha256:160fecaa0f35a888ff7f8b2dcd078c55c58acc2290015ec12f4c134aa42cf79c",
+  "bytes": 471282,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "badabdceabcb4f8eb5cf9a418411c907b3e2cd5741c3c6a4c5e944d6bf0f1522",
+      "bytes": 10351
+    },
+    {
+      "path": "references/broker_capability_matrix.md",
+      "sha256": "ce4f44f2fc91f7e1a8c8fa188fc09d32178d5247c38ff351652e00b5c2076f07",
+      "bytes": 2180
+    },
+    {
+      "path": "references/intraday_trigger_playbook.md",
+      "sha256": "be392e92b3048a471d830578fa78528619e8c9c122d20bbd56d7687ed3d7267e",
+      "bytes": 4702
+    },
+    {
+      "path": "references/parabolic_short_methodology.md",
+      "sha256": "aebfed52b24494962b0b3ad2c71848f0614f082d2335f66d677b31113b3f1621",
+      "bytes": 2424
+    },
+    {
+      "path": "references/short_invalidation_rules.md",
+      "sha256": "addf216ea7445a3273b29d4f77dbf6bf705767d09deb56689a494090930d52d0",
+      "bytes": 2002
+    },
+    {
+      "path": "references/short_risk_management.md",
+      "sha256": "2a8cbb7e27887c00bf7dbc27eacf8e5f882d4fd2e70d7d7e5643f9d3e0deb7fe",
+      "bytes": 2663
+    },
+    {
+      "path": "references/smoke_test_runbook.md",
+      "sha256": "ea36fefcef0553e83c5309d53c87340cbbd59ba42de51fb78f15fef23246baf6",
+      "bytes": 21805
+    },
+    {
+      "path": "references/smoke_universe_diverse.csv",
+      "sha256": "64696710e535cb93d00aeaf5a3e5714631e4b9ce53e93395829e7e517beb14b3",
+      "bytes": 53
+    },
+    {
+      "path": "references/smoke_universe_relaxed.csv",
+      "sha256": "6eca3b69cc9c6c262ec2d38f75acdef48265523bc719f16b379b83a369958498",
+      "bytes": 44
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "fcce2073eb679a2c13b4a9ade9659ace52a7e99110f1676b1d8437a2b60390d9",
+      "bytes": 204
+    },
+    {
+      "path": "scripts/_fmp_compat.py",
+      "sha256": "c549cf54f9a620577b01af2707aa5832543586616c975cf08265966a677f5b67",
+      "bytes": 5935
+    },
+    {
+      "path": "scripts/_market_calendar.py",
+      "sha256": "766c86dc5bbb56b8a9a7467e39aa8cc45e26e1364ba25a8d65e4053ee8813274",
+      "bytes": 15728
+    },
+    {
+      "path": "scripts/adapters/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/adapters/alpaca_inventory_adapter.py",
+      "sha256": "bd2cf14df726a02da0264231b58747e535107ca95b37292fba2138fa3a254f6a",
+      "bytes": 3978
+    },
+    {
+      "path": "scripts/adapters/alpaca_market_data_adapter.py",
+      "sha256": "bddf30e1f3fd77aaa1dc633962991d0fc077d0b9b2f6c364078cdf7ae72885e7",
+      "bytes": 6611
+    },
+    {
+      "path": "scripts/adapters/fixture_market_data_adapter.py",
+      "sha256": "9b3d6526c0cade872755a92509567917a8cc432d882d7248cf131f04a77285c2",
+      "bytes": 3108
+    },
+    {
+      "path": "scripts/adapters/market_data_adapter.py",
+      "sha256": "f66903bfb0b2eaa06d4fdacba8866c46f2ed96c1bfbeed448a9b0a27a92c51ed",
+      "bytes": 2286
+    },
+    {
+      "path": "scripts/bar_normalizer.py",
+      "sha256": "38ea35bf515b03ac6b9634a760c4a73e02b2e3db4cce21b4eea737277eb23d83",
+      "bytes": 3038
+    },
+    {
+      "path": "scripts/broker_short_inventory_adapter.py",
+      "sha256": "de0644bee292019b92623e385df3fd2b21e027ee7fe1d8d13b0fc313139d1bbd",
+      "bytes": 3360
+    },
+    {
+      "path": "scripts/calculators/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/calculators/acceleration_calculator.py",
+      "sha256": "fc08be9f050852e400fb43a6e47a9ebc359c861e6b848c7dc5bd4b89051fda72",
+      "bytes": 3285
+    },
+    {
+      "path": "scripts/calculators/atr_calculator.py",
+      "sha256": "f857a9a9c52ab8d73551060f2766c72c06337c8da9a6dd10784071f43624b570",
+      "bytes": 1362
+    },
+    {
+      "path": "scripts/calculators/liquidity_metrics_calculator.py",
+      "sha256": "5cf75f76482cdeafc1fc697814321bab6eee6c678fa1e53517d47621c690d10d",
+      "bytes": 1808
+    },
+    {
+      "path": "scripts/calculators/ma_extension_calculator.py",
+      "sha256": "a1ad80a2f4f1286175542f1e7a5319cf54f457044fc954d99feb56c3e6b40477",
+      "bytes": 2609
+    },
+    {
+      "path": "scripts/calculators/parabolic_score_calculator.py",
+      "sha256": "71ea83fda04a3c7229bc301eed0fba6242cdb19f905180e59a0641b5f4ac1093",
+      "bytes": 3945
+    },
+    {
+      "path": "scripts/calculators/range_expansion_calculator.py",
+      "sha256": "286ea6ec9ce37805a60c68c27704b8ef6a50a605bac81108786481316e90b0c8",
+      "bytes": 1717
+    },
+    {
+      "path": "scripts/check_live_apis.py",
+      "sha256": "e551924fae2b781088f78e1ca72f57634fd6f2ef6248367c63d7dd2d255919c2",
+      "bytes": 12877
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "6c21d6d6dd1edd08501ae9cbdbe0525bf1cdee0944e1f49847f545634eb81275",
+      "bytes": 30006
+    },
+    {
+      "path": "scripts/generate_pre_market_plan.py",
+      "sha256": "51195a9036873ade5c0b7a7f094d008056ba7192886c411ccae801c4fd4f3b67",
+      "bytes": 13164
+    },
+    {
+      "path": "scripts/intraday_evaluators/__init__.py",
+      "sha256": "c3c0880631b1580c2741b3504dee9e74762f54e9bf68f9163cc512148108561b",
+      "bytes": 276
+    },
+    {
+      "path": "scripts/intraday_evaluators/first_red_evaluator.py",
+      "sha256": "fd9ea89b26aac50d9c9b507199c278383236fbbd046a89c973aed6db71d30a46",
+      "bytes": 4025
+    },
+    {
+      "path": "scripts/intraday_evaluators/orl_evaluator.py",
+      "sha256": "a514ddc15934bcaf6ca9f13f4ab0f13a7a96ba74d6f84621fd46ebc9ad1755fe",
+      "bytes": 5463
+    },
+    {
+      "path": "scripts/intraday_evaluators/vwap_fail_evaluator.py",
+      "sha256": "13f7d405371e7919d0f88c5c9d7ef1fbea56c6cbde3ef03fe29b0e1c0075c297",
+      "bytes": 6094
+    },
+    {
+      "path": "scripts/intraday_size_resolver.py",
+      "sha256": "4f8ac37eab039c0308ed448100e36d2826f3979f20fdee98296febb7dc70c843",
+      "bytes": 2638
+    },
+    {
+      "path": "scripts/intraday_state_machine.py",
+      "sha256": "c474337c00f1c3d802451ed2b2a774f0999f3fe637c7b30160acab73e25a113f",
+      "bytes": 1809
+    },
+    {
+      "path": "scripts/intraday_state_store.py",
+      "sha256": "977a8c493c963a1972077d48f38016678c5d3950ca0198b93bac8de855f7937e",
+      "bytes": 2049
+    },
+    {
+      "path": "scripts/invalidation_rules.py",
+      "sha256": "5248e37755627f9a43b25bde65f6b107a2311ebd4c416dc7fd9910e36e93dfd1",
+      "bytes": 3075
+    },
+    {
+      "path": "scripts/manual_reasons.py",
+      "sha256": "c5f4fd79204f1d1dce4f24667a7d65f90650ff8fa03d6b4167beedb5ac1f1b9a",
+      "bytes": 2375
+    },
+    {
+      "path": "scripts/market_clock.py",
+      "sha256": "8427c59d877e6cf44b9620ef0a06cc75252d6c9983ce215a3963bd973d0117c1",
+      "bytes": 2556
+    },
+    {
+      "path": "scripts/math_helpers.py",
+      "sha256": "51ca1fb236acccc6052f91a884d53348d23c61d34daf37e64c06acc21eddc61f",
+      "bytes": 3122
+    },
+    {
+      "path": "scripts/monitor_intraday_trigger.py",
+      "sha256": "826f4f2b8a94d56222a46fe49dcb66aa098fe735d82f3b7a6da02db23728d043",
+      "bytes": 10864
+    },
+    {
+      "path": "scripts/parabolic_report_generator.py",
+      "sha256": "269cf303dd364580aeff3999049976991d7d8d5e4256581bb38ac55d62241e3f",
+      "bytes": 8160
+    },
+    {
+      "path": "scripts/parabolic_scorer.py",
+      "sha256": "a999bedd1be7b39f97a1efddf2873dd7b78a2771cbb985ac0c7c1f20b3f9c40d",
+      "bytes": 3162
+    },
+    {
+      "path": "scripts/plan_builders/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/plan_builders/first_red_plan_builder.py",
+      "sha256": "3e9fdf4bf47402fc2a2d298d696a89e6ea1e33461ceaf8881a6639af64b72419",
+      "bytes": 916
+    },
+    {
+      "path": "scripts/plan_builders/orl_plan_builder.py",
+      "sha256": "a5b502f5bd2045a345d625f65fbdb8a739abc3e840bbfe8f579b17c9beb63dca",
+      "bytes": 986
+    },
+    {
+      "path": "scripts/plan_builders/vwap_fail_plan_builder.py",
+      "sha256": "744bc6f906a427c0c519e1b3cc4567543be51a617e325c41c7c66922c4a694e4",
+      "bytes": 907
+    },
+    {
+      "path": "scripts/screen_parabolic.py",
+      "sha256": "de90f2234fef71c625115d082a42881aff0bae9e35530632792110e8049ceeef",
+      "bytes": 33688
+    },
+    {
+      "path": "scripts/size_recipe_builder.py",
+      "sha256": "5a682ea392ca8f62ae937683093134d11b25f5fa4d7935c51999ebff0af75708",
+      "bytes": 3394
+    },
+    {
+      "path": "scripts/ssr_state_tracker.py",
+      "sha256": "e0b6dfc64d35ab13d13cb074ed27b3d8bf2d026e39d0db466f7971fa40f6a5fb",
+      "bytes": 3682
+    },
+    {
+      "path": "scripts/state_caps.py",
+      "sha256": "bee15e111c29ece9a17191ebce8f258727683d6819712fa2d4b12b48be0a50ab",
+      "bytes": 2497
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "5f9be5991209f6572e932f1b5d306fb5d1c266e817982d1ff54775b0dc41140c",
+      "bytes": 4713
+    },
+    {
+      "path": "scripts/tests/fixtures/dry_run_minimal.json",
+      "sha256": "1c3cc90faead3f8e45decc3895f052885c838404690dd8b7aa3476a85ad927f9",
+      "bytes": 15452
+    },
+    {
+      "path": "scripts/tests/fixtures/intraday_bars/first_red_clean.json",
+      "sha256": "8b038d7f213e6351003228729067f7c6f399c0da27d96ecc53c5ff83d117a971",
+      "bytes": 610
+    },
+    {
+      "path": "scripts/tests/fixtures/intraday_bars/first_red_invalidated.json",
+      "sha256": "63c47d765209c70a206e4ff68a97972a4517120202ec3b072dce54517f914ffa",
+      "bytes": 538
+    },
+    {
+      "path": "scripts/tests/fixtures/intraday_bars/first_red_same_bar_invalidation_wins.json",
+      "sha256": "62ec39d0d97191b2a6246da02ba8de8405239e12495fbbb9d6b795951afb523a",
+      "bytes": 614
+    },
+    {
+      "path": "scripts/tests/fixtures/intraday_bars/no_bars_yet.json",
+      "sha256": "5a7c605906fb15cc1a23d9bc163f11b88e3c88fc6d9d353958634b5a216d1657",
+      "bytes": 178
+    },
+    {
+      "path": "scripts/tests/fixtures/intraday_bars/orl_clean_break.json",
+      "sha256": "22a32b480309893d52c47470576b2da62f6765496cc6a40a6a34f87777535247",
+      "bytes": 617
+    },
+    {
+      "path": "scripts/tests/fixtures/intraday_bars/orl_invalidated.json",
+      "sha256": "4bfff4c0f25c1a91c51dd13c75e79abf487bbc931185ee3d3a0ffd78e605084c",
+      "bytes": 750
+    },
+    {
+      "path": "scripts/tests/fixtures/intraday_bars/orl_low_volume_no_fire.json",
+      "sha256": "b7fedf118e2168b55621aa6d029b643e0c5989b465493517b8d23180956d766b",
+      "bytes": 536
+    },
+    {
+      "path": "scripts/tests/fixtures/intraday_bars/vwap_full_fsm.json",
+      "sha256": "40901d45c9304efbf3d026eba98cd591c56d39989d690fb8c89a78fb944c6255",
+      "bytes": 959
+    },
+    {
+      "path": "scripts/tests/fixtures/intraday_bars/vwap_invalidated_after_trigger.json",
+      "sha256": "7381afe96e59a9e0de12fec191e98bce8b6121e1d90dac06f3988af77f769426",
+      "bytes": 892
+    },
+    {
+      "path": "scripts/tests/fixtures/phase2_plan_smoke.json",
+      "sha256": "918e6e78cc09575f89ff798e4dd64373e25571ad4fa609a12dad0a585655f77f",
+      "bytes": 2256
+    },
+    {
+      "path": "scripts/tests/test_acceleration.py",
+      "sha256": "971b519151505dff66e2c467d998fb30330757dfd3c05a0b3d7e0fb770977b84",
+      "bytes": 2373
+    },
+    {
+      "path": "scripts/tests/test_alpaca_market_data_adapter.py",
+      "sha256": "18e3874323254820b008475a6df851a4c12eb3db53d9f184aef312b5489f5767",
+      "bytes": 12584
+    },
+    {
+      "path": "scripts/tests/test_bar_normalizer.py",
+      "sha256": "b352dccf5cf0aa8d0d96bfd88a58adf3e58a20a3ec494a61f05a05e9be1a01d0",
+      "bytes": 2273
+    },
+    {
+      "path": "scripts/tests/test_broker_inventory.py",
+      "sha256": "b965a31c82f4efab9c9b7f3d82985ab84dc14d6daf36ecb9d63f53296ea96051",
+      "bytes": 6182
+    },
+    {
+      "path": "scripts/tests/test_check_live_apis.py",
+      "sha256": "4af36bbfb18f6914fefcf83c8a9db780189d8a26c6606baa79e030238af81ab9",
+      "bytes": 5283
+    },
+    {
+      "path": "scripts/tests/test_credential_diagnostics.py",
+      "sha256": "4cbd6916beb24c653f6fffb344a0d4e851ceef89807213a328e840f8af20ada7",
+      "bytes": 2645
+    },
+    {
+      "path": "scripts/tests/test_earnings_metadata.py",
+      "sha256": "6ad816a17dce8a4be3327f7803a22779ba224eac9aed67db4ff0f20cc66ec1f0",
+      "bytes": 6845
+    },
+    {
+      "path": "scripts/tests/test_first_red_evaluator.py",
+      "sha256": "f88327222038dff43d473e7dd41cb4bc890200fb337010d0577c0196de6a7fe8",
+      "bytes": 2895
+    },
+    {
+      "path": "scripts/tests/test_fixture_market_data_adapter.py",
+      "sha256": "b4a57eaf820dd6a194660f9934c69b19d84c1e37cb905b385e38da9c5feccd28",
+      "bytes": 7479
+    },
+    {
+      "path": "scripts/tests/test_fmp_client_stable.py",
+      "sha256": "1e4bec40f19c5dba03c3f95b9538e840c9a6bfb8f6a661c09193e07da109eb15",
+      "bytes": 4115
+    },
+    {
+      "path": "scripts/tests/test_generate_pre_market_plan.py",
+      "sha256": "6a4a83ee544b349417e9a2f5197a05f70240b8f79ffb52c986e3889f2d0c7ce2",
+      "bytes": 8052
+    },
+    {
+      "path": "scripts/tests/test_intraday_size_resolver.py",
+      "sha256": "0b0aae1a6bde91acea332684b557a6f79b785b43356e7d89fe51ddcef6ac5530",
+      "bytes": 4709
+    },
+    {
+      "path": "scripts/tests/test_intraday_state_machine.py",
+      "sha256": "1c39b4acb833e28ad58d3029df00a9071450007cb0aecbcb44a27192c6553ad2",
+      "bytes": 4046
+    },
+    {
+      "path": "scripts/tests/test_intraday_state_store.py",
+      "sha256": "1013d3ba8a1675fa01b52f64efed14ef6951566c4f7a97d70cdf3b33c4e04dac",
+      "bytes": 2753
+    },
+    {
+      "path": "scripts/tests/test_invalidation_rules.py",
+      "sha256": "94dca84d41a690b01ca37e6357c235c77e6ba69f2d0205ccd3fc99853f026bf2",
+      "bytes": 2565
+    },
+    {
+      "path": "scripts/tests/test_liquidity_metrics.py",
+      "sha256": "a155953d09583a2a9f88e1fc9c342e94eb069aa44f75b0a8d97e80df98e14366",
+      "bytes": 1330
+    },
+    {
+      "path": "scripts/tests/test_live_fail_closed.py",
+      "sha256": "74ffcf8d538aa1c584463946dfd10726f3e673981c0deb951f955da89db42db6",
+      "bytes": 7887
+    },
+    {
+      "path": "scripts/tests/test_ma_extension.py",
+      "sha256": "0c820e02ffb34cc66ef7ad08fca9e690de85ef0439ee549f1639b6180e9aaa5b",
+      "bytes": 1783
+    },
+    {
+      "path": "scripts/tests/test_manual_reasons.py",
+      "sha256": "ad091a9bd4977882e459d6e57acfbf8066ab6bfdc61764ef52dae0594d79356e",
+      "bytes": 2812
+    },
+    {
+      "path": "scripts/tests/test_market_calendar_contract.py",
+      "sha256": "8465cfddadb5ba32adb6ab75351309a7ca7bba7b6c8e1d1fcc7b29512f4bf0f0",
+      "bytes": 6484
+    },
+    {
+      "path": "scripts/tests/test_market_clock.py",
+      "sha256": "c8bf20f243c605dbdc969e81f7424ff15342435b8cd54189d9fdf55059c13f3a",
+      "bytes": 5566
+    },
+    {
+      "path": "scripts/tests/test_math_helpers.py",
+      "sha256": "c0e3f06e50301804a4ca91fb4a300f5173d7824c9325fb8ca664210fd6c85c9d",
+      "bytes": 2381
+    },
+    {
+      "path": "scripts/tests/test_missing_dependency_exit.py",
+      "sha256": "525105085d39e25bb0a2b10cf13dab875c22abc2c04fea67ac26c8e436ead41a",
+      "bytes": 4688
+    },
+    {
+      "path": "scripts/tests/test_monitor_intraday_smoke.py",
+      "sha256": "f8fdc364254d144d07bb13e36f10e63bdcfa3114dd9fbd66b30e8b3e84828a90",
+      "bytes": 4207
+    },
+    {
+      "path": "scripts/tests/test_one_shot_idempotency.py",
+      "sha256": "edd55debd417579086b11f62d6f5b06f0e7cb5b5551001450a512577b6decf44",
+      "bytes": 3593
+    },
+    {
+      "path": "scripts/tests/test_orl_evaluator.py",
+      "sha256": "e55c7556dc3f4381d8ca2d328f8d158a3c9a3ece16bc255938c93e228c3ccea3",
+      "bytes": 4500
+    },
+    {
+      "path": "scripts/tests/test_parabolic_score_calculator.py",
+      "sha256": "3a1162120ee0a94ab75b112e6e9ca6ca6f869039069d03bd332f6b8169b8b3a1",
+      "bytes": 1896
+    },
+    {
+      "path": "scripts/tests/test_plan_builders.py",
+      "sha256": "cb090e2b20d1965f73fc6ab507feaf89790135a5b3d1cb8eb1b2197984b5858f",
+      "bytes": 2949
+    },
+    {
+      "path": "scripts/tests/test_plan_gated_message.py",
+      "sha256": "c4923bf3e723267bcaacb3b9c297443c91d45179d6886604f14fd737a3e8f61c",
+      "bytes": 2127
+    },
+    {
+      "path": "scripts/tests/test_range_expansion.py",
+      "sha256": "97dd723153ff40d3acef24342ee81ab913e44238424d58488f2f23f004e04612",
+      "bytes": 1355
+    },
+    {
+      "path": "scripts/tests/test_report_generator.py",
+      "sha256": "b8b73b31542d1ffc2db24fd361366c123bc830e396927f940ddb35aff62b60ee",
+      "bytes": 9424
+    },
+    {
+      "path": "scripts/tests/test_schema_contract.py",
+      "sha256": "8f4240042334b2dae5469e21852a282476804d37d35c8bd3bf9198297ea21ae5",
+      "bytes": 8276
+    },
+    {
+      "path": "scripts/tests/test_scorer.py",
+      "sha256": "61c54553eeedbc911ce3def40515c3f75643f57aefa9f75dc910df8b6203c8f5",
+      "bytes": 2298
+    },
+    {
+      "path": "scripts/tests/test_screen_parabolic_smoke.py",
+      "sha256": "affc64ea37d95ac44108698ffe2e245c214997de56194d99caf89c3597c9de0e",
+      "bytes": 10897
+    },
+    {
+      "path": "scripts/tests/test_size_recipe.py",
+      "sha256": "b4eeb8df96651f004f0a9a17a1b3051115869f314b653cc13b3bc8c97a6839b0",
+      "bytes": 2542
+    },
+    {
+      "path": "scripts/tests/test_ssr_state_tracker.py",
+      "sha256": "da986056246570c6a40b36837e8dc71fba574186eea0bfb2bd3975cfc5a12cc2",
+      "bytes": 3252
+    },
+    {
+      "path": "scripts/tests/test_state_caps.py",
+      "sha256": "f27bffe519b8974416368d4bd2eeeb51310b2c8252a11b0ad9e0b704b96b7193",
+      "bytes": 2201
+    },
+    {
+      "path": "scripts/tests/test_vwap_fail_evaluator.py",
+      "sha256": "0356fb8565f960f01f6e39a8c01641a44095cdeffecf57bd74181de559d2439e",
+      "bytes": 2943
+    },
+    {
+      "path": "scripts/tests/test_zero_result_reasons.py",
+      "sha256": "d74ca5e556062e17b92d1c203566eb085ae70ec4e6f456af0d979c052d6941f3",
+      "bytes": 8418
+    },
+    {
+      "path": "scripts/vwap.py",
+      "sha256": "60026e8b71141d04a19cb58eeccc371e58cddaa2fc3bca935ad4943b05e2b9c6",
+      "bytes": 1576
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "screen_parabolic.py",
+    "generate_pre_market_plan.py",
+    "monitor_intraday_trigger.py",
+    "docs/en/getting-started.md#fmp-plans",
+    "tests/test_schema_contract.py",
+    "tests/test_monitor_intraday_smoke.py"
+  ]
+}

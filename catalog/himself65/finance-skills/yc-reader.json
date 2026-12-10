@@ -1,0 +1,47 @@
+{
+  "id": "himself65/finance-skills/yc-reader",
+  "name": "yc-reader",
+  "path": "skills/himself65/finance-skills/social-readers/skills/yc-reader",
+  "digest": "sha256:d7e0eca8381f624af98403b495c330f223e201640263fe559470392394cdfdcf",
+  "bytes": 19343,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "d8278d282bac280c866d46239d8d04f557dac1c245f1f95abd852ab9b32452f5",
+      "bytes": 2042
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "1172f3200a96c847f0f4ca57476a4230f6fba4b432c878f0ca2a2e361a520217",
+      "bytes": 7115
+    },
+    {
+      "path": "references/api_reference.md",
+      "sha256": "d7d4530c3e3c0fec529502b196c8aa17066e96183550e6ef81fabbc451ba534e",
+      "bytes": 10186
+    }
+  ],
+  "closure": [
+    "opencli-plugins/tradingview",
+    "opencli-plugins/hyperliquid"
+  ],
+  "upstreamUnresolved": [
+    "meta.json",
+    "companies/all.json",
+    "companies/top.json",
+    "companies/hiring.json",
+    "companies/nonprofit.json",
+    "companies/black-founded.json",
+    "hispanic-latino-founded.json",
+    "women-founded.json",
+    "winter-2026.json",
+    "spring-2026.json",
+    "fall-2025.json",
+    "batches/summer-2009/stripe.json",
+    "batches/winter-2009/airbnb.json",
+    "fintech.json",
+    "healthcare.json",
+    "ai.json",
+    "developer-tools.json"
+  ]
+}

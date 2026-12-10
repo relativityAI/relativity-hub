@@ -1,0 +1,48 @@
+{
+  "id": "tradermonty/claude-trading-skills/backtest-expert",
+  "name": "backtest-expert",
+  "path": "skills/tradermonty/claude-trading-skills/backtest-expert",
+  "digest": "sha256:ae1854a6eabafd21083e6c0882cc6dfd620fd3d2047aeb47b8e3212272e3487d",
+  "bytes": 85525,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "f2c9ce6501b574cdf1cc35b757b5dfc3cb5e234222af84e67ce07775dfdc689d",
+      "bytes": 10521
+    },
+    {
+      "path": "references/failed_tests.md",
+      "sha256": "84fe35cd098a2d2fdc000d68f2277d9474aa7cdcd5a0f1b6566b78e7a77ef34e",
+      "bytes": 7826
+    },
+    {
+      "path": "references/methodology.md",
+      "sha256": "eb2a73ca5cab78c19572c23ad102e414983f513db89d4fcce9ff59735fde8ac6",
+      "bytes": 7251
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "73634381ea0c101acafd6fe5bcea1a7a111af65b6c0cab4ad8a998476db095ec",
+      "bytes": 70
+    },
+    {
+      "path": "scripts/evaluate_backtest.py",
+      "sha256": "cffb9ae1e2a619c9722af38dbf5d831cb04bef961f295695796f992309b79e06",
+      "bytes": 22722
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "e10033aa10fcd683aa69ac2c5c53894c63194fd884ce6a06c6cac6013bd57822",
+      "bytes": 690
+    },
+    {
+      "path": "scripts/tests/test_evaluate_backtest.py",
+      "sha256": "6aa5c7c7c3b91f9f551390a3536d5e9024145e9c995925cf0002616249e825de",
+      "bytes": 36445
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": []
+}

@@ -1,0 +1,36 @@
+{
+  "id": "AlphaGBM/skills/alphagbm-dividend-strategy",
+  "name": "alphagbm-dividend-strategy",
+  "path": "skills/AlphaGBM/skills/stocks/alphagbm-dividend-strategy",
+  "digest": "sha256:550683abcfaef9a448da7b0b480774b665bedebbce79fc4dc7866c399af93deb",
+  "bytes": 65224,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "b80a0f6557d2ae189ce4b585994dbf6c368a71fc24020950632ecd2a0281c939",
+      "bytes": 7053
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "b8c188371fad88507751704676122af6672fd5b3d0d1198f812f6187ba8db3ce",
+      "bytes": 292
+    },
+    {
+      "path": "references/access.md",
+      "sha256": "82b808c359c670edca09dccf1281e56c5164dedce2bc4ea2b20adb2dbd47d5cf",
+      "bytes": 2461
+    },
+    {
+      "path": "scripts/review_engine.py",
+      "sha256": "9a2d167ca5ef7e6e284091c36701ce75ff8bc429228daa2ba1910dc1f9f9c062",
+      "bytes": 16028
+    },
+    {
+      "path": "scripts/run.py",
+      "sha256": "9e01df32d7fbc632bf16673fd7fb029d2e2c9a950a91045e271d92207de1d24a",
+      "bytes": 39390
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

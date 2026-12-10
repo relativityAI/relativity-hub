@@ -1,0 +1,52 @@
+{
+  "id": "tradermonty/claude-trading-skills/edge-signal-aggregator",
+  "name": "edge-signal-aggregator",
+  "path": "skills/tradermonty/claude-trading-skills/edge-signal-aggregator",
+  "digest": "sha256:722c0e031f4cdc41589aa73dbdedbec3678f5225a1e5b26401d3c1f6e24869bd",
+  "bytes": 141694,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "355c21267d5d12459c872ff3d49e0f372caf4d1e9a570f329365f336d8d6e7db",
+      "bytes": 11925
+    },
+    {
+      "path": "assets/default_weights.yaml",
+      "sha256": "1fa40310f5a02f1dedecf19adfa6105963a5686219444586ae75e45d9ed83874",
+      "bytes": 1254
+    },
+    {
+      "path": "references/signal-weighting-framework.md",
+      "sha256": "40fc5a8dca07cca95c2ae5ff41b8b3365f3292153f0f9ef0397b79ea1fafbca9",
+      "bytes": 7525
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "71ec7989f88a466d6dd6217a88a055e968c81bd98d9a386ba69d04ddf256e78b",
+      "bytes": 123
+    },
+    {
+      "path": "scripts/aggregate_signals.py",
+      "sha256": "0317cd0dcc880f713e7209d4823f26c36a2ab0aeba3b527b81e0acad2ae7ea56",
+      "bytes": 64204
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "a2bbad28943304549a15ba68690f5c8d0470fc6418c879bf8205eb86c88b839b",
+      "bytes": 276
+    },
+    {
+      "path": "scripts/tests/test_aggregate_signals.py",
+      "sha256": "1edafc5ad6a420a524a6bc43cee3dc9e3ab861ba49034373a23c8bb5c74493ed",
+      "bytes": 56387
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "reports/",
+    "edge_signal_aggregator_YYYY-MM-DD_HHMMSS.json",
+    "edge_signal_aggregator_YYYY-MM-DD_HHMMSS.md"
+  ]
+}

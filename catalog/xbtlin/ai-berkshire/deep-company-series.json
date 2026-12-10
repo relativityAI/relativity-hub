@@ -1,0 +1,23 @@
+{
+  "id": "xbtlin/ai-berkshire/deep-company-series",
+  "name": "deep-company-series",
+  "path": "skills/xbtlin/ai-berkshire/deep-company-series",
+  "digest": "sha256:f08228f8052c93f2b27c8e12ca34edd47bb2538a4f4179f992040def6ab7b019",
+  "bytes": 15805,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "e98f1c19023f5515ff5be0f5796cb529d3ca9a7dd5ed50e992495cbe17641d2d",
+      "bytes": 15805
+    }
+  ],
+  "closure": [
+    "tools"
+  ],
+  "upstreamUnresolved": [
+    "skills/deep-company-series.md",
+    "AGENTS.md",
+    "reports/腾讯/《看懂腾讯》/",
+    "00-系列说明.md"
+  ]
+}

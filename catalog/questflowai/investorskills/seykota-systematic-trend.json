@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/seykota-systematic-trend",
+  "name": "seykota-systematic-trend",
+  "path": "skills/questflowai/investorskills/seykota-systematic-trend",
+  "digest": "sha256:9da25c25f0ec53f433447a87c2a5a2f5b23c66c9432bec969ace4e47c8bf743c",
+  "bytes": 8091,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "e590d55d5b30c33efa5ed7c4f203ef4ef4d0ea152a4dbebc413a9f81b9041068",
+      "bytes": 1551
+    },
+    {
+      "path": "invest.md",
+      "sha256": "340dc552129f1e0b830c97a74c2efebf717de5908d8f5340411b9583d4fa619e",
+      "bytes": 6540
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

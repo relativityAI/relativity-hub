@@ -1,0 +1,46 @@
+{
+  "id": "tradermonty/claude-trading-skills/weekly-performance-digest",
+  "name": "weekly-performance-digest",
+  "path": "skills/tradermonty/claude-trading-skills/weekly-performance-digest",
+  "digest": "sha256:7c1274d5f09029fa44e73afc0ae77140950b489280545eea5b31a9c8d0e58bf2",
+  "bytes": 54092,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "55f8208f26c4ba4aa1ff953892067d30f093d70ec6ccd18392cdd888e8ff3cd3",
+      "bytes": 6265
+    },
+    {
+      "path": "references/weekly-digest-metrics.md",
+      "sha256": "7e8d724190560092b89737742814264d224e4f69c7351789acec56ebee076e2c",
+      "bytes": 3796
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "71ec7989f88a466d6dd6217a88a055e968c81bd98d9a386ba69d04ddf256e78b",
+      "bytes": 123
+    },
+    {
+      "path": "scripts/generate_weekly_digest.py",
+      "sha256": "a2a2fd82375ae5bcdc2e27e1ed655cf14b4ce12aa4eb7382aa174052507762cc",
+      "bytes": 24022
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "d1f587ffa7d5b7cc129d93d65850d7685ac6a47739584f4929288a0315eb5a0a",
+      "bytes": 238
+    },
+    {
+      "path": "scripts/tests/test_generate_weekly_digest.py",
+      "sha256": "348125676b5d987f0fde9b4116da6f00fe167ea18ad246f2e488eef5c9a34c99",
+      "bytes": 19648
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "state/theses/",
+    "n/a"
+  ]
+}

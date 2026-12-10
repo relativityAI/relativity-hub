@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/darvas-box",
+  "name": "darvas-box",
+  "path": "skills/questflowai/investorskills/darvas-box",
+  "digest": "sha256:d0bcf726099f807ba17f0e349389b788dd47b392a3542a55b85bc8a0be66ccb4",
+  "bytes": 9861,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "68b26826cfbb329a0164b0c738de758bb07342dcb517fc6ee81cf4e26deb7d88",
+      "bytes": 2274
+    },
+    {
+      "path": "invest.md",
+      "sha256": "f2679e86bd48708f5d378f05c333e7f382932bc70bc0df6987bd5cb5b5173262",
+      "bytes": 7587
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

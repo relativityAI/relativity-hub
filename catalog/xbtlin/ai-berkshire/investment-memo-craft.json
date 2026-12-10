@@ -1,0 +1,27 @@
+{
+  "id": "xbtlin/ai-berkshire/investment-memo-craft",
+  "name": "investment-memo-craft",
+  "path": "skills/xbtlin/ai-berkshire/investment-memo-craft",
+  "digest": "sha256:b517b850ff7df3a8280ef47ebdb2acbbb6f822a063a713e6f923c764196363e2",
+  "bytes": 10168,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "2d6217f3589fc394e621f50ceb29ec7917f59c898870ed19db9d97d5ab8f4576",
+      "bytes": 9941
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "a71e20f099588f0dbafd542184f0ce70b3f5e4c974c4ab4e3169ad3e1822c242",
+      "bytes": 227
+    }
+  ],
+  "closure": [
+    "tools"
+  ],
+  "upstreamUnresolved": [
+    "skills/investment-memo-craft.md",
+    "公司名研究报告-YYYYMMDD.md",
+    "report_audit.py"
+  ]
+}

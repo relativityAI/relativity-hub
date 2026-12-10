@@ -1,0 +1,29 @@
+{
+  "id": "Jakeschincariol/day-trader-skill/trader-news",
+  "name": "trader-news",
+  "path": "skills/Jakeschincariol/day-trader-skill/trader-news",
+  "digest": "sha256:4a8bf78d9f731cc50c33ec85518a336059a88fdcf1f796f548112f37713cae22",
+  "bytes": 27813,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "6a26283452c15ac9001c8f41633cab829abd2e6d6c7ccc95d7d26af39ec6319b",
+      "bytes": 5346
+    },
+    {
+      "path": "news.py",
+      "sha256": "bf9e12a9c5962de3f661bf334e76f4df417a39879ff067426b338b7a063c71f3",
+      "bytes": 22467
+    }
+  ],
+  "closure": [
+    "tests/fixtures/trader-scanner"
+  ],
+  "upstreamUnresolved": [
+    "trader/watchlist.json",
+    "trader/plan.json",
+    "trader/portfolio.json",
+    "trader/config.json",
+    "trader/state/news.json"
+  ]
+}

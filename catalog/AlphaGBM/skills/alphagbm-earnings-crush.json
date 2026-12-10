@@ -1,0 +1,21 @@
+{
+  "id": "AlphaGBM/skills/alphagbm-earnings-crush",
+  "name": "alphagbm-earnings-crush",
+  "path": "skills/AlphaGBM/skills/options/alphagbm-earnings-crush",
+  "digest": "sha256:51fa48172dd9843f0dff6d425bc727f85ae1a33e6eb37ff6d63753067dcacf6c",
+  "bytes": 10079,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "f96f1de31043878662c017e7759dec4f65f9f7563f3d70bc37c7326ee23ba0da",
+      "bytes": 5740
+    },
+    {
+      "path": "references/legacy.md",
+      "sha256": "51f92289b42c8259cf97a71c7f557b37a923c524d76c2fb05d06e96395eac718",
+      "bytes": 4339
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

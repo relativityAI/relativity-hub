@@ -1,0 +1,34 @@
+{
+  "id": "himself65/finance-skills/opencli-reader",
+  "name": "opencli-reader",
+  "path": "skills/himself65/finance-skills/social-readers/skills/opencli-reader",
+  "digest": "sha256:c2e3c1731ffc165ddccf0fa6e86b528b7edc107334dea61b37af9b97a4a0dd96",
+  "bytes": 27190,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "150a338746b7e167f4adc382e1afee405b3c5b37f91c4a7bc33dfdc8a5a8808e",
+      "bytes": 3396
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "0a8520026416d4d52b4ca7dd69fbc29c0767425581836d45d517390f8980d6a2",
+      "bytes": 11747
+    },
+    {
+      "path": "references/discovery.md",
+      "sha256": "1032da179970663ef0436dedb215844a790dbc14ee74fedca0631a74a0b126ec",
+      "bytes": 5196
+    },
+    {
+      "path": "references/finance-sources.md",
+      "sha256": "357511208bbf4759cbaac55125b29c37fe38b9cd3e57dc7b9ad05b18fb69a530",
+      "bytes": 6851
+    }
+  ],
+  "closure": [
+    "opencli-plugins/tradingview",
+    "opencli-plugins/hyperliquid"
+  ],
+  "upstreamUnresolved": []
+}

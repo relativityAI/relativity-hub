@@ -1,0 +1,23 @@
+{
+  "id": "xbtlin/ai-berkshire/financial-data",
+  "name": "financial-data",
+  "path": "skills/xbtlin/ai-berkshire/financial-data",
+  "digest": "sha256:0313e9108d1d99496b7da3554e4a68c94cbd00572e3d355d1b76d7fbbeb712b0",
+  "bytes": 8669,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "fb051c5b6026ac992daf495a5b5c7f3c41114e8228f326ac508af9d0d6e9bf59",
+      "bytes": 8669
+    }
+  ],
+  "closure": [
+    "tools"
+  ],
+  "upstreamUnresolved": [
+    "skills/financial-data.md",
+    "AGENTS.md",
+    "local/finmind_token.txt",
+    "local/"
+  ]
+}

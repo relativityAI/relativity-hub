@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "day-trader-skill",
+      "repo": "Jakeschincariol/day-trader-skill",
+      "branch": "main",
+      "subpath": ".",
+      "label": "Day Trader Skills",
+      "description": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.",
+      "category": "trading",
+      "enabled": true,
+      "mirrorTools": false,
+      "extraPaths": ["tests/fixtures/trader-scanner"],
+      "exclude": ["tests/**"],
+      "stars": 11663
+    },
+    {
+      "id": "claude-trading-skills",
+      "repo": "tradermonty/claude-trading-skills",
+      "branch": "main",
+      "subpath": "skills",
+      "label": "Claude Trading Skills",
+      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+      "category": "trading",
+      "enabled": true,
+      "mirrorTools": false,
+      "extraPaths": ["examples/workflows"],
+      "exclude": [],
+      "stars": 10520
+    },
+    {
+      "id": "finance-skills",
+      "repo": "himself65/finance-skills",
+      "branch": "main",
+      "subpath": "plugins",
+      "label": "Finance Skills",
+      "description": "A collection of skills for AI financial analysis.",
+      "category": "market-analysis",
+      "enabled": true,
+      "mirrorTools": false,
+      "extraPaths": ["opencli-plugins/tradingview", "opencli-plugins/hyperliquid"],
+      "exclude": [],
+      "stars": 3663
+    },
+    {
+      "id": "ai-berkshire",
+      "repo": "xbtlin/ai-berkshire",
+      "branch": "main",
+      "subpath": "codex-skills",
+      "label": "AI Berkshire (价值投资)",
+      "description": "AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。",
+      "category": "value-investing",
+      "enabled": true,
+      "mirrorTools": true,
+      "extraPaths": ["tools"],
+      "exclude": [],
+      "stars": 17414
+    },
+    {
+      "id": "investorskills",
+      "repo": "questflowai/investorskills",
+      "branch": "main",
+      "subpath": "skills",
+      "label": "Investor Skills",
+      "description": "Investor Skills is an open-source library that turns durable investing judgment into portable, structured formats for humans and AI finance agents.",
+      "category": "investing-wisdom",
+      "enabled": true,
+      "mirrorTools": false,
+      "extraPaths": [],
+      "exclude": [],
+      "stars": 1962
+    },
+    {
+      "id": "awesome-finance-skills",
+      "repo": "RKiding/Awesome-finance-skills",
+      "branch": "main",
+      "subpath": "skills",
+      "label": "Awesome Finance Skills",
+      "description": "A collection of Awesome Finance Agent Skills for free and easy to start | 一系列开源免费的金融分析Agent Skills",
+      "category": "finance-agents",
+      "enabled": true,
+      "mirrorTools": false,
+      "extraPaths": [],
+      "exclude": [],
+      "stars": 3159
+    },
+    {
+      "id": "alphagbm-skills",
+      "repo": "AlphaGBM/skills",
+      "branch": "main",
+      "subpath": "skills",
+      "label": "AlphaGBM Skills",
+      "description": "Open-source AI agent skills for stock analysis, options research and financial research in Claude Code and Cursor. Explicit data, access and usage limits.",
+      "category": "research",
+      "enabled": true,
+      "mirrorTools": false,
+      "extraPaths": [],
+      "exclude": [],
+      "stars": 3396
+    }
+  ]
+}

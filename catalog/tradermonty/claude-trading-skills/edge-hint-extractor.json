@@ -1,0 +1,55 @@
+{
+  "id": "tradermonty/claude-trading-skills/edge-hint-extractor",
+  "name": "edge-hint-extractor",
+  "path": "skills/tradermonty/claude-trading-skills/edge-hint-extractor",
+  "digest": "sha256:67310f9f9e8172e09a403ead85e0e3f067ddd640de9219bf05ce57a63c35cb90",
+  "bytes": 37233,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "875efa932dbd1df3d2a59df5c5bd9e38ee27969787a5aeb636957f5e90116b3a",
+      "bytes": 2653
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "b553447391b0e0056c8c27dec51d53506134cc412069850b096922d176d2e3fa",
+      "bytes": 239
+    },
+    {
+      "path": "references/hints_schema.md",
+      "sha256": "5647b4255200a0f7ea76327d3c47e414a4488651386f13ae10a2a1493236a8c9",
+      "bytes": 1717
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "71ec7989f88a466d6dd6217a88a055e968c81bd98d9a386ba69d04ddf256e78b",
+      "bytes": 123
+    },
+    {
+      "path": "scripts/build_hints.py",
+      "sha256": "3566c5c52e438d02d75b55c7d57e41b27b5d72c08ccce5847fa2b8515a1d3028",
+      "bytes": 19385
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "70cd74f9558d6316e3cb07198b48ba38d1f27f1a15e47015a98319b3825e3e9a",
+      "bytes": 147
+    },
+    {
+      "path": "scripts/tests/test_build_hints.py",
+      "sha256": "b622b3cf377c3b001520f22e9f86a85a4fac0486bd38a345a99ca7aa04dfaff3",
+      "bytes": 12969
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "hints.yaml",
+    "market_summary.json",
+    "anomalies.json",
+    "news_reactions.csv",
+    "news_reactions.json",
+    "reports/edge_hint_extractor/hints.yaml"
+  ]
+}

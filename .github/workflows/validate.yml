@@ -1,0 +1,24 @@
+name: validate
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # sources.json shape, every mirrored/first-party skill (frontmatter,
+      # symlink/traversal/size, reference closure), index.json schema + digest
+      # agreement, catalog presence, README table lint — one readable report.
+      - name: Validate everything
+        run: node scripts/validate.mjs

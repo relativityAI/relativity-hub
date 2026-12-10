@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/einhorn-forensic-short",
+  "name": "einhorn-forensic-short",
+  "path": "skills/questflowai/investorskills/einhorn-forensic-short",
+  "digest": "sha256:a08150c3505eb3e5527c9fd908c02d2f74ab079dc95415f221e80abfbf28385d",
+  "bytes": 8110,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "4efe7229e844ec78f9be07d31162a197a6e1be978a9b345a8bd39e8870ffba22",
+      "bytes": 1925
+    },
+    {
+      "path": "invest.md",
+      "sha256": "6748235618596df8c0cde1e1370da337c4e29cb00045b35d778ed5cafcd95b1b",
+      "bytes": 6185
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

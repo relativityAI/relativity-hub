@@ -1,0 +1,191 @@
+{
+  "id": "RKiding/Awesome-finance-skills/alphaear-predictor",
+  "name": "alphaear-predictor",
+  "path": "skills/RKiding/Awesome-finance-skills/alphaear-predictor",
+  "digest": "sha256:13f0a3c6092e50a5102bb8328dae5b1e5b30409c29229635e8882adcef34c9dc",
+  "bytes": 1584773,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "cbba615e281bee983651a8cc5c2e1f30c961156b767ce661aa29adbd74908953",
+      "bytes": 2124
+    },
+    {
+      "path": "references/PROMPTS.md",
+      "sha256": "e97e69bbc2aa5c8003eaa47e7da93588b08d174717a3426ebaf3d44d4e1400d3",
+      "bytes": 1055
+    },
+    {
+      "path": "scripts/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/forecast_agent.py",
+      "sha256": "40ed46a1f6eab663ce4c1f72e295a0bd59153c2514af7ad70e491d34b33e81f1",
+      "bytes": 3000
+    },
+    {
+      "path": "scripts/json_utils.py",
+      "sha256": "2ec52de0a706f64b3466f490dc3f12ad8241f20fa316e858f7e3393afb3062d9",
+      "bytes": 6300
+    },
+    {
+      "path": "scripts/kronos_predictor.py",
+      "sha256": "32859c9559e99aba9171d009449856df2608297939dfd344dc2d743c83360445",
+      "bytes": 7816
+    },
+    {
+      "path": "scripts/predictor/exports/models/kronos_news_v1_20260101_0015.pt",
+      "sha256": "f2b166b4db02bb63981e1723a210761b314ae0722fea1e477c431b986d53850f",
+      "bytes": 1283533
+    },
+    {
+      "path": "scripts/predictor/model/__init__.py",
+      "sha256": "14193881034a621332145ee900e18cda79f72f65b2a2dc98059f8da5305ed336",
+      "bytes": 394
+    },
+    {
+      "path": "scripts/predictor/model/kronos.py",
+      "sha256": "b339c8685f40322663eb6c3f0d56dc91e64b65fae1f9cc22e414d6c76b9c7b78",
+      "bytes": 31093
+    },
+    {
+      "path": "scripts/predictor/model/module.py",
+      "sha256": "91e8ff4ea1d77a95e39be79a217c360165e585d90475c7a8369c2833953ba181",
+      "bytes": 22847
+    },
+    {
+      "path": "scripts/prompts/fin_agent.py",
+      "sha256": "a30cb03a7264b344142a6a6c20f187658d2ba87ff5bb13965aad228eae501f72",
+      "bytes": 6710
+    },
+    {
+      "path": "scripts/prompts/forecast_analyst.py",
+      "sha256": "93bd57ad3dac37ce8975feb8b66dde859279e23cb7db1ce3dad99232ddbfbd00",
+      "bytes": 1904
+    },
+    {
+      "path": "scripts/prompts/intent_agent.py",
+      "sha256": "525c69e8c377e358035c636c285acc1448fd9a59166816740309a804d91a1c2a",
+      "bytes": 2240
+    },
+    {
+      "path": "scripts/prompts/isq_prompt_generator.py",
+      "sha256": "38b3f53f2dbada2776fd8ada8cae9add20e7413355a4613ce4055f307bacaa97",
+      "bytes": 1821
+    },
+    {
+      "path": "scripts/prompts/report_agent.py",
+      "sha256": "fa0c4ad1d6b0960c77faf75dea8e8498e229007476571c6a575c73560a55ff7e",
+      "bytes": 18529
+    },
+    {
+      "path": "scripts/prompts/trend_agent.py",
+      "sha256": "73c12f7198857ba0f779bb1045b73ab9653d143806d37ff2801ef36b2151a4a9",
+      "bytes": 7534
+    },
+    {
+      "path": "scripts/prompts/visualizer.py",
+      "sha256": "3770fb21c1a8d1dd34c1ff5d614061e4194ad18d020ef89c7be116ccab7012c3",
+      "bytes": 2028
+    },
+    {
+      "path": "scripts/schema/isq_template.py",
+      "sha256": "2bf63b07a6b53600301a933535fa803a851e535c4686ee838b7dcfaae079dabc",
+      "bytes": 13967
+    },
+    {
+      "path": "scripts/schema/models.py",
+      "sha256": "c7c1738a8dfe643db928a93dfd5e92b3276aac25a3faf1618fd38ea45c96e015",
+      "bytes": 6252
+    },
+    {
+      "path": "scripts/utils/__init__.py",
+      "sha256": "75c902eae79c725f91cb7c974d6c7711dc5a412996c67a56660e328b85321a35",
+      "bytes": 25
+    },
+    {
+      "path": "scripts/utils/database_manager.py",
+      "sha256": "5344226bed657c9c2d6915385371004ea1abd143dce243fd727e96dbd854bf11",
+      "bytes": 21840
+    },
+    {
+      "path": "scripts/utils/json_utils.py",
+      "sha256": "2ec52de0a706f64b3466f490dc3f12ad8241f20fa316e858f7e3393afb3062d9",
+      "bytes": 6300
+    },
+    {
+      "path": "scripts/utils/llm/capability.py",
+      "sha256": "40b215695e2b7519224773ec4b280d115770670d1ddfc37e3eea2d23e085e171",
+      "bytes": 2863
+    },
+    {
+      "path": "scripts/utils/llm/factory.py",
+      "sha256": "85065ea8a843075f86a2532d455e64dca2207b657b758196d89cff9fad9e67b0",
+      "bytes": 3717
+    },
+    {
+      "path": "scripts/utils/llm/router.py",
+      "sha256": "0a8dbfa1a9d8d2a5b62ca77bc5a78bbbb1e53706be9cf18a7290e7608649927a",
+      "bytes": 2875
+    },
+    {
+      "path": "scripts/utils/logging_setup.py",
+      "sha256": "2b0e1a87da39920ed0958e5f9915cf481dccc8016874c91acaf2a0403916eadc",
+      "bytes": 1072
+    },
+    {
+      "path": "scripts/utils/predictor/evaluation.py",
+      "sha256": "c00bbac8132e737bf81917ad79dbc1dfe902f66c9d8b1813649d4bad6cbec78d",
+      "bytes": 5723
+    },
+    {
+      "path": "scripts/utils/predictor/kline_generate.py",
+      "sha256": "83139d1249d2d797969be1207d0dab9f59f9d2563f28799da83b3d0918b39952",
+      "bytes": 7821
+    },
+    {
+      "path": "scripts/utils/predictor/model/__init__.py",
+      "sha256": "14193881034a621332145ee900e18cda79f72f65b2a2dc98059f8da5305ed336",
+      "bytes": 394
+    },
+    {
+      "path": "scripts/utils/predictor/model/kronos.py",
+      "sha256": "b339c8685f40322663eb6c3f0d56dc91e64b65fae1f9cc22e414d6c76b9c7b78",
+      "bytes": 31093
+    },
+    {
+      "path": "scripts/utils/predictor/model/module.py",
+      "sha256": "91e8ff4ea1d77a95e39be79a217c360165e585d90475c7a8369c2833953ba181",
+      "bytes": 22847
+    },
+    {
+      "path": "scripts/utils/predictor/training.py",
+      "sha256": "8cbc820f3142abce635dc9b8baf680434a3947219476cc5d430ed799549905a9",
+      "bytes": 18696
+    },
+    {
+      "path": "scripts/utils/search_tools.py",
+      "sha256": "839c578de49ee139f9c7a4d36cdcafddc833ef407f73fdb0e38e0c02abac6ad9",
+      "bytes": 29258
+    },
+    {
+      "path": "scripts/utils/stock_tools.py",
+      "sha256": "8db165681a6faf28a55767ed2409869cd20467a7b01f9fdb462a9bfa84b85c95",
+      "bytes": 10072
+    },
+    {
+      "path": "tests/test_predictor.py",
+      "sha256": "b7293345a8fb9a0b04f693bd709f838155a96634202ee3da8c049a1b7b835242",
+      "bytes": 1030
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": [
+    "exports/models",
+    "kronos_news_v1.pt",
+    "exports/models/",
+    "sentence-transformers/all-MiniLM-L6-v2"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "tradermonty/claude-trading-skills/manifoldbt-backtester",
+  "name": "manifoldbt-backtester",
+  "path": "skills/tradermonty/claude-trading-skills/manifoldbt-backtester",
+  "digest": "sha256:f453b45ab34a2e1dc11426def9eac240c06363e1c664ebaf7b4c6100e2cca53d",
+  "bytes": 72247,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "1fe1dc4cdcfdf77a08368fc9d2284f2b3a9454c1b50d3457caf6dca1c97e0958",
+      "bytes": 6335
+    },
+    {
+      "path": "references/metric_bridge.md",
+      "sha256": "d443f942dad0bab89c7562e9706c0003aec5646091227abf11137a2985348c2e",
+      "bytes": 4703
+    },
+    {
+      "path": "references/strategy_spec.md",
+      "sha256": "94698fd7abee488981bca316f02ed3e7d866f59aaf100227cb89c379315136c5",
+      "bytes": 3566
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "75ed95771e38385bdc5852a1393fb09a5e5dcbd0761c315d5f67b2fb72b6589e",
+      "bytes": 267
+    },
+    {
+      "path": "scripts/bridge.py",
+      "sha256": "5e190519001e0ec0bb417b356f6a6e8c40f559f46ee3d4a8c7e47468a445d908",
+      "bytes": 6720
+    },
+    {
+      "path": "scripts/round_trips.py",
+      "sha256": "7a4cd95e363330ff9cda3d8810f5dfd626705e310f911b1b69f3eb34bae0896e",
+      "bytes": 9769
+    },
+    {
+      "path": "scripts/run_backtest.py",
+      "sha256": "9252be2ecce04407a74d86c822ccbf4a1b7a73cf0d7619623e169e1dc2478532",
+      "bytes": 8281
+    },
+    {
+      "path": "scripts/spec.py",
+      "sha256": "c81cef10c0bf8c4d0e93313f532b1528162a9a0643ce3c95922051911696654e",
+      "bytes": 7464
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "a23db9fbf1d6200848086f8d2a06a99742b6aa44547d6900392e935e747cff23",
+      "bytes": 788
+    },
+    {
+      "path": "scripts/tests/test_bridge.py",
+      "sha256": "f31d7445082c08bc72a8cc911f122d836d46d745599290ae03c0811f42a604ec",
+      "bytes": 5258
+    },
+    {
+      "path": "scripts/tests/test_round_trips.py",
+      "sha256": "9e47f08d43ebe34bf03b98b3e0f59e669b0a01455fbb5159b1cb1a40bd1a6cca",
+      "bytes": 9485
+    },
+    {
+      "path": "scripts/tests/test_run_backtest.py",
+      "sha256": "72eb98d46aa42d8c2b72a797d8c652523fc01caac0444427bcbfccce564aecd3",
+      "bytes": 5084
+    },
+    {
+      "path": "scripts/tests/test_spec.py",
+      "sha256": "6d1f6e22d6c594c2350cc094cd41ef05fb02016863fae5ded0936e7c98bde8f4",
+      "bytes": 4527
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "spec.py",
+    "round_trips.py",
+    "bridge.py"
+  ]
+}

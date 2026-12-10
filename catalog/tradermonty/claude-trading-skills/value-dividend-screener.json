@@ -1,0 +1,147 @@
+{
+  "id": "tradermonty/claude-trading-skills/value-dividend-screener",
+  "name": "value-dividend-screener",
+  "path": "skills/tradermonty/claude-trading-skills/value-dividend-screener",
+  "digest": "sha256:3714a99df66dc96e6c4a9b93a95d92cef571cbc0ad7c1eea042435bd843a9e9f",
+  "bytes": 276445,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "4b8e3a4412835b569d5b92ef13999c1d7559668a3d7733c770b427038df6ea76",
+      "bytes": 15519
+    },
+    {
+      "path": "references/advanced_usage.md",
+      "sha256": "da4e4f08a0982f13dff161a403fa5b0eaaa472b36d930af7812c41f09fc50d94",
+      "bytes": 1632
+    },
+    {
+      "path": "references/fmp_api_guide.md",
+      "sha256": "e5184c6086e386e36bedfc9891f99dc11fdae331e25f924ab7b6d9768077997b",
+      "bytes": 9260
+    },
+    {
+      "path": "references/follow_up_questions.md",
+      "sha256": "119438bd41c146a37d10128ea9eeb7976a0a8791cbf2abf3939783cc04fe6a55",
+      "bytes": 975
+    },
+    {
+      "path": "references/performance_and_cost.md",
+      "sha256": "7b5bd11ab4422ee5eb224af2b051aa951af67ff50e83858559bd391157f4b10c",
+      "bytes": 1874
+    },
+    {
+      "path": "references/report_template.md",
+      "sha256": "e2ae74c81a54eff5ca5281b8b787de3283c271fb48f45651a6e98044fbf2374a",
+      "bytes": 2174
+    },
+    {
+      "path": "references/resource_descriptions.md",
+      "sha256": "cffc84dc0acea95e6553e3daa0fb95c2faee1d8ac825338eb40384443d28034c",
+      "bytes": 2503
+    },
+    {
+      "path": "references/screening_methodology.md",
+      "sha256": "c723c1deac1765a5806c677aadc2fc341ff5908f3f6c482cbf245782b048e91e",
+      "bytes": 9924
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "18b5cfdab437ba11fe037dff1efa4e25c2df2c991e2d07c3490b216ef8bb7b7c",
+      "bytes": 128
+    },
+    {
+      "path": "scripts/_price_bars.py",
+      "sha256": "311bab8b5067edd93e4e396a06802e33a2ce593f4e5afd6e391e727695d3c46e",
+      "bytes": 3577
+    },
+    {
+      "path": "scripts/dividend_history.py",
+      "sha256": "cb345ee9a655b917fd04b97d5ca88bd8822f19362e9623f9b059cb518a1826b4",
+      "bytes": 2037
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "dd8d92d85c1d70f34766f93fd25338b1dc612649c5af3608c9b16ef1ba0973a2",
+      "bytes": 23995
+    },
+    {
+      "path": "scripts/screen_dividend_stocks.py",
+      "sha256": "55972b62356989376e9fafb4e292e768bba3533658e436209fcf30f7e9ec66bc",
+      "bytes": 69848
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "7a3e473c4eec65931e2e1c00ad27ffd5a5c9da8f17ecaf49a03b9af80cb2bb9a",
+      "bytes": 382
+    },
+    {
+      "path": "scripts/tests/test_clients_and_pipeline.py",
+      "sha256": "eab1b11fc1132d576a68e262025fc5c4589d1a03ad1c9ac42329a7c26e98246d",
+      "bytes": 67476
+    },
+    {
+      "path": "scripts/tests/test_credential_diagnostics.py",
+      "sha256": "f2dee37f499f75fcba00f2c04dde6263914b8e61e70527cd77b0f3fedd53c911",
+      "bytes": 940
+    },
+    {
+      "path": "scripts/tests/test_dividend_sustainability.py",
+      "sha256": "d910ba4af3d0cec7991daf1bb6428bc3d02d0e0203da3c8a8eb32036fc4278ce",
+      "bytes": 13256
+    },
+    {
+      "path": "scripts/tests/test_finviz_export_contract.py",
+      "sha256": "5c67c9b595dac8eae86bdb5f8afe35e5aebd52680bf940bf9002d29fe610d0bc",
+      "bytes": 3523
+    },
+    {
+      "path": "scripts/tests/test_fmp_stable.py",
+      "sha256": "e1848b58a823a33203e92165bb51cbc13a76363ee8ed34b60a15b04eb1bfb2cb",
+      "bytes": 9835
+    },
+    {
+      "path": "scripts/tests/test_issue849_cadence_labels.py",
+      "sha256": "eed05bea5db570a8104db51d0e7f8ee159c0fbe002bbd33988832916bfd338e9",
+      "bytes": 11588
+    },
+    {
+      "path": "scripts/tests/test_issue849_calendar_shift.py",
+      "sha256": "3a02f21e0b69500494a9aabe8444ccd89b92381d706c776def072431e7df4883",
+      "bytes": 3987
+    },
+    {
+      "path": "scripts/tests/test_issue849_regular_payments.py",
+      "sha256": "f8458a9f40459811a256eb0ac33aa52e6c48c7df8e637dc708f739bd1006058a",
+      "bytes": 6739
+    },
+    {
+      "path": "scripts/tests/test_nullable_roe_plugin.py",
+      "sha256": "1a9dbe3c271e4b5a71a3fd09b5cdde19913d7f58a5422a69db5e2b4359dddc62",
+      "bytes": 2095
+    },
+    {
+      "path": "scripts/tests/test_price_bars_contract.py",
+      "sha256": "37292c0276c804ec8729891dfd55aa88cfb00b9c4dbbfd8420065807370f26da",
+      "bytes": 1461
+    },
+    {
+      "path": "scripts/tests/test_shared_fmp_transport.py",
+      "sha256": "21d87763d8e8c6c62d07ac05c8727ef89fa4c9068588a5ba2cd909adcc92fc3f",
+      "bytes": 402
+    },
+    {
+      "path": "scripts/tests/test_zero_result_reasons.py",
+      "sha256": "8736372d6f25c0462dae841aa956d0b9338ac4b833ce569262af260c24f9652f",
+      "bytes": 11315
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "docs/en/getting-started.md#fmp-plans",
+    "reports/dividend_screener_results.json",
+    "docs/dev/provider-contracts.md"
+  ]
+}

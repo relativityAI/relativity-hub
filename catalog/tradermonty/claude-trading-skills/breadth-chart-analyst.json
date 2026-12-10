@@ -1,0 +1,138 @@
+{
+  "id": "tradermonty/claude-trading-skills/breadth-chart-analyst",
+  "name": "breadth-chart-analyst",
+  "path": "skills/tradermonty/claude-trading-skills/breadth-chart-analyst",
+  "digest": "sha256:25678ca7e895aa69bae91a3aa4357d531df991f2864a682cee9928f7887ab8ca",
+  "bytes": 1921602,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "d29eede3440ece07514362917d5543dfc36ce2428b8140053c250fc7e6bcb5f3",
+      "bytes": 20822
+    },
+    {
+      "path": "assets/SP500_Breadth_Index_200MA_8MA.jpeg",
+      "sha256": "11bbf813173d3d766be6559391a5ab974f2c77c5d506de74ee935e7b969d7708",
+      "bytes": 1139291
+    },
+    {
+      "path": "assets/US_Stock_Market_Uptrend_Ratio.jpeg",
+      "sha256": "6a78f2bfef01bc66486b7efd7fffac9c98ecb60389914e2381daac1e7b73697f",
+      "bytes": 544995
+    },
+    {
+      "path": "assets/breadth_analysis_template.md",
+      "sha256": "0a211c42c05d3c69ae37b35a6af5589f6dc5bc47e5fa301fc142e79df07b7d45",
+      "bytes": 16898
+    },
+    {
+      "path": "references/breadth_chart_methodology.md",
+      "sha256": "d1f1f32af2f78f34ead1a22364c8a5cd95c414eed7789240e5b2b7649ececf7d",
+      "bytes": 24013
+    },
+    {
+      "path": "references/combined_scenarios.md",
+      "sha256": "59cecce0bf59fcd3d4264cadd5d8d87e1bf79f0de131310d35bc819e96435917",
+      "bytes": 887
+    },
+    {
+      "path": "references/csv_and_two_stage_details.md",
+      "sha256": "99621c84465f243556c8e272f27c6b1a527548ec5e08cbd3ed50d69db3af0de7",
+      "bytes": 1683
+    },
+    {
+      "path": "references/example_usage_scenarios.md",
+      "sha256": "ca5acf72af70dcd9dd6a05881492330e8b57490ec330603819c0fd70dbae8bce",
+      "bytes": 1751
+    },
+    {
+      "path": "references/quality_and_error_prevention.md",
+      "sha256": "b8758c1c5460859c2ed8648b9d1182ad5ff5b5347120d20e406f21061a7e7e8c",
+      "bytes": 3254
+    },
+    {
+      "path": "references/resource_index.md",
+      "sha256": "f9b7266d2bf16b3c1aa6627f9bea130b8348bfedd390b1159f32346e8959cb17",
+      "bytes": 1998
+    },
+    {
+      "path": "references/trend_analysis_protocol.md",
+      "sha256": "1852bb9063ee46b9968818e0cbb5bb7ca350bfcee2874ab021470780492dd549",
+      "bytes": 4165
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "f36d910e702b6323a7c0b69282b4c7b4cfe466856db2aca0173601ed01b28be4",
+      "bytes": 355
+    },
+    {
+      "path": "scripts/detect_breadth_values.py",
+      "sha256": "593d9c3c6da6455e0981b87f20a44fec536f6c6d6e765d6f0c0e89fde1d2c207",
+      "bytes": 22283
+    },
+    {
+      "path": "scripts/detect_uptrend_ratio.py",
+      "sha256": "f5dfba120e6ddac4cfabd834ad5ff52a957267fdf1445b41ab2d1b92a6029073",
+      "bytes": 30203
+    },
+    {
+      "path": "scripts/extract_chart_right_edge.py",
+      "sha256": "d4c7c399fd1467af224bc884ea75ffd9c8da5c3cea37865102dfa351efcf8447",
+      "bytes": 8078
+    },
+    {
+      "path": "scripts/fetch_breadth_csv.py",
+      "sha256": "5636279d9f6f86f13415290fc6011bff77e8a4b946dddb765d3349f18c9ea9c6",
+      "bytes": 16777
+    },
+    {
+      "path": "scripts/tests/__init__.py",
+      "sha256": "0291fa80cf1cbdd2d41d349772d207361c02a16eb9b445be832dc5d3e88d1dea",
+      "bytes": 40
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "d92bb4d4b92469b34d785f043e4d7bf5d76b4195a13747b445bac5bdcbcd59d5",
+      "bytes": 1387
+    },
+    {
+      "path": "scripts/tests/test_detect_breadth_values.py",
+      "sha256": "52656653d69003edb10c3bc909788a4e2083618d3021479002c7e2f7fde3b191",
+      "bytes": 12577
+    },
+    {
+      "path": "scripts/tests/test_detect_uptrend_ratio.py",
+      "sha256": "fa505a367229d7f753085254ca258b000c8bcee8dfb1d14973907e9797151bfe",
+      "bytes": 18932
+    },
+    {
+      "path": "scripts/tests/test_detect_uptrend_ratio_synthetic.py",
+      "sha256": "fcc1b6d3ecc1565e95f0d28014ee5b3aa5b3f79cc55bfa2a46cb0550b996d765",
+      "bytes": 19607
+    },
+    {
+      "path": "scripts/tests/test_extract_chart_right_edge.py",
+      "sha256": "a525e31fe10610da0b2bc452ec66e95691bfb43b8a227199cda60e9065bd262f",
+      "bytes": 5959
+    },
+    {
+      "path": "scripts/tests/test_fetch_breadth_csv.py",
+      "sha256": "65b47d2ed53ab3cfd6a7b70ab2109ae39ccab051f0cedfdc51c062b1a53751fc",
+      "bytes": 14627
+    },
+    {
+      "path": "scripts/tests/test_fetch_breadth_csv_io.py",
+      "sha256": "a0a103ef8521c8dc516911d52501f7ab2388e14e18dc1be5f88c25d151e0381e",
+      "bytes": 11020
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "reports/",
+    "tradermonty.github.io/market-breadth-analysis/market_breadth_data.csv",
+    "tradermonty/uptrend-dashboard/data/uptrend_ratio_timeseries.csv",
+    "tradermonty/uptrend-dashboard/data/sector_summary.csv"
+  ]
+}

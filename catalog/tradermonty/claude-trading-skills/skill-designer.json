@@ -1,0 +1,53 @@
+{
+  "id": "tradermonty/claude-trading-skills/skill-designer",
+  "name": "skill-designer",
+  "path": "skills/tradermonty/claude-trading-skills/skill-designer",
+  "digest": "sha256:9d1a7eb9ef20001b62ad4d165e4d8b0a34dab084804fcde712636c37975854bf",
+  "bytes": 21138,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "7d562cf8ad73cea42e7209c323a219dbe0292e2a30aee140e71e77a037c0d6b1",
+      "bytes": 2867
+    },
+    {
+      "path": "references/quality-checklist.md",
+      "sha256": "57215e1da2d3301d9ae9f875a5bb2ed94ec459917ec7cd605c870e22e4ad6be2",
+      "bytes": 2396
+    },
+    {
+      "path": "references/skill-structure-guide.md",
+      "sha256": "cef84f75e8fee7908083ee5e80f666fdcb4d77079431ec3c197bcfeb2d853e8f",
+      "bytes": 2879
+    },
+    {
+      "path": "references/skill-template.md",
+      "sha256": "873a5b70a6e83f219148707ce00c0cb4486f2ae5e624da7a908b1ddbdf6bd859",
+      "bytes": 1380
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "73634381ea0c101acafd6fe5bcea1a7a111af65b6c0cab4ad8a998476db095ec",
+      "bytes": 70
+    },
+    {
+      "path": "scripts/build_design_prompt.py",
+      "sha256": "97bbf06687047e0f9f81bb1340927119450d7c54f1b71914b09448691efe7e49",
+      "bytes": 4873
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "bf24b8861ceb203130762a86ff270735d59253d5aaa37b1b7615285cb41e6ce4",
+      "bytes": 194
+    },
+    {
+      "path": "scripts/tests/test_build_design_prompt.py",
+      "sha256": "ae2eb6aa6a6a71b24606b2c92e612b1733afd9d8d0ef7b66741fcc2fdba4f1d9",
+      "bytes": 6479
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": []
+}

@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/hindenburg-investigation",
+  "name": "hindenburg-investigation",
+  "path": "skills/questflowai/investorskills/hindenburg-investigation",
+  "digest": "sha256:ec59c316cfa922a1f92ac25e6d4f8a5fd7668049131e3e2541228a049034641b",
+  "bytes": 7980,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "dda7122c8cc557effe75dd8311ba5b0e80a836cbfa3af6ca633c029a4ecb2e15",
+      "bytes": 2069
+    },
+    {
+      "path": "invest.md",
+      "sha256": "51b27aaa1c2bb788770312ad089cf7064720e23e116b9b68f3892f9346cedb9f",
+      "bytes": 5911
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

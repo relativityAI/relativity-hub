@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/grayscale-crypto-sectors",
+  "name": "grayscale-crypto-sectors",
+  "path": "skills/questflowai/investorskills/grayscale-crypto-sectors",
+  "digest": "sha256:e2c47a2f5de3b33583bc69b0bf436c9271f36232746a4fb1180ac67a88603492",
+  "bytes": 26577,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "6e80acaf065ebf3301dfd238e304803940c2310ff1d20f3df1ad5b3a3e54f4bd",
+      "bytes": 4265
+    },
+    {
+      "path": "invest.md",
+      "sha256": "ecee1fb12150ca22a802e71bc5e46725d86a2ec833990cedb55eeeeedf1ee3eb",
+      "bytes": 22312
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

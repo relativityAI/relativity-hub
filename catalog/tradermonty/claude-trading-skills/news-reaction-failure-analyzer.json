@@ -1,0 +1,75 @@
+{
+  "id": "tradermonty/claude-trading-skills/news-reaction-failure-analyzer",
+  "name": "news-reaction-failure-analyzer",
+  "path": "skills/tradermonty/claude-trading-skills/news-reaction-failure-analyzer",
+  "digest": "sha256:346eb42f8a7a81875ca53f09041abf6f8b7a7a8dbc383ad467247a362162e5db",
+  "bytes": 226605,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "d1e46a00ba5562254fefccea5fc04851138a546cc11c4b57451a64fa00311973",
+      "bytes": 11755
+    },
+    {
+      "path": "references/news-failure-patterns.md",
+      "sha256": "098ff3e56ea9ad374cfb7a62ace64b5970e0f5a1b3c472f3586a704fc5788ec9",
+      "bytes": 10445
+    },
+    {
+      "path": "references/price-source-map.md",
+      "sha256": "937eef905df11435e55dae06f945851b3f062aded68aa5dafa450a8df1b5133c",
+      "bytes": 7914
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "18b5cfdab437ba11fe037dff1efa4e25c2df2c991e2d07c3490b216ef8bb7b7c",
+      "bytes": 128
+    },
+    {
+      "path": "scripts/analyze_news_reaction.py",
+      "sha256": "9386a669e0fa1538425be4944697f079c67ecd6586a5298ca44872f020949612",
+      "bytes": 51321
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "71ccbf2eb3c3e4384a69ad8887f4ef5df26fb39dfc8ae64e68306b72bae3945b",
+      "bytes": 20121
+    },
+    {
+      "path": "scripts/reaction_math.py",
+      "sha256": "5b9453d8fd6d3863d50ca837e577df1794c8114c8a8a342e9fe5ad5177a5f295",
+      "bytes": 19581
+    },
+    {
+      "path": "scripts/tests/test_analyze_news_reaction.py",
+      "sha256": "8924c4cd47511077ff5a93e1ce6069759c4c3f88cca75df1de647d8873c087c3",
+      "bytes": 49440
+    },
+    {
+      "path": "scripts/tests/test_cot_market_vintage.py",
+      "sha256": "25cf26ce0a51fa9097270cd69511d2282694e4d19d66d5baccc8329d9781934d",
+      "bytes": 5247
+    },
+    {
+      "path": "scripts/tests/test_generated_transport.py",
+      "sha256": "9c28af564cf0c288d23633e67a5ed97a8e6035bb20a90fa1ddb85618a4cbef41",
+      "bytes": 10000
+    },
+    {
+      "path": "scripts/tests/test_price_source_cutoff.py",
+      "sha256": "904419a72d6646a42e550e9a2e7e5a5f6c804f148dec7d4c372eaa1e1c237e1d",
+      "bytes": 10652
+    },
+    {
+      "path": "scripts/tests/test_reaction_math.py",
+      "sha256": "673d83270640d1715ef53360393d0b87a393cff60d5b848d3cec351a48df3726",
+      "bytes": 30001
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "stable/historical-price-eod/light"
+  ]
+}

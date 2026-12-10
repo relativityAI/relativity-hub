@@ -1,0 +1,49 @@
+{
+  "id": "tradermonty/claude-trading-skills/finviz-screener",
+  "name": "finviz-screener",
+  "path": "skills/tradermonty/claude-trading-skills/finviz-screener",
+  "digest": "sha256:e1dcdefe4fcc3027fdd0bdbee76aae49f1dae0058e9e2105f75cffffc42ac4dc",
+  "bytes": 124769,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "eabdb4fdfa7f1f2d68ed07f18d455cc4eb3e616958554248eed78f09cefd3ac0",
+      "bytes": 13867
+    },
+    {
+      "path": "references/finviz_screener_filters.md",
+      "sha256": "cfd34fb113daa74b43a8a791e0cdac6bd5aaebc7c71bdc95432d573edd5f40fb",
+      "bytes": 77946
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "73634381ea0c101acafd6fe5bcea1a7a111af65b6c0cab4ad8a998476db095ec",
+      "bytes": 70
+    },
+    {
+      "path": "scripts/open_finviz_screener.py",
+      "sha256": "32543c175a1dba4d243f0725bde09e96b77980a665f5a4daa282fb9068f1dffc",
+      "bytes": 11233
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "feb6bb999050c485192ad664e7e7818ab3329aaa04a59385687c42dc61f54423",
+      "bytes": 299
+    },
+    {
+      "path": "scripts/tests/test_open_finviz_screener.py",
+      "sha256": "333410c56e8d4dfa87ee3cf316902b99d2acc67455c08cade663f2f9374b020e",
+      "bytes": 21354
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "ta_highlow52w_b0to5h,sh_relvol_o1.5",
+    "fa_debteq_u0.5",
+    "ta_beta_u0.5",
+    "ta_averagetruerange_o1.5",
+    "sh_relvol_o1.5"
+  ]
+}

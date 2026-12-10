@@ -1,0 +1,29 @@
+{
+  "id": "himself65/finance-skills/estimate-analysis",
+  "name": "estimate-analysis",
+  "path": "skills/himself65/finance-skills/market-analysis/skills/estimate-analysis",
+  "digest": "sha256:21fc2f016fa88548465b53a9d98f295750be85f42c844fa42008b0b010399baa",
+  "bytes": 13904,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "ed7353c85e32abb3fcec50a373ce151be3d20b1a325d52d45d54acad6508f1e3",
+      "bytes": 1277
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "dc7f091e7169fa15ca9941f8ff8b6c461f248ad00aec48a757e2b5ff0b5af842",
+      "bytes": 7344
+    },
+    {
+      "path": "references/api_reference.md",
+      "sha256": "03f71030c25c39a33576d6847d234c27a363c2d158c2a3659ad2161d56b70583",
+      "bytes": 5283
+    }
+  ],
+  "closure": [
+    "opencli-plugins/tradingview",
+    "opencli-plugins/hyperliquid"
+  ],
+  "upstreamUnresolved": []
+}

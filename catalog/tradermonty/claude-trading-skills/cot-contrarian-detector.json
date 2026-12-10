@@ -1,0 +1,78 @@
+{
+  "id": "tradermonty/claude-trading-skills/cot-contrarian-detector",
+  "name": "cot-contrarian-detector",
+  "path": "skills/tradermonty/claude-trading-skills/cot-contrarian-detector",
+  "digest": "sha256:04053774b85f3d1ac21e918e082540cbda5104157be4c59d3e42207b3edab3a4",
+  "bytes": 143689,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "32e666f68edef7aca328e26cf9b337eb770e4a3f5ed24d65b0914efaf30388cb",
+      "bytes": 8653
+    },
+    {
+      "path": "references/cot-index-calculation.md",
+      "sha256": "96d0e7996d485a674a0079b2b95eb3903e1f48ce3bf906fa287b65cca2435a0a",
+      "bytes": 7855
+    },
+    {
+      "path": "references/output-contract.md",
+      "sha256": "343f2ad69ff737eb90945de88c923f03cbf728fb5f980e671c6db501f9d3d63c",
+      "bytes": 4592
+    },
+    {
+      "path": "references/shapiro-methodology.md",
+      "sha256": "1a825e085f46dd1741dfbcfe39bef46488b49cf0c682884c37217ed6d4b7e182",
+      "bytes": 7666
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "18b5cfdab437ba11fe037dff1efa4e25c2df2c991e2d07c3490b216ef8bb7b7c",
+      "bytes": 128
+    },
+    {
+      "path": "scripts/cot_index.py",
+      "sha256": "f3da980785b682ac119304457e7dc815390ef0620265190321977444820c3dba",
+      "bytes": 3556
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "3e62e0ab1d33d87731193208c7826a564f61667e23134dc1ebf9e7ac27866d37",
+      "bytes": 23141
+    },
+    {
+      "path": "scripts/screen_cot_crowding.py",
+      "sha256": "38cb69ba50bce7faf87a1af7832f69f2a15c2c188330500bfb3ffa1059bbbf85",
+      "bytes": 29705
+    },
+    {
+      "path": "scripts/tests/test_cot_index.py",
+      "sha256": "fc0b8bb0239da015beca71bb1a9d4907b182c4b4c251bdce5ce4b3059a6a605b",
+      "bytes": 6569
+    },
+    {
+      "path": "scripts/tests/test_cot_provenance.py",
+      "sha256": "0eed8f6b07309e5eb182ee498b417c20d4be078ec97fa818eb8012cfe2ceef23",
+      "bytes": 11141
+    },
+    {
+      "path": "scripts/tests/test_fmp_client_contract.py",
+      "sha256": "2030fcaace87d7b565b088e99ececc84ca79c0176f63b3f01c435e6ad0b2c363",
+      "bytes": 5222
+    },
+    {
+      "path": "scripts/tests/test_screen_cot_crowding.py",
+      "sha256": "8e99e696bc114d902f73a66e2692f3ed568d5a6d82424fde50a31f9a1827e32a",
+      "bytes": 28292
+    },
+    {
+      "path": "scripts/tests/test_zero_result_reasons.py",
+      "sha256": "140de1397f82d63c6685290755b28a2894bf9352ea19d50ba601a172d90880c9",
+      "bytes": 7169
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": []
+}

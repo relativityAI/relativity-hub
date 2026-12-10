@@ -1,0 +1,100 @@
+{
+  "id": "tradermonty/claude-trading-skills/dividend-growth-pullback-screener",
+  "name": "dividend-growth-pullback-screener",
+  "path": "skills/tradermonty/claude-trading-skills/dividend-growth-pullback-screener",
+  "digest": "sha256:61caba49d5e63870d88e0e6b759ec2fea6098e7e63db590bff6370e36eefb5ce",
+  "bytes": 257956,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "70f5abacae1f1c4c166b61b5b5990757011f79fc1f1c78664670d0e8f586097d",
+      "bytes": 19106
+    },
+    {
+      "path": "references/dividend_growth_compounding.md",
+      "sha256": "ccee4f8abf0d538e1ced8faad3b2749c93644a736d631deb6f502d3b45268e59",
+      "bytes": 13437
+    },
+    {
+      "path": "references/fmp_api_guide.md",
+      "sha256": "ace3d1b294a77901feaf8e134d72ece48a50492cadfa866567fe7a8b8e33ee20",
+      "bytes": 20059
+    },
+    {
+      "path": "references/rsi_oversold_strategy.md",
+      "sha256": "349069331c393491a382eb809d77a9141bc3b68743defb492a707382606bc283",
+      "bytes": 12195
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "18b5cfdab437ba11fe037dff1efa4e25c2df2c991e2d07c3490b216ef8bb7b7c",
+      "bytes": 128
+    },
+    {
+      "path": "scripts/dividend_history.py",
+      "sha256": "cb345ee9a655b917fd04b97d5ca88bd8822f19362e9623f9b059cb518a1826b4",
+      "bytes": 2037
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "c7e3e7eeff72ae1cbc3f0d8a9ee315c21941427601aec59c9231d3472501a6bc",
+      "bytes": 24005
+    },
+    {
+      "path": "scripts/screen_dividend_growth_rsi.py",
+      "sha256": "022b38c50eace42b2bf0faffc06155cbca1cd72a2fcfbac4bcd9c15e0273c590",
+      "bytes": 66107
+    },
+    {
+      "path": "scripts/tests/test_credential_diagnostics.py",
+      "sha256": "8de15f6b242eac504108d1ec3fc6975a8dfb5967fb896efaf32ef8d54746ec20",
+      "bytes": 944
+    },
+    {
+      "path": "scripts/tests/test_finviz_export_contract.py",
+      "sha256": "651e77710e2a568e92106e7d61d5bed645f9b6aaaef4a026ef2f9e68b5dc0821",
+      "bytes": 3523
+    },
+    {
+      "path": "scripts/tests/test_fmp_stable.py",
+      "sha256": "dc5a44599a8cf2e851187456be5a40c2fda17116362197d7fa3a002c03e295d8",
+      "bytes": 3638
+    },
+    {
+      "path": "scripts/tests/test_issue849_calendar_dividends.py",
+      "sha256": "9bce7243af3c4d1c6322ef97ba8bb6332e97e7ab590118696a801b4428a20630",
+      "bytes": 4045
+    },
+    {
+      "path": "scripts/tests/test_screen_dividend_growth_rsi.py",
+      "sha256": "555a03651e1f3d29b8bab51513a7bd398c806b44ad542c17b9d4ffc3d9c8cb79",
+      "bytes": 11126
+    },
+    {
+      "path": "scripts/tests/test_screening_flow.py",
+      "sha256": "a12c86497468ded6f827a37b49440a9e9fca00a19b41de706eb631cd53c010ec",
+      "bytes": 67614
+    },
+    {
+      "path": "scripts/tests/test_shared_fmp_transport.py",
+      "sha256": "756d5b56a3f69dd340263fc0347f89b74c96134a576f8c533588e186250968b8",
+      "bytes": 430
+    },
+    {
+      "path": "scripts/tests/test_zero_result_reasons.py",
+      "sha256": "93118aad54c02710cc64af88574c2fe75ea77c560a3901f53e8c3364f280026a",
+      "bytes": 9562
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "docs/en/getting-started.md#fmp-plans",
+    "dividend_growth_pullback_results_YYYY-MM-DD.json",
+    "dividend_growth_pullback_screening_YYYY-MM-DD.md",
+    "logs/",
+    "docs/dev/provider-contracts.md",
+    "site.financialmodelingprep.com/pricing-plans"
+  ]
+}

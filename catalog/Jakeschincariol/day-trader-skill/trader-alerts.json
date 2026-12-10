@@ -1,0 +1,35 @@
+{
+  "id": "Jakeschincariol/day-trader-skill/trader-alerts",
+  "name": "trader-alerts",
+  "path": "skills/Jakeschincariol/day-trader-skill/trader-alerts",
+  "digest": "sha256:73e47347042a8f716ed33f67d59f79ab095438c84425a39c9c2a7d40aa99a291",
+  "bytes": 41626,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "48ba7c580fc64b48ee03b83a6206288641a97495c71dd78205c7f1c6e8b87d11",
+      "bytes": 8204
+    },
+    {
+      "path": "alerts.example.json",
+      "sha256": "54d4be97231f618cb8766962ace66120c5388d2d69cff16580d43fe38c30f94e",
+      "bytes": 597
+    },
+    {
+      "path": "alerts.py",
+      "sha256": "2db22d8e9b27ff1776600dd53664e21b55fc8787ed1abdd9e6f1e79bcc80c74f",
+      "bytes": 32825
+    }
+  ],
+  "closure": [
+    "tests/fixtures/trader-scanner"
+  ],
+  "upstreamUnresolved": [
+    "trader/plan.json",
+    "trader/alerts.json",
+    "trader/state/alerts.json",
+    "trader/prices.json",
+    "trader/portfolio.json",
+    "day-trader-skill/2.0"
+  ]
+}

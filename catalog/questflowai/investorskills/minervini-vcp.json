@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/minervini-vcp",
+  "name": "minervini-vcp",
+  "path": "skills/questflowai/investorskills/minervini-vcp",
+  "digest": "sha256:278808ead80de3c65ac8256ab0bd1736e279381137e5e89fb25900f6bc1f58e5",
+  "bytes": 11558,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "a0ac97348a8609252dd807cbe46ed3c15a1b355a5e74a28188a10195180e1b57",
+      "bytes": 2404
+    },
+    {
+      "path": "invest.md",
+      "sha256": "1ab8197324f29afd48b236066cc43793a5fe7ed148e2a0c9d2cadaceb7a23bf6",
+      "bytes": 9154
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

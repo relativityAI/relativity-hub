@@ -1,0 +1,127 @@
+{
+  "id": "tradermonty/claude-trading-skills/pair-trade-screener",
+  "name": "pair-trade-screener",
+  "path": "skills/tradermonty/claude-trading-skills/pair-trade-screener",
+  "digest": "sha256:1f684b9f069750cc4aa5052c4ec91738c01664b192138f69a07ba01e15d71f4a",
+  "bytes": 252540,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "54b628e64c47b4d10b9568599d27c9a5e4c810cf80e24a615e9c79fe412873f5",
+      "bytes": 12110
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "3b8348d8d50c2458a523e8de92012936db166f57fb5fe1ee129c4b91714c61b8",
+      "bytes": 16180
+    },
+    {
+      "path": "references/cointegration_guide.md",
+      "sha256": "ec27ea67a1b275dfa9fd59cfea85e74ebc2450406bdeb01d74152d8e6965b15f",
+      "bytes": 19392
+    },
+    {
+      "path": "references/common_use_cases.md",
+      "sha256": "bb279157ba66161666229bea325ce93ea72c436fd7a8b668bc50921886028c03",
+      "bytes": 1092
+    },
+    {
+      "path": "references/methodology.md",
+      "sha256": "317f80c44b393f2ed93c961d77426ae72d11f322893ae1275b075feb9b593672",
+      "bytes": 23593
+    },
+    {
+      "path": "references/script_usage.md",
+      "sha256": "c9aa9924c09cfb6e5f109a8441cc1ea6662d72eaca6e5775b900c29c166a1be9",
+      "bytes": 2655
+    },
+    {
+      "path": "references/skill_integrations.md",
+      "sha256": "04f46ff027a0718e238d75d47a35ca8fe1d32768a18615e31c737e002ce3c91b",
+      "bytes": 1073
+    },
+    {
+      "path": "references/trade_rules_and_reporting.md",
+      "sha256": "0973f754338a33ee1741b152513223a3a40e2f69f7a57db4c9055100e76df7a6",
+      "bytes": 3473
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "6adff11fbb0ef7b2025cb39380543025338f47a7b37aa67fc4894ed4a3822cfd",
+      "bytes": 345
+    },
+    {
+      "path": "scripts/analyze_spread.py",
+      "sha256": "6438aef89c616dd869a9a71f91ca17f628bcc2bff692e0a195ccdcf3b1617b30",
+      "bytes": 18301
+    },
+    {
+      "path": "scripts/find_pairs.py",
+      "sha256": "7cf47b321a6a13a7bb4d74f999f09d96636e3a91b8c41b91baceb9cad9ecb6d9",
+      "bytes": 25753
+    },
+    {
+      "path": "scripts/fmp_client.py",
+      "sha256": "c83bebc9570fb61b38b789794aee143dc82501e57e5ddcbe396a2e049a343f2c",
+      "bytes": 30752
+    },
+    {
+      "path": "scripts/pair_fmp_client.py",
+      "sha256": "43fa33b28cd6dc866f265e5441afd7c4f607b705ed1cd70510a7b773e10c3077",
+      "bytes": 615
+    },
+    {
+      "path": "scripts/statsmodels_support.py",
+      "sha256": "fbc25a1d66a94a0891e523c86e9f6be747dedce6aa8aca18c03bf52260a402bf",
+      "bytes": 978
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "abee3030c5fa889c967ac1d7aa73a27bb9da4b48b015277b78abc0a292bdd28e",
+      "bytes": 143
+    },
+    {
+      "path": "scripts/tests/test_find_pairs_screener.py",
+      "sha256": "324a3e74fceafa3d043c488cd2fe08f10995229f31dc16c45afd79ab608e334d",
+      "bytes": 2310
+    },
+    {
+      "path": "scripts/tests/test_generated_transport.py",
+      "sha256": "293b975b9f138e4b7e37c2c9cf9bfb333ae6bb5fed2a4f3831d6861a2782f4d0",
+      "bytes": 11652
+    },
+    {
+      "path": "scripts/tests/test_pair_resilience.py",
+      "sha256": "186d8ea2f843126bc457aab0dfc3defa19cf4defcfb533b253c9a8cd7821b5be",
+      "bytes": 9823
+    },
+    {
+      "path": "scripts/tests/test_pair_statistics_and_cli.py",
+      "sha256": "c015ec6140adde61b49b582c84096188ce9e53f6191d5ad59d436bb048188644",
+      "bytes": 13326
+    },
+    {
+      "path": "scripts/tests/test_pair_trade_coverage.py",
+      "sha256": "0f307d96f899c1d119ecab0ad987b2840981600614395410d41819fbbc2395d7",
+      "bytes": 48391
+    },
+    {
+      "path": "scripts/tests/test_report_threshold_and_share_rounding.py",
+      "sha256": "ad0f6bde6a07d79a6c3f702d2faa51cc6902a957491e9ff087ee2543b6f6a8ac",
+      "bytes": 4790
+    },
+    {
+      "path": "scripts/tests/test_zero_result_reasons.py",
+      "sha256": "88a1406a53c0b843c7f0c1d54432e4397ed1ee3e268c47d014ef38e3b54f4f87",
+      "bytes": 5793
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": [
+    "find_pairs.py",
+    "analyze_spread.py",
+    "docs/dev/provider-contracts.md"
+  ]
+}

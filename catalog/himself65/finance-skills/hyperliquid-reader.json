@@ -1,0 +1,32 @@
+{
+  "id": "himself65/finance-skills/hyperliquid-reader",
+  "name": "hyperliquid-reader",
+  "path": "skills/himself65/finance-skills/data-providers/skills/hyperliquid-reader",
+  "digest": "sha256:60926ad1edffe86a56a0c54d13daa2271b462b3a8b0021b8e25949c66258e4c8",
+  "bytes": 19127,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "4c3fb23b3d019c136c04c738959976b36f48df61b9ad11a92c5c15f5f0cba144",
+      "bytes": 2745
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "bae0faaa40c3c5f40f935f1298ae2209cc0504bab2b6580ddba10779cba71ad8",
+      "bytes": 9668
+    },
+    {
+      "path": "references/commands.md",
+      "sha256": "de8f62dbfc7b09f50f2f3070977beb073091423a54e6fea6dffb3aa70ea4f343",
+      "bytes": 6714
+    }
+  ],
+  "closure": [
+    "opencli-plugins/tradingview",
+    "opencli-plugins/hyperliquid"
+  ],
+  "upstreamUnresolved": [
+    "BASE/USDC",
+    "PURR/USDC"
+  ]
+}

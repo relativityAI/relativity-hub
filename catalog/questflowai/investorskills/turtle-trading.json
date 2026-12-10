@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/turtle-trading",
+  "name": "turtle-trading",
+  "path": "skills/questflowai/investorskills/turtle-trading",
+  "digest": "sha256:b2629de9faff71d66eb46fa6d6c19f5f53eda24e572e644c01ad9a2c9f099d55",
+  "bytes": 8361,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "9d0d1059c190c825cdea1c62cc4e289cbccd2ff9861e5a10d47054013d079ef6",
+      "bytes": 1376
+    },
+    {
+      "path": "invest.md",
+      "sha256": "2e31118bc385e9f5eb5598084c16d127e5c1a1400a3846391a86e28aa328293d",
+      "bytes": 6985
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

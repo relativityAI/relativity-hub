@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/livermore",
+  "name": "livermore",
+  "path": "skills/questflowai/investorskills/livermore",
+  "digest": "sha256:b1d14aff3b809ae38d8da17a7bb241b500eef0315c98d32a48a57025bb4edb73",
+  "bytes": 11034,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "c5ae713b3783fdbde39ea55abc829a5219da5dc3249e274e4ee79478290f223b",
+      "bytes": 2667
+    },
+    {
+      "path": "invest.md",
+      "sha256": "3cebfb0e503ca6d64f73800b8349b754a95f0dd8bf2a6ff6c58ee192a74a3330",
+      "bytes": 8367
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

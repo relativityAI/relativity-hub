@@ -1,0 +1,103 @@
+{
+  "id": "tradermonty/claude-trading-skills/trade-performance-coach",
+  "name": "trade-performance-coach",
+  "path": "skills/tradermonty/claude-trading-skills/trade-performance-coach",
+  "digest": "sha256:57ea66b3ae44eb6703c8a79425e00a1203219b44882d5a5308b7c8fee9634041",
+  "bytes": 78750,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "f4f3bfd12d4aa28f370a4a9947228ca9909d8fdcdc0a061420744c7585308d60",
+      "bytes": 9622
+    },
+    {
+      "path": "assets/performance_coach_report.schema.json",
+      "sha256": "aa924e2017c53c07fece45cf510708aac97551e9b7ac08fafa58336c90c5600c",
+      "bytes": 5232
+    },
+    {
+      "path": "references/behavior-tags.md",
+      "sha256": "fe0726119693118803822e643840119056bf9f48f6265229d04b785d55bb0872",
+      "bytes": 3293
+    },
+    {
+      "path": "references/hermes-integration.md",
+      "sha256": "5c01d37f6a8ed476dd022f846915ee2932a4f3736260d115a0937bad089214fc",
+      "bytes": 1526
+    },
+    {
+      "path": "references/output-contract.md",
+      "sha256": "496ded65ce78f6e360a0039f2977af6fd08771be1c6a7a7db85dcc5ca764b22b",
+      "bytes": 2152
+    },
+    {
+      "path": "references/review-framework.md",
+      "sha256": "54007a6937d1881d377825495992c62bcd5261f4a149f4059ff45b3312ea86c9",
+      "bytes": 3723
+    },
+    {
+      "path": "references/risk-review-checklist.md",
+      "sha256": "8f217812f39a5015eb732783a3b835a7c1af45ca5b4c904d2a277b84bdbbaac7",
+      "bytes": 1907
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "71ec7989f88a466d6dd6217a88a055e968c81bd98d9a386ba69d04ddf256e78b",
+      "bytes": 123
+    },
+    {
+      "path": "scripts/review_trade_performance.py",
+      "sha256": "43179ce7cda4db69eb077c219fb67498f0e64dd758741d51b53d21db7b3a15b9",
+      "bytes": 32176
+    },
+    {
+      "path": "scripts/tests/fixtures/incomplete_record.json",
+      "sha256": "493957c65ae3d651994a7f979c05560f27ae0d01abb61662b8d115f283614b78",
+      "bytes": 254
+    },
+    {
+      "path": "scripts/tests/fixtures/monthly_aggregate_revenge_pattern.json",
+      "sha256": "8edd224287a317f779f9895e104f9d7b413a38aa9410557bbd25c12f362e8556",
+      "bytes": 878
+    },
+    {
+      "path": "scripts/tests/fixtures/partial_close_stop_moved.json",
+      "sha256": "475c12d70774c3231663e5f173adf987b4b5a009bc7a768ebe6a375322a3f416",
+      "bytes": 997
+    },
+    {
+      "path": "scripts/tests/fixtures/risk_data_missing_no_size_creep.json",
+      "sha256": "e742e57158ca5ac6d075915f80360444d774573ca4f76956fa1428c661f50869",
+      "bytes": 880
+    },
+    {
+      "path": "scripts/tests/fixtures/single_trade_clean_loss.json",
+      "sha256": "97b9de1cdfce5e69155fea2139ef07cc3c9a4f52ee60da4c746c0a1aba673f83",
+      "bytes": 970
+    },
+    {
+      "path": "scripts/tests/fixtures/single_trade_premature_exit.json",
+      "sha256": "2cda9aef2ccda4db5eedb70973da2cd99939f5fc8da54b0c214346f764169baf",
+      "bytes": 1020
+    },
+    {
+      "path": "scripts/tests/fixtures/single_trade_rule_violation_loss.json",
+      "sha256": "673c17eb50a7da593cd67cb637a79e518cc22217e3bafa12a49287c0b3b016a6",
+      "bytes": 1053
+    },
+    {
+      "path": "scripts/tests/test_missing_dependency_exit.py",
+      "sha256": "e630c9125b29468d89e380d6f49a2c67021be30d6baa225f3f1b5eff7ba08f72",
+      "bytes": 1277
+    },
+    {
+      "path": "scripts/tests/test_review_trade_performance.py",
+      "sha256": "712a5a0d1846681524811cdc1d410ceccacce34e6176b0e02c9aa8ccc99ba9e3",
+      "bytes": 11667
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": []
+}

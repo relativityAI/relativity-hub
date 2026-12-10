@@ -1,0 +1,33 @@
+{
+  "id": "himself65/finance-skills/tradingview-reader",
+  "name": "tradingview-reader",
+  "path": "skills/himself65/finance-skills/data-providers/skills/tradingview-reader",
+  "digest": "sha256:1e6142aa714db2509366120be9496588944dad700c008db16d7956a6a2e570c1",
+  "bytes": 36361,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "d197fc5a74a51db24466244917d9f0eb205edc544a06bfdfe048d36a194c8dfe",
+      "bytes": 3529
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "6258335e38ad6b0a07b50aa1fbcf038c035bae9dbeff1c452eae0bc938b7610b",
+      "bytes": 13615
+    },
+    {
+      "path": "references/commands.md",
+      "sha256": "b33caf7f5da7d234651fda26e7262927e26acc4f2cc32cf6b1491b06d1e874d3",
+      "bytes": 19217
+    }
+  ],
+  "closure": [
+    "opencli-plugins/tradingview",
+    "opencli-plugins/hyperliquid"
+  ],
+  "upstreamUnresolved": [
+    "TradingView.app",
+    "apps.yaml",
+    "sector.tr"
+  ]
+}

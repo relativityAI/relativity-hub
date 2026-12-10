@@ -1,0 +1,21 @@
+{
+  "id": "questflowai/investorskills/druckenmiller",
+  "name": "druckenmiller",
+  "path": "skills/questflowai/investorskills/druckenmiller",
+  "digest": "sha256:7304ee078b8ccf50dfd765195f25bf78a6b2c8edb5e6144aba08c4aeea2ba01f",
+  "bytes": 10900,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "65eecefb9f694d451dad1e34126d48e96d807b67aa8a9ef8dba17263c08f5277",
+      "bytes": 2482
+    },
+    {
+      "path": "invest.md",
+      "sha256": "c459fbe04547dba058b1c9c7d5c2889fcb98790e19125fef254f8b1a0db0ddcf",
+      "bytes": 8418
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

@@ -1,0 +1,53 @@
+{
+  "id": "tradermonty/claude-trading-skills/residual-edge-analyzer",
+  "name": "residual-edge-analyzer",
+  "path": "skills/tradermonty/claude-trading-skills/residual-edge-analyzer",
+  "digest": "sha256:1a2346f3a8ac2a884adbeae866772617090fa781b311ce6b1ae5fdd5fb833f52",
+  "bytes": 82658,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "13fd8e02dfc7359a1703ec0935567ae485dedf7cba3b3203942dd826689371c0",
+      "bytes": 5965
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "2158ca4f172208918382531d233c31959bfb0a406e04def6a65f640bd7345b5e",
+      "bytes": 270
+    },
+    {
+      "path": "references/input-contract.md",
+      "sha256": "9778da7f8381dae1069c1e195726fe35d17afcecdebf92a7930eec596bfbedc1",
+      "bytes": 4360
+    },
+    {
+      "path": "references/methodology.md",
+      "sha256": "1236fb4bb53c46fb098fda4e15d1a7a70dfed4ac9e0473754b762c02f462a990",
+      "bytes": 3403
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "73634381ea0c101acafd6fe5bcea1a7a111af65b6c0cab4ad8a998476db095ec",
+      "bytes": 70
+    },
+    {
+      "path": "scripts/analyze_residual_edge.py",
+      "sha256": "fe80960df713cdd383b2c9dedfc56034624881ffa95220d009696ba93129750c",
+      "bytes": 50655
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha256": "90bd6300cf9257db74a6931e43b9d9e1467556a54c97d22e767187488dade1f6",
+      "bytes": 554
+    },
+    {
+      "path": "scripts/tests/test_analyze_residual_edge.py",
+      "sha256": "f7e25bb4d2ed36f14d71d3eda865a0ccfe94dc80659e7b0bb6bd77ae5a417493",
+      "bytes": 17381
+    }
+  ],
+  "closure": [
+    "examples/workflows"
+  ],
+  "upstreamUnresolved": []
+}

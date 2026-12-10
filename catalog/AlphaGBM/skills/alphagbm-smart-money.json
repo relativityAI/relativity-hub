@@ -1,0 +1,41 @@
+{
+  "id": "AlphaGBM/skills/alphagbm-smart-money",
+  "name": "alphagbm-smart-money",
+  "path": "skills/AlphaGBM/skills/stocks/alphagbm-smart-money",
+  "digest": "sha256:9727775a6d0f56bdbe1a4d6a47608a8e757bea7e13bf2413a1fd9198cb94393c",
+  "bytes": 67535,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "674800f0f85236746d6db574a5f1c5e782c9c3035b829674bdd388a4b08496fc",
+      "bytes": 7232
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "3838a07a909922431c18f5537c53d7783007ce96ca4a8320e96f7c8e77e90238",
+      "bytes": 291
+    },
+    {
+      "path": "references/access.md",
+      "sha256": "82b808c359c670edca09dccf1281e56c5164dedce2bc4ea2b20adb2dbd47d5cf",
+      "bytes": 2461
+    },
+    {
+      "path": "references/transactions.md",
+      "sha256": "f2096df68d0a32fcfddce54df7ff66a6692ebbe3870786791cdcf25ec5f14ce8",
+      "bytes": 2133
+    },
+    {
+      "path": "scripts/review_engine.py",
+      "sha256": "9a2d167ca5ef7e6e284091c36701ce75ff8bc429228daa2ba1910dc1f9f9c062",
+      "bytes": 16028
+    },
+    {
+      "path": "scripts/run.py",
+      "sha256": "9e01df32d7fbc632bf16673fd7fb029d2e2c9a950a91045e271d92207de1d24a",
+      "bytes": 39390
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}

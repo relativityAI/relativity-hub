@@ -1,0 +1,21 @@
+{
+  "id": "AlphaGBM/skills/alphagbm-chokepoint",
+  "name": "alphagbm-chokepoint",
+  "path": "skills/AlphaGBM/skills/commodities/alphagbm-chokepoint",
+  "digest": "sha256:29c552e08640b54d005b904283ae3213e4fbb8445efe55868bc8fa7173c7f293",
+  "bytes": 13321,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "d8890914ddd37b0888abc29f520bf58f12fe57d57503d85c8794a3761077a768",
+      "bytes": 5752
+    },
+    {
+      "path": "references/legacy.md",
+      "sha256": "5f3678061d998c717ee08f7668d38c50cd0cc0325e5d22a05d83e55588f163f5",
+      "bytes": 7569
+    }
+  ],
+  "closure": [],
+  "upstreamUnresolved": []
+}
