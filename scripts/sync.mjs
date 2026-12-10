@@ -339,7 +339,7 @@ function writeMarketplace(index, sources) {
       repository: `https://github.com/${src.repo}`,
       license: live.find((s) => s.source.repo === src.repo).license,
       keywords: [src.category, "skills"],
-      skills,
+      skills: skills.map((p) => `./${p}`),
     });
   }
   const p = join(REPO_ROOT, ".claude-plugin", "marketplace.json");
