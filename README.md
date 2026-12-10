@@ -1,27 +1,35 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Relativity Hub — Trading skills for AI Agents">
-</p>
+<a id="readme-top"></a>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0F172A" alt="MIT license"></a>
-  <a href="https://github.com/relativityAI/relativity-hub/actions/workflows/sync.yml"><img src="https://github.com/relativityAI/relativity-hub/actions/workflows/sync.yml/badge.svg" alt="sync workflow"></a>
-  <a href="index.json"><img src="https://img.shields.io/badge/skills-239-0F172A" alt="skills count"></a>
-  <a href="#about"><img src="https://img.shields.io/badge/status-active-brightgreen" alt="status active"></a>
+  <img src="assets/banner.svg" alt="Relativity Hub — Trading skills for AI Agents" width="100%">
 </p>
 
-<p align="center"><b>A curated, auto-synced marketplace of finance &amp; trading agent skills — mirrored lean from 7 upstream repositories, validated, hashed, and consumable with one cheap fetch.</b></p>
+<h3 align="center">A curated, auto-synced marketplace of finance &amp; trading agent skills</h3>
+
+<div align="center">
+
+  [![Status](https://img.shields.io/badge/status-active-success.svg)]()
+  [![Sync](https://github.com/relativityAI/relativity-hub/actions/workflows/sync.yml/badge.svg)](https://github.com/relativityAI/relativity-hub/actions/workflows/sync.yml)
+  [![Skills](https://img.shields.io/badge/skills-239-blue.svg)](index.json)
+  [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+</div>
+
+<div align="center">
+  Built by <a href="https://github.com/avishkarArjan/"><img src="https://github.com/avishkarArjan.png" alt="avishkarArjan" width="28" style="border-radius: 50%"></a>
+</div>
 
 ## About
 
-**Relativity Hub** is an aggregation repo ("marketplace") of AI-agent skills for trading, investing and financial research. It:
-
 - **Catalogs** every skill from 7 upstream GitHub repos as metadata in [`index.json`](index.json) — the boot artifact. Metadata only, never file contents, ≤ ~500KB.
-- **Mirrors** each skill's full directory under [`skills/`](skills/) — lean, namespaced as `skills/<owner>/<repo>/<skill-id>/`, no upstream junk, every path-like reference verified to resolve.
+- **Mirrors** each skill's full directory under [`skills/`](skills/) — lean, namespaced `skills/<owner>/<repo>/<skill-id>/`, no upstream junk, every path-like reference verified to resolve.
 - **Auto-syncs** daily (and on every `sources.json` change) via GitHub Actions: incremental, pin-per-repo, tombstones removals — nothing is ever silently dropped.
-- **Validates** everything on every run: frontmatter, symlink/traversal rejection, 5MB per-file cap, digest integrity — parse only, skill code is never executed.
+- **Validates** on every run: frontmatter, symlink/traversal rejection, 5MB per-file cap, digest integrity — parse only, skill code is never executed.
 - **Doubles as a Claude Code marketplace** via [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json), fully generated from `index.json`.
 
-Everything under `index.json`, `catalog/`, `sources/*.pinned`, `marketplace.json` and the generated README blocks is **CI-owned** — humans only edit `sources.json` and first-party skills.
+`index.json`, `catalog/`, `sources/*.pinned`, `marketplace.json` and the generated README blocks are **CI-owned** — humans only edit `sources.json` and first-party skills.
+
+([back to top](#readme-top))
 
 ## 🧭 Navigator
 
@@ -39,7 +47,7 @@ Everything under `index.json`, `catalog/`, `sources/*.pinned`, `marketplace.json
 
 ## Getting Started
 
-**Consume the hub from an app boot (the intended path):**
+Consume the hub from an app boot (the intended path):
 
 1. Conditional GET `index.json` (ETag / `if-none-match`) — cheap, metadata only.
 2. If it changed, download the repo tarball once and extract to a local cache.
@@ -47,13 +55,15 @@ Everything under `index.json`, `catalog/`, `sources/*.pinned`, `marketplace.json
 
 No GitHub API calls, no per-page fetches, no per-file fetches at runtime. On network failure, keep serving the last-good cache — never empty the library.
 
-**Use it in Claude Code:**
+Use it in Claude Code:
 
 ```bash
 /plugin marketplace add relativityAI/relativity-hub
 ```
 
-**Browse:** every collection and every skill is one click away in the [Navigator](#-navigator) above.
+Browse: every collection and every skill is one click away in the [Navigator](#-navigator) above.
+
+([back to top](#readme-top))
 
 ## Usage
 
@@ -80,6 +90,8 @@ node scripts/validate.mjs        # gate: frontmatter, safety, digests, README ta
 node scripts/render-readme.mjs   # regenerate Navigator + per-source sections
 node scripts/package.mjs         # per-skill tarballs + SHA256SUMS
 ```
+
+([back to top](#readme-top))
 
 ## Collections
 
@@ -387,6 +399,8 @@ Open-source AI agent skills for stock analysis, options research and financial r
 <!-- hub:section:alphagbm-skills:end -->
 <!-- hub:collections:end -->
 
+([back to top](#readme-top))
+
 ## Contributing
 
 **Add a source** — open a PR editing [`sources.json`](sources.json) (the only manual source list):
@@ -410,9 +424,28 @@ The next sync run mirrors the repo, validates it, and regenerates everything.
 
 **Never hand-edit** `index.json`, `catalog/`, `sources/*.pinned`, `.claude-plugin/marketplace.json`, or the marker-bounded README blocks — CI owns all of them. `validate.yml` gates every PR.
 
+**Local pipeline** (Node 22, zero npm dependencies):
+
+```bash
+node scripts/sync.mjs            # incremental sync (use --force to ignore pins, --only <id>)
+node scripts/validate.mjs        # full gate — exits non-zero on violations
+node scripts/render-readme.mjs   # regenerate README from index.json
+node scripts/package.mjs         # per-skill tarballs + SHA256SUMS for the Release
+```
+
+CI commits only when something changed, with the deterministic message:
+
+```
+sync: N updated, M added, K removed (source-a, source-b)
+```
+
+([back to top](#readme-top))
+
 ## License
 
 Hub code and scripts are [MIT](LICENSE). Individual skills remain under their upstream licenses — MIT except `RKiding/Awesome-finance-skills` (Apache-2.0) — recorded per skill in `index.json` and attributed in [NOTICE](NOTICE).
+
+([back to top](#readme-top))
 
 ## Acknowledgements
 
@@ -427,3 +460,5 @@ Hat-tip to the upstream authors whose work this hub aggregates — every skill h
 | [AlphaGBM/skills](https://github.com/AlphaGBM/skills) | MIT | ![Stars](https://img.shields.io/github/stars/AlphaGBM/skills?style=social&logo=github) |
 | [RKiding/Awesome-finance-skills](https://github.com/RKiding/Awesome-finance-skills) | Apache-2.0 | ![Stars](https://img.shields.io/github/stars/RKiding/Awesome-finance-skills?style=social&logo=github) |
 | [questflowai/investorskills](https://github.com/questflowai/investorskills) | MIT | ![Stars](https://img.shields.io/github/stars/questflowai/investorskills?style=social&logo=github) |
+
+([back to top](#readme-top))
